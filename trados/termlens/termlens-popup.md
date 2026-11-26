@@ -21,7 +21,7 @@ The **TermLens popup** is a borderless floating version of the docked TermLens p
 
 You can change the key in **File → Options → Keyboard Shortcuts**. (Earlier versions listed **Ctrl+Alt+G**; that key now belongs to [AutoTagger](/trados/autotagger/).)
 
-**Was a Ctrl tap until this version.** Pressing and releasing Ctrl on its own used to open the popup – a quick gesture, but not one Studio could tell apart from any other program's Ctrl-modified shortcut once something else had consumed the middle key. The popup opened by itself for anyone running a keyboard tool, a text expander or voice commands alongside Studio. Alt+L is unambiguous. If you preferred the tap, note that Studio remembers per-user shortcuts, so an existing installation keeps whatever you already had bound.
+**Prefer a Ctrl tap, as in memoQ?** *From v18/19.20.211* you can open the popup by pressing and releasing Ctrl on its own instead of (or as well as) Alt+L: see [TermLens popup key](/trados/settings/termlens/#termlens-popup-key) in the TermLens settings. It is off by default. The tap was the only way to open the popup until v18/19.20.186, when it was replaced by Alt+L: Studio could not tell it apart from another program's Ctrl shortcut whose letter that program had swallowed, so the popup opened by itself for people running a keyboard tool, a text expander or voice commands. The tap that came back is much stricter, but if you run such a tool, Alt+L is still the safer choice.
 
 ### Cycling between matches
 

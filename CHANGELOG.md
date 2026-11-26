@@ -10,6 +10,7 @@ guesswork.
 
 ## 2026-11-26
 
+- **Trados: the Ctrl tap for the TermLens popup is back, as an option (18/19.20.211).** *TermLens settings*: new section *TermLens popup key* (Alt+L, Ctrl tap or both; what counts as a tap; with a macro or text-expander tool, Alt+L is the safer choice). *TermLens popup* and *Keyboard shortcuts* point to it; the popup page no longer says the tap is gone for good.
 - **Trados 18/19.20.210 released.** The "Coming in 210" notes are gone from *EverTM Matches*, *Try the example project* and *Removing MT Marks*; *EverTM* and *Keyboard shortcuts* say "from 210". *EverTM*, Learning as you work: units from Update Main Translation Memories now get their project and client. *AI Settings*, API key: the **Copy** button.
 - **memoQ: MCP tool `list_terms`.** *Supervertaler MCP Server (Claude Desktop, ChatGPT)*, tool table: new row for `list_terms` (a whole Supervertaler termbase, page by page), and `lookup_term` hits now name their termbase and entry number, for memoQ 0.1.34.
 - **Trados: MCP tool `list_terms`.** *Supervertaler MCP Server*, tool table: new row for `list_terms` (read a whole termbase a page at a time, Supervertaler and Trados `.ttb`/`.sdltb`), for 18/19.20.210. `lookup_term` gives each entry's number; `list_resources` gives each termbase one name and an id that all termbase tools accept; `check_terminology` reports an unknown termbase name as an error.
