@@ -47,12 +47,12 @@ Up to **5 documents** per message, **20 MB** maximum per file (the PDFs in one m
 Until then, a PDF is always sent as the text extracted from it, and a scanned PDF cannot be attached.
 :::
 
-A PDF can go to the AI in two ways. Click the PDF under the chat input to choose; the label on it shows the choice.
+A PDF can go to the AI in two ways. Click the PDF under the chat input to choose; the label on it shows the choice, and its **▾** means it opens this menu. After you send, your message in the chat says how each PDF went, for example *(1.1 MB, as PDF)* or *(1.1 MB, as text)*.
 
 | Choice | What the AI gets | Good for |
 | --- | --- | --- |
-| **Send as PDF** (the default, label **PDF**) | The file itself, page by page: text, layout, tables, drawings and scanned pages | Drawings, tables, forms, scans, anything where the layout matters |
-| **Send as text only** (label **TEXT**) | Only the text in the PDF | Long documents where only the words matter; much cheaper |
+| **Send as PDF** (the default, label **PDF ▾**) | The file itself, page by page: text, layout, tables, drawings and scanned pages | Drawings, tables, forms, scans, anything where the layout matters |
+| **Send as text only** (label **TEXT ▾**) | Only the text in the PDF | Long documents where only the words matter; much cheaper |
 
 Hover over the PDF to see roughly how many tokens each way is, and what that costs with your model.
 
@@ -63,6 +63,10 @@ Hover over the PDF to see roughly how many tokens each way is, and what that cos
 ### How long attachments stay in the chat
 
 A document (PDF or any other) goes to the AI with the question you attached it to and the **next two questions**. After that, the AI is told it was attached earlier, and its earlier answers about it stay in the conversation. Attach the document again to ask more about it. This keeps a long chat from paying for a large PDF again with every question.
+
+While a document is still going with your questions, a line above the chat input names it and counts down, for example *Still sent with your next questions: spec.pdf as text (2 more)*. It disappears when the count reaches zero, and **Clear** empties it.
+
+If you attach the same file again while its earlier copy is still going (first as PDF, then as text only, say), only the newest copy is sent, not both. If that question is not sent (you choose **No** at the cost warning, or the request fails), nothing is lost: the newest copy goes with your next question.
 
 The saved chat keeps each PDF's name, not the file itself. After Trados Studio restarts, the AI is told that a PDF from before is no longer available; attach it again if you need it.
 

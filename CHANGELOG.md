@@ -10,7 +10,7 @@ guesswork.
 
 ## 2026-11-27
 
-- **Trados: PDFs in the chat, as the PDF or as text only (coming in 18/19.20.211).** *File Attachments*: a new section, *PDFs*. A PDF goes to the AI as the file itself by default (Claude, OpenAI, Gemini, OpenRouter) or, chosen on the attachment, as its text only; the tooltip shows what each way costs. Models that cannot read PDFs get the text; a scanned PDF cannot go to them. A new subsection, *How long attachments stay in the chat*: a document goes with its question and the next two, and the saved chat keeps no PDF files. The formats table points PDF to the new section.
+- **Trados: PDFs in the chat, as the PDF or as text only (coming in 18/19.20.211).** *File Attachments*: a new section, *PDFs*. A PDF goes to the AI as the file itself by default (Claude, OpenAI, Gemini, OpenRouter) or, chosen on the attachment, as its text only; the tooltip shows what each way costs. Models that cannot read PDFs get the text; a scanned PDF cannot go to them. A new subsection, *How long attachments stay in the chat*: a document goes with its question and the next two, and the saved chat keeps no PDF files. The formats table points PDF to the new section. Also: the **▾** on the PDF label, how a sent message says *as PDF* or *as text*, the line above the chat input that names the documents still being sent and counts down, and the same file attached twice going only once.
 
 ## 2026-11-26
 
