@@ -65,6 +65,16 @@ Press **I** – or **Down** (from v18/19.20.205) – to show the details of the 
 
 The popup uses the same chip rendering, colour scheme, and metadata indicators as the docked TermLens panel – pink for project termbase terms, blue for regular Supervertaler terms, yellow for non-translatable, green for MultiTerm. See the [TermLens overview](/trados/termlens/) for the full colour key.
 
+### Comments
+
+:::note[Coming in v18/19.20.211]
+Comments in the popup arrive in Supervertaler for Trados 18/19.20.211, which is not released yet.
+:::
+
+When the segment has Studio comments, the popup shows them below the terms as cards: severity (Error, Warning, Info), the side and words they are on, the text, author and date. They are read-only here: the popup closes as soon as you move, so edit comments in the [docked TermLens panel](/trados/termlens/#segment-comments). The cards wrap onto a second row instead of scrolling, and a very long comment ends with "full text in the TermLens pane".
+
+A segment with comments but no term matches still opens the popup, showing just the comments.
+
 ### TermLens popup vs TermPicker
 
 Both show the same matches for the active segment. Pick whichever fits your style:
