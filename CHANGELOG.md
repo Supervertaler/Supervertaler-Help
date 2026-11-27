@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-11-27
+
+- **Trados: PDFs in the chat, as the PDF or as text only (coming in 18/19.20.211).** *File Attachments*: a new section, *PDFs*. A PDF goes to the AI as the file itself by default (Claude, OpenAI, Gemini, OpenRouter) or, chosen on the attachment, as its text only; the tooltip shows what each way costs. Models that cannot read PDFs get the text; a scanned PDF cannot go to them. A new subsection, *How long attachments stay in the chat*: a document goes with its question and the next two, and the saved chat keeps no PDF files. The formats table points PDF to the new section.
+
 ## 2026-11-26
 
 - **Trados 18/19.20.210 released.** The "Coming in 210" notes are gone from *EverTM Matches*, *Try the example project* and *Removing MT Marks*; *EverTM* and *Keyboard shortcuts* say "from 210". *EverTM*, Learning as you work: units from Update Main Translation Memories now get their project and client. *AI Settings*, API key: the **Copy** button.

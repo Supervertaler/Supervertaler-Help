@@ -18,7 +18,7 @@ Supported image formats: PNG, JPEG, GIF, WebP, BMP. Up to **5 images** per messa
 
 ## Documents
 
-Attach documents to provide the AI with additional reference material – for example, a client style guide, a termbase in spreadsheet form, a reference PDF, or a translation memory export. The text content is automatically extracted from the document and included in your message as context.
+Attach documents to provide the AI with additional reference material – for example, a client style guide, a termbase in spreadsheet form, a reference PDF, or a translation memory export. The text of a Word file, spreadsheet, presentation, text file or translation file is extracted and sent with your message. A PDF can go as the file itself: see [PDFs](#pdfs) below.
 
 | Method        | How                                                    |
 | ------------- | ------------------------------------------------------ |
@@ -31,15 +31,40 @@ The chat bubble shows a compact summary (file name and size) instead of the full
 
 | Category           | Formats                            |
 | ------------------ | ---------------------------------- |
-| Documents          | DOCX, DOC, PDF, RTF                |
+| Documents          | DOCX, DOC, RTF; PDF (see below)    |
 | Presentations      | PPTX, PPT                         |
 | Spreadsheets       | XLSX, XLS, CSV, TSV                |
 | Translation files  | TMX, SDLXLIFF, XLIFF/XLF, TBX     |
 | Text and markup    | TXT, Markdown, HTML, JSON, XML     |
 
 :::note
-Up to **5 documents** per message, **20 MB** maximum per file. Very large documents are automatically truncated to avoid exceeding AI context limits. Legacy binary formats (DOC, XLS, PPT) use best-effort text extraction – for best results, save as the modern format (DOCX, XLSX, PPTX) first.
+Up to **5 documents** per message, **20 MB** maximum per file (the PDFs in one message can be 20 MB together). Very large documents are automatically truncated to avoid exceeding AI context limits. Legacy binary formats (DOC, XLS, PPT) use best-effort text extraction – for best results, save as the modern format (DOCX, XLSX, PPTX) first.
 :::
+
+## PDFs
+
+:::note[Coming in v18/19.20.211]
+Until then, a PDF is always sent as the text extracted from it, and a scanned PDF cannot be attached.
+:::
+
+A PDF can go to the AI in two ways. Click the PDF under the chat input to choose; the label on it shows the choice.
+
+| Choice | What the AI gets | Good for |
+| --- | --- | --- |
+| **Send as PDF** (the default, label **PDF**) | The file itself, page by page: text, layout, tables, drawings and scanned pages | Drawings, tables, forms, scans, anything where the layout matters |
+| **Send as text only** (label **TEXT**) | Only the text in the PDF | Long documents where only the words matter; much cheaper |
+
+Hover over the PDF to see roughly how many tokens each way is, and what that costs with your model.
+
+- **Which models read PDFs:** Claude, OpenAI, Gemini and OpenRouter. Grok, Mistral, DeepSeek, Ollama and custom (OpenAI-compatible) servers cannot, so they always get the text.
+- **Scanned PDFs** have no text. They can go as a PDF (the AI reads the page images), but not to a model that cannot read PDFs: the label says **CAN'T SEND**, and the chat tells you why when you send. A PDF with some scanned pages shows how many in its tooltip; as text only, the AI does not see those pages.
+- **Cost:** sent as a PDF, each page counts as roughly 1,500 to 3,000 tokens with Claude and OpenAI, and 258 with Gemini. As text only, a page of plain text is usually a few hundred. If the attachments in a question are large, Supervertaler shows the estimate and asks before sending.
+
+### How long attachments stay in the chat
+
+A document (PDF or any other) goes to the AI with the question you attached it to and the **next two questions**. After that, the AI is told it was attached earlier, and its earlier answers about it stay in the conversation. Attach the document again to ask more about it. This keeps a long chat from paying for a large PDF again with every question.
+
+The saved chat keeps each PDF's name, not the file itself. After Trados Studio restarts, the AI is told that a PDF from before is no longer available; attach it again if you need it.
 
 :::tip
 **Tip:** Attaching a client style guide or reference document alongside your translation question gives the AI much better context for providing accurate, style-consistent suggestions.
