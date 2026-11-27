@@ -146,7 +146,7 @@ Each card shows:
 * **Severity**, as a coloured bar and word: red **Error**, amber **Warning**, blue-grey **Info** (Studio's own three levels).
 * **Where the comment is**: **Source** or **Target**, and, for a comment on some words only, those words in quotes – for example *Target · on "M8 x 20 mm"*. A comment on the whole segment just says Source or Target.
 * **The text**, at the TermLens font size (A+ / A-). A long comment is cut off after a few lines with "…"; hover over the card to read all of it.
-* **Who wrote it and when**. Several comments on the same words are numbered "1 of 2", "2 of 2".
+* **Who wrote it and when**. When Studio keeps several versions of a comment, each version is a card, marked "version 1 of 2", "version 2 of 2".
 
 When there are more cards than fit, scroll the row sideways. On a short pane the cards show fewer lines, so the terms keep their room.
 
