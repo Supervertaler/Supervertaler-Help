@@ -11,7 +11,7 @@ Memory banks store all knowledge as Markdown files, which you can browse and edi
 2.  Install and open it – choose **Open folder as vault** and select one of your memory bank folders, for example:
 
     ```
-    C:\Users\{you}\Supervertaler\memory-banks\default\
+    C:\Users\{you}\Supervertaler\memory-banks\acme-patents\
     ```
 
     If you keep several banks side by side, you can open each one as its own Obsidian vault and switch between them from Obsidian's vault switcher.

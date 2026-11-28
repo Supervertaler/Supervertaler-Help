@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-11-28
+
+- **Trados: no "default" memory bank by fallback (18/19.20.211, not released yet).** *Batch Operations*, FigureLens: with no project bank chosen, both Describe buttons ask which bank first (create the project's, use an existing one, or cancel). *SuperMemory*: new paragraph saying nothing is written into a bank you did not choose. *MCP Server*: `get_tracked_changes` with `save` is refused until a bank is chosen. *Obsidian setup*: the example path no longer names a `default` bank.
+
 ## 2026-11-26
 
 - **Trados 18/19.20.210 released.** The "Coming in 210" notes are gone from *EverTM Matches*, *Try the example project* and *Removing MT Marks*; *EverTM* and *Keyboard shortcuts* say "from 210". *EverTM*, Learning as you work: units from Update Main Translation Memories now get their project and client. *AI Settings*, API key: the **Copy** button.

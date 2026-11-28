@@ -95,6 +95,8 @@ You never have to select `_shared` to use it – it is loaded on top of whicheve
 - **Nothing is sent** with **Include SuperMemory knowledge base in AI context** unticked, as before.
 - **Projects with a bank of their own are unchanged.**
 
+**Nothing is written into a bank you did not choose** *(from v18/19.20.211)*. On such a project, whatever saves into the project's bank – FigureLens, **Harvest changes**, saving a chat answer to the memory bank – first asks which bank: create the one named after the project, use an existing one, or cancel. Quick Add and *Add segments to SuperMemory* preselect no bank and ask you to pick one. An AI assistant's `get_tracked_changes` with `save` is refused until a bank is chosen. Before, these went into a bank called `default`, which they created. A bank you named `default` yourself is an ordinary bank and works as before.
+
 ## Banks
 
 ### Where they live
