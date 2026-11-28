@@ -10,7 +10,7 @@ guesswork.
 
 ## 2026-11-28
 
-- **Trados: no "default" memory bank by fallback (18/19.20.211, not released yet).** *Batch Operations*, FigureLens: with no project bank chosen, both Describe buttons ask which bank first (create the project's, use an existing one, or cancel). *SuperMemory*: new paragraph saying nothing is written into a bank you did not choose. *MCP Server*: `get_tracked_changes` with `save` is refused until a bank is chosen. *Obsidian setup*: the example path no longer names a `default` bank.
+- **Trados: no "default" memory bank by fallback (18/19.20.211, not released yet).** *Batch Operations*, FigureLens: with no project bank chosen, both Describe buttons ask which bank first (create the project's, use an existing one, or cancel). *SuperMemory*: new paragraph saying nothing is written into a bank you did not choose, Quick Add and Add segments included (*Add segments* page too). *MCP Server*: `get_tracked_changes` with `save` is refused until a bank is chosen. *Obsidian setup*: the example path no longer names a `default` bank.
 
 ## 2026-11-26
 
