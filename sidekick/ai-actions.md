@@ -37,11 +37,16 @@ Supervertaler for Trados keeps its prompts in a [library](/trados/settings/promp
 
 ### The answer
 
-The answer opens in a window of its own, formatted: headings, **bold** and *italic* text, bullet and numbered lists, tables, code, and sub- and superscript (H₂O, m²) appear as the AI meant them, rather than as Markdown's `#`, `**` and `-` marks. Error messages are shown exactly as they arrive.
+The answer opens in a window of its own, formatted: headings, **bold** and *italic* text, bullet and numbered lists, tables, code, and sub- and superscript (H₂O, m²) appear as the AI meant them, rather than as Markdown's `#`, `**` and `-` marks. Error messages are shown exactly as they arrive, and cannot be inserted.
 
 - **Copy** puts the whole answer on the clipboard in two forms: as plain text without the Markdown marks – what Trados, memoQ, a browser or Notepad paste – and formatted, which is what Word pastes.
-- **Insert & close** types the answer, as plain text, where your selection was.
+- **Insert & close** types text where your selection was, as plain text – and only the text you asked for. An answer often wraps that text in "Here's a cleaned-up version:" and an offer of more; Sidekick asks the AI to mark the part that is meant to be pasted, and types that part alone. An answer with nothing marked – an explanation, say – is typed whole. **Enter** does the same as the button.
+- When the answer offers several versions, each is shown with a number – **[1]**, **[2]** and so on – and pressing that digit inserts that version and closes the window. Enter inserts [1]. The first nine get a number.
+- To insert some other part of the answer, select it with the mouse and press Enter.
+- The line at the top of the window says which keys do what for the answer in front of you.
 - **Retry** asks again; **Close** or Esc closes the window.
 - To copy part of the answer, select it with the mouse and press Ctrl+C. Right-click for **Copy**, **Select all** and **Copy as Markdown** – the answer exactly as the AI wrote it, marks and all, for when the marks belong in the text (when you are translating a Markdown file, say).
+
+The marking is asked for alongside every AI action's prompt, so your own prompts do not need to mention it. A model now and then ignores the request, more often the cheaper ones; the answer is then typed whole, or you select the part you want and press Enter. Numbers and marks are never part of what **Copy** takes.
 
 In the plain text, bullets become • (◦ one level in), numbered lists keep their numbers, and a table's cells are separated by " | ".

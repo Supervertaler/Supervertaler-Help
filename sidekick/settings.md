@@ -39,6 +39,7 @@ Open it in any editor, or reach the parts that have a window through the menu:
 | `[QuickTrans]` | which engines, which models, whether AI is fetched automatically, and the language pair (`SourceLang`, `TargetLang`) | **Settings → AI providers & keys…**, **Settings → Language pair…** |
 | `[Packs]` | which language packs are installed (`Installed=nl-en`); absent means the pack for the current pair | **Settings → Language packs…** |
 | `[Clipboard]` | capture on/off, size, expiry, excluded programs | **Settings → Pause / resume clipboard capture** |
+| `[Update]` | whether Sidekick checks for a newer version (`Check=0` switches it off), and when it last did | the tray menu's **Check for a new version at start-up** |
 | `[Window]` | the main window's size and position, written automatically | – |
 
 Changes to `settings.ini` made by hand take effect after **Settings → Reload Sidekick**.
@@ -79,4 +80,4 @@ If the file holding the locked keys is ever damaged, Sidekick keeps a copy of it
 
 ### Where the tray icon went
 
-Sidekick lives in the system tray. Right-click its icon for the menu; if the icon is hidden, Windows has tucked it behind the **^** overflow arrow. The tray icon follows the taskbar's light or dark theme.
+Sidekick lives in the system tray. Right-click its icon for the menu; if the icon is hidden, Windows has tucked it behind the **^** overflow arrow. The same menu has **Check for a new version at start-up** and, when a newer version is out, **Get Sidekick …** – see [Updating](/sidekick/installation/#updating).

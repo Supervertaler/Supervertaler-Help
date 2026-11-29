@@ -48,6 +48,8 @@ Open **Settings → AI providers & keys…** to switch engines on and off and to
 
 You can also type a model name the lists do not have.
 
+Leave a model box empty to use that engine's default. The empty box names it in grey – "default: gemini-3.8-flash" – and it moves on by itself when a Sidekick update changes the default, which a model you picked does not. Hover over **Models** or **Show all models** for a reminder of what each does; unticking **Show all models** brings back the short list.
+
 For one-sentence translation the cheaper models are the sensible choice – as good as the flagship at this job, faster and far cheaper, and you are paying several engines at once.
 
 ### Local and custom endpoints

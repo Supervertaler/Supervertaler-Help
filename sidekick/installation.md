@@ -36,6 +36,8 @@ Keys go into the file that all Supervertaler products share, `C:\Users\<you>\Sup
 
 Run the installer for the newer version – the same download link. It closes Sidekick, replaces the program and starts it again, in the folder you chose the first time. Your `data` folder and `settings.ini` are never part of the installer, so an update cannot touch your content.
 
+From version 2026.11.29.6, Sidekick tells you when there is a newer one. Once a day, a minute after it starts, it asks GitHub which release is the latest. If yours is older, a notification says so and the tray menu – right-click Sidekick's icon by the clock – gets a **Get Sidekick …** entry that opens the download page. It downloads and installs nothing itself, and what it sends says nothing about you or your computer. To switch it off, untick **Check for a new version at start-up** in the same menu. A copy [run from the source](#running-it-from-the-source) has no version number and does not check.
+
 ### Uninstalling
 
 In Windows Settings, go to **Apps → Installed apps → Supervertaler Sidekick → Uninstall**. That removes the program, its Start menu entry and the sign-in shortcut. Your `data` folder and `settings.ini` stay where they were, in case you reinstall, and the uninstaller says where that is; delete the folder if you do not want them.

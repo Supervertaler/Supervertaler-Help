@@ -8,6 +8,12 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-11-29
+
+- **Sidekick 2026.11.29.6: inserting only the text you asked for.** *AI actions → The answer*: **Insert & close** types the part of the answer the AI marked as meant for pasting; Enter does the same; when there are several versions each has a number and that digit inserts it; a selection in the answer is inserted instead; errors cannot be inserted.
+- **Sidekick 2026.11.29.6: the update notice.** *Installation → Updating*: once a day Sidekick asks GitHub for the latest release and offers a newer one in the tray menu, downloading nothing; how to switch it off. *Settings and files*: the `[Update]` section of `settings.ini`, and the two tray menu entries. The sentence saying the tray icon follows the taskbar's theme is gone: since 2026.11.19.4 there is one icon.
+- **Sidekick 2026.11.29.6: empty model boxes.** *QuickTrans → Choosing models*: an empty box uses the engine's default and names it in grey; **Models** and **Show all models** have tooltips; unticking **Show all models** brings back the short list.
+
 ## 2026-11-26
 
 - **Trados 18/19.20.210 released.** The "Coming in 210" notes are gone from *EverTM Matches*, *Try the example project* and *Removing MT Marks*; *EverTM* and *Keyboard shortcuts* say "from 210". *EverTM*, Learning as you work: units from Update Main Translation Memories now get their project and client. *AI Settings*, API key: the **Copy** button.
