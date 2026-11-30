@@ -7,7 +7,7 @@ title: "Installation"
 - **memoQ 11 or 12** – translator pro or project manager edition. Earlier versions have not been tested, and the installer leaves them alone.
 - An API key for Anthropic, OpenAI or Google; or a [local model](/memoq/local-models/) through Ollama or an OpenAI-compatible server, which needs no key; or Claude Desktop or ChatGPT desktop if you would rather [translate through an assistant](/memoq/mcp-server/)
 - Administrator rights on the computer, once, while installing
-- *Optional:* memoQ's free **PDF Preview tool**, which the [live document link](/memoq/mcp-server/#the-live-document-link) needs. Everything else works without it.
+- *Optional:* memoQ's free **PDF Preview tool**, which the [live document link](/memoq/mcp-server/#the-live-document-link) needs. The installer downloads and installs it for you; everything else works without it.
 
 A 14-day free trial starts by itself the first time Supervertaler runs. See [Licensing](/memoq/licensing/).
 
@@ -16,6 +16,7 @@ A 14-day free trial starts by itself the first time Supervertaler runs. See [Lic
 1. **Download the installer**: [supervertaler.com/download/memoq](https://supervertaler.com/download/memoq) starts the download of the latest version.
 2. **Close memoQ.** memoQ keeps its add-ins open while it runs, so they cannot be replaced underneath it. The installer checks and says so if memoQ is still open.
 3. **Run the installer.** Windows asks for administrator rights, because memoQ keeps its add-ins under Program Files. The installer finds memoQ by itself; there is nothing to choose. If you have more than one version – memoQ 11 and memoQ 12, say – it installs into each of them.
+4. **memoQ PDF Preview.** If memoQ's free PDF Preview tool is not on your computer yet, the installer offers to fetch it from memoq.com and install it too. The box is ticked; leave it ticked unless you are sure you will never use the [live document link](/memoq/mcp-server/#the-live-document-link). There is nothing to set up in the PDF Preview tool afterwards. If the download fails, or you untick the box, the installer offers memoQ's [download page](https://docs.memoq.com/current/en/memoQ-PDF-preview-tool/memoq-pdf-preview-tool.html) at the end; install it from there with memoQ closed.
 
 What it puts where:
 
