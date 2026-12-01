@@ -133,6 +133,35 @@ You can add terms without opening a dialogueue:
 Quick-add shortcuts use the currently selected source text and the corresponding selected or clipboard target text. The term is added instantly without opening a dialogue.
 :::
 
+### Segment comments
+
+:::note[Coming in v18/19.20.211]
+Comments in TermLens arrive in Supervertaler for Trados 18/19.20.211, which is not released yet. This section describes them ahead of the release.
+:::
+
+When the active segment has Studio comments, TermLens shows them below the terms, one card per comment, side by side. There is no need to open Studio's Comments pane or its Edit Comment window to read one. A segment without comments looks exactly as before: no empty box, no extra space.
+
+Each card shows:
+
+* **Severity**, as a coloured bar and word: red **Error**, amber **Warning**, blue-grey **Info** (Studio's own three levels).
+* **Where the comment is**: **Source** or **Target**, and, for a comment on some words only, those words in quotes – for example *Target · on "M8 x 20 mm"*. A comment on the whole segment just says Source or Target.
+* **The text**, at the TermLens font size (A+ / A-). A long comment is cut off after a few lines with "…"; hover over the card to read all of it.
+* **Who wrote it and when**. When Studio keeps several versions of a comment, each version is a card, marked "version 1 of 2", "version 2 of 2".
+
+When there are more cards than fit, scroll the row sideways. On a short pane the cards show fewer lines, so the terms keep their room.
+
+#### Editing, deleting and adding comments
+
+* **Edit:** click a card (or its ✎). Change the text or the severity, then **OK** or **Ctrl+Enter**.
+* **Delete:** click the **✕** on a card and confirm.
+* **Add:** click **💬** in the TermLens header, or **+ Add comment** at the end of the row. With words selected in the target, the comment goes on those words; otherwise on the whole segment.
+
+These use Studio's own comment commands, so the change appears in Studio's Comments pane straight away, and, like any edit, is saved when you save the document. A comment does not change the segment's status. If the comment was deleted or changed elsewhere in the meantime, or Studio does not allow the change (a read-only file, for instance), Supervertaler says so and changes nothing.
+
+Comments added or changed elsewhere – in Studio's Comments pane, by an [AI assistant through the MCP server](/trados/mcp-server/), or by Batch Translate – appear in TermLens within a second.
+
+The [TermLens popup](/trados/termlens/termlens-popup/#comments) shows the same cards, read-only.
+
 ### Font Size
 
 Use the **A+** and **A-** buttons in the TermLens panel header to increase or decrease the font size. Changes apply immediately.
