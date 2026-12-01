@@ -11,12 +11,17 @@ guesswork.
 ## 2026-12-01
 
 - **memoQ: new page, *Supervertaler Chat*.** For Supervertaler for memoQ 0.1.34: the chat in the Supervertaler window. Opening it (Start menu, **memoQ → Chat with the AI**), beside the prompt on a wide screen or as a tab on a narrow one, **⧉ Pop out** with **Keep on top**; asking, choosing the model, Stop and Retry, cost, text size; what goes with each question from the memoQ project (**Segment**, **Terms**, **SuperMemory**, **Whole document**) and what it needs (the live document link); pictures; documents, with a PDF sent as PDF or as text only, how long a document keeps being sent, and the warning before a large send; saved conversations and where they are kept; privacy. In *Features (memoQ)*, after *The Supervertaler Editor*. *Supervertaler for memoQ* (the overview), *The Supervertaler Editor* and *memoQ and Trados Compared* now point to it, and no longer say memoQ has no chat.
+- **Trados: the way back to no project bank, and Quick Add on `_shared` (18/19.20.211, not released yet).** *SuperMemory*: picking **(no project bank)** in the Memory Bank dropdown takes a project's bank away; the dropdown's label is now **(no project bank)** (the longer one did not fit), also on *AI Integration* and *Batch Operations*; Quick Add's line under the bank list says when an entry goes to `_shared`.
 
 ## 2026-11-29
 
 - **Sidekick 2026.11.29.6: inserting only the text you asked for.** *AI actions → The answer*: **Insert & close** types the part of the answer the AI marked as meant for pasting; Enter does the same; when there are several versions each has a number and that digit inserts it; a selection in the answer is inserted instead; errors cannot be inserted.
 - **Sidekick 2026.11.29.6: the update notice.** *Installation → Updating*: once a day Sidekick asks GitHub for the latest release and offers a newer one in the tray menu, downloading nothing; how to switch it off. *Settings and files*: the `[Update]` section of `settings.ini`, and the two tray menu entries. The sentence saying the tray icon follows the taskbar's theme is gone: since 2026.11.19.4 there is one icon.
 - **Sidekick 2026.11.29.6: empty model boxes.** *QuickTrans → Choosing models*: an empty box uses the engine's default and names it in grey; **Models** and **Show all models** have tooltips; unticking **Show all models** brings back the short list.
+
+## 2026-11-28
+
+- **Trados: no "default" memory bank by fallback (18/19.20.211, not released yet).** *Batch Operations*, FigureLens: with no project bank chosen, both Describe buttons ask which bank first (create the project's, use an existing one, or cancel). *SuperMemory*: new paragraph saying nothing is written into a bank you did not choose, Quick Add and Add segments included (*Add segments* page too). *Quick Add*: "Also append to active translation prompt" starts unticked and is greyed out for a shipped prompt. *MCP Server*: `get_tracked_changes` with `save` is refused until a bank is chosen. *Obsidian setup*: the example path no longer names a `default` bank.
 
 ## 2026-11-27
 

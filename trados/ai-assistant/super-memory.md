@@ -87,13 +87,19 @@ The name is reserved: typing `_shared` into *+ New memory bank…* gives you the
 
 You never have to select `_shared` to use it – it is loaded on top of whichever bank is active. Select it only when you want to edit your defaults.
 
-**A project with no bank of its own gets `_shared` too** *(from v18/19.20.208)*. When a project has no memory bank, the Memory Bank dropdown shows **(no project bank – shared only)**, and `_shared` is sent on its own: with Batch Translate, Translate active segment (Alt+T), Proofread, the chat and AutoPrompt, and to an AI assistant asking through the [MCP server](/trados/mcp-server/) (`get_supermemory_context`). Before v18/19.20.208 the dropdown and the chat said the shared bank was in use, but on most computers nothing from it was sent for such a project. What you will notice:
+**A project with no bank of its own gets `_shared` too** *(from v18/19.20.208)*. When a project has no memory bank, the Memory Bank dropdown shows **(no project bank)**, and `_shared` is sent on its own: with Batch Translate, Translate active segment (Alt+T), Proofread, the chat and AutoPrompt, and to an AI assistant asking through the [MCP server](/trados/mcp-server/) (`get_supermemory_context`). Before v18/19.20.208 the dropdown and the chat said the shared bank was in use, but on most computers nothing from it was sent for such a project. What you will notice:
 
 - **Your house rules are followed on such projects** – terminology, style, the files for the target language – where they were not before.
 - **Requests there are larger** by the size of your shared bank. A shared bank over about 8,000 tokens is narrowed to what each document needs, as any large bank is.
 - **The Report says so**, where it used to say only that the bank did not exist.
 - **Nothing is sent** with **Include SuperMemory knowledge base in AI context** unticked, as before.
 - **Projects with a bank of their own are unchanged.**
+
+**Nothing is written into a bank you did not choose** *(from v18/19.20.211)*. On such a project, whatever saves into the project's bank – FigureLens, **Harvest changes**, saving a chat answer to the memory bank, Quick Add and *Add segments to SuperMemory* – first asks which bank: create the one named after the project, use an existing one, or cancel. An AI assistant's `get_tracked_changes` with `save` is refused until a bank is chosen. Before, these went into a bank called `default`, which they created. A bank you named `default` yourself is an ordinary bank and works as before.
+
+**To take a project's bank away again**, pick **(no project bank)** at the top of the Memory Bank dropdown *(from v18/19.20.211)*: only `_shared` is read from then on, and anything you save asks first. If a bank is named after the project, it is picked again the next time the project is opened; rename it if the project should stay without one. To send no SuperMemory at all, for every project, untick **Include SuperMemory knowledge base in AI context** in AI Settings.
+
+**Quick Add says so when it is about to write to `_shared`** *(from v18/19.20.211)*: the line under the bank list reads “sent with every job, for every client”, because `_shared` goes with every project. Pick the client's bank instead for anything that is true of one client only.
 
 ## Banks
 

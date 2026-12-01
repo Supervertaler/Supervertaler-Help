@@ -12,7 +12,7 @@ Some documents have a part that settles the wording of everything after it: the 
 1. Translate and review the part you want to use. Confirm the segments as you go: only confirmed segments are taken, unless you say otherwise.
 2. In the editor, select those rows by their numbers – click the first row's number, then Shift+click the last – and press **Ctrl+Alt+Shift+A**. The dialogue opens with that range filled in.
 3. In the dialogue:
-   * **Save to memory bank** – the active bank is preselected. A translation reads only the active bank (and `_shared`), so the dialogue tells you when you pick another one.
+   * **Save to memory bank** – the active bank is preselected. If the project has no bank yet, Supervertaler first asks you to create the one named after the project or pick an existing one. A translation reads only the active bank (and `_shared`), so the dialogue tells you when you pick another one.
    * **From** and **To** – the segment numbers Trados Studio shows. In a document made of several files, where each file is numbered from 1, choose the file as well. A range can run from one file into the next.
    * **Only confirmed segments** – leaves out Draft and Not Translated segments, so nothing unreviewed is passed on as approved wording. A segment without a translation is always left out.
    * **What will be written** – exactly the text that will go into the bank.
