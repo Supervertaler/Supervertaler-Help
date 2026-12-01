@@ -18,6 +18,10 @@ guesswork.
 - **Sidekick 2026.11.29.6: the update notice.** *Installation → Updating*: once a day Sidekick asks GitHub for the latest release and offers a newer one in the tray menu, downloading nothing; how to switch it off. *Settings and files*: the `[Update]` section of `settings.ini`, and the two tray menu entries. The sentence saying the tray icon follows the taskbar's theme is gone: since 2026.11.19.4 there is one icon.
 - **Sidekick 2026.11.29.6: empty model boxes.** *QuickTrans → Choosing models*: an empty box uses the engine's default and names it in grey; **Models** and **Show all models** have tooltips; unticking **Show all models** brings back the short list.
 
+## 2026-11-27
+
+- **Trados: PDFs in the chat, as the PDF or as text only (coming in 18/19.20.211).** *File Attachments*: a new section, *PDFs*. A PDF goes to the AI as the file itself by default (Claude, OpenAI, Gemini, OpenRouter) or, chosen on the attachment, as its text only; the tooltip shows what each way costs. Models that cannot read PDFs get the text; a scanned PDF cannot go to them. A new subsection, *How long attachments stay in the chat*: a document goes with its question and the next two, and the saved chat keeps no PDF files. The formats table points PDF to the new section. Also: the **▾** on the PDF label, how a sent message says *as PDF* or *as text*, the line above the chat input that names the documents still being sent and counts down, and the same file attached twice going only once.
+
 ## 2026-11-26
 
 - **Trados 18/19.20.210 released.** The "Coming in 210" notes are gone from *EverTM Matches*, *Try the example project* and *Removing MT Marks*; *EverTM* and *Keyboard shortcuts* say "from 210". *EverTM*, Learning as you work: units from Update Main Translation Memories now get their project and client. *AI Settings*, API key: the **Copy** button.
