@@ -75,7 +75,7 @@ The AI sees the text of your documents, not the pictures in them. **FigureLens**
 
 The descriptions are saved in the active memory bank, and that must be a bank of this project's own: the shared bank is read by every project, so the panel refuses to write there and instead offers **Create memory bank “<project name>” for this project and switch to it**, one click. If you already keep a bank for the project, pick it on the Chat tab first.
 
-**With no project bank chosen** (the dropdown shows *(no project bank – shared only)*), **Describe images with AI** and **Describe from the text only** ask before anything is sent: create the bank named after the project, use an existing bank, or cancel, which sends and writes nothing. Your choice becomes the project's bank *(from v18/19.20.211; before, the descriptions went into a new bank called `default`, which the dropdown did not show)*.
+**With no project bank chosen** (the dropdown shows *(no project bank)*), **Describe images with AI** and **Describe from the text only** ask before anything is sent: create the bank named after the project, use an existing bank, or cancel, which sends and writes nothing. Your choice becomes the project's bank *(from v18/19.20.211; before, the descriptions went into a new bank called `default`, which the dropdown did not show)*.
 
 Buttons that cannot run yet say why: no images in the documents and none in the chosen folder, step 1 not done, or the shared bank active. The **Document images report** link at the bottom opens the full per-image listing in the Chat tab. **Reference numbers** stays a separate link above, because it is a check on the text, not part of this pipeline.
 

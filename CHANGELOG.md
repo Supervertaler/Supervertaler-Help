@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-12-01
+
+- **Trados: the way back to no project bank, and Quick Add on `_shared` (18/19.20.211, not released yet).** *SuperMemory*: picking **(no project bank)** in the Memory Bank dropdown takes a project's bank away; the dropdown's label is now **(no project bank)** (the longer one did not fit), also on *AI Integration* and *Batch Operations*; Quick Add's line under the bank list says when an entry goes to `_shared`.
+
 ## 2026-11-28
 
 - **Trados: no "default" memory bank by fallback (18/19.20.211, not released yet).** *Batch Operations*, FigureLens: with no project bank chosen, both Describe buttons ask which bank first (create the project's, use an existing one, or cancel). *SuperMemory*: new paragraph saying nothing is written into a bank you did not choose, Quick Add and Add segments included (*Add segments* page too). *Quick Add*: "Also append to active translation prompt" starts unticked and is greyed out for a shipped prompt. *MCP Server*: `get_tracked_changes` with `save` is refused until a bank is chosen. *Obsidian setup*: the example path no longer names a `default` bank.
