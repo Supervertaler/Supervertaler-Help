@@ -105,6 +105,30 @@ Controls how long the system waits for the next digit in **Sequential** mode (in
 
 Increase the delay if you need more time between keystrokes. Decrease it if you find the pause too long when inserting single-digit terms in segments with 10+ matches. This setting has no effect in Repeated digit mode.
 
+## TermLens popup key
+
+*From v18/19.20.211.* Which key opens the floating [TermLens popup](/trados/termlens/termlens-popup/):
+
+* **Alt+L** (default) – press Alt+L.
+* **Ctrl tap** – press and release **Ctrl** on its own, as in memoQ and Supervertaler Workbench. Alt+L then does nothing.
+* **Both** – either one.
+
+:::caution
+**Running a macro or text-expander tool? Choose Alt+L.** Tools such as AutoHotkey, PhraseExpress, Wispr Flow or other dictation and keyboard tools often use Ctrl shortcuts. When such a tool catches its shortcut, it can swallow the letter, and what is left looks to Studio like a Ctrl tap. Supervertaler filters out most of these (see below), but it cannot see everything another program does, so with such a tool running the popup could still open by itself now and then. Alt+L never does.
+:::
+
+A Ctrl press only counts as a tap when:
+
+* it is short: Ctrl is held for 0.3 seconds at most;
+* nothing else happens with it: no other key (Shift and Alt included), no mouse click or scroll wheel, and no mouse button held down. Ctrl+C, Ctrl+click and Ctrl+wheel are therefore never a tap;
+* it comes from your keyboard: keys that a program types for you (a text expander, a macro, Supervertaler's own voice commands) are ignored, and so is a tap during or just after such typing;
+* it is not right after typing or clicking: a Ctrl press within a quarter of a second of another key, or half a second of a click, is ignored;
+* nothing follows it for 0.15 seconds, and Studio's editor window is still the one in front. That short wait is why the popup opens a moment after you let go of Ctrl, not at once.
+
+The tap only works with Studio's editor in front: not in a dialog, and never while you are typing in another program. A second tap closes the popup again, as Alt+L does, and **Escape** closes it as always.
+
+The **Alt+L** shortcut stays registered in Studio whichever option you choose. You can change it in **File → Options → Keyboard Shortcuts**.
+
 See [Keyboard Shortcuts](/trados/keyboard-shortcuts/) for the full reference.
 
 ---
