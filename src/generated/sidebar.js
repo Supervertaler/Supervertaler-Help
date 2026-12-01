@@ -416,6 +416,10 @@ const sidebar = [
             "link": "/memoq/prompt-editor/"
           },
           {
+            "label": "Supervertaler Chat",
+            "link": "/memoq/chat/"
+          },
+          {
             "label": "Removing MT Marks",
             "link": "/memoq/remove-mt-marks/"
           },

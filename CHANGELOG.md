@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-12-01
+
+- **memoQ: new page, *Supervertaler Chat*.** For Supervertaler for memoQ 0.1.34: the chat in the Supervertaler window. Opening it (Start menu, **memoQ → Chat with the AI**), beside the prompt on a wide screen or as a tab on a narrow one, **⧉ Pop out** with **Keep on top**; asking, choosing the model, Stop and Retry, cost, text size; what goes with each question from the memoQ project (**Segment**, **Terms**, **SuperMemory**, **Whole document**) and what it needs (the live document link); pictures; documents, with a PDF sent as PDF or as text only, how long a document keeps being sent, and the warning before a large send; saved conversations and where they are kept; privacy. In *Features (memoQ)*, after *The Supervertaler Editor*. *Supervertaler for memoQ* (the overview), *The Supervertaler Editor* and *memoQ and Trados Compared* now point to it, and no longer say memoQ has no chat.
+
 ## 2026-11-29
 
 - **Sidekick 2026.11.29.6: inserting only the text you asked for.** *AI actions → The answer*: **Insert & close** types the part of the answer the AI marked as meant for pasting; Enter does the same; when there are several versions each has a number and that digit inserts it; a selection in the answer is inserted instead; errors cannot be inserted.

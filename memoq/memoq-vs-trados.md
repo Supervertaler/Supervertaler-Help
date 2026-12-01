@@ -15,7 +15,7 @@ This page lists the differences in one place. **✓** means the plugin can do it
 | Get an AI suggestion for the segment you are on | ✓ | ✓ | – |
 | Translate a whole file in one go | ✓ | ✓ | memoQ's own **Pre-translate**, with Supervertaler as the MT engine |
 | Proofread a finished translation with AI | ✓ | ✗ | Ask an [AI assistant](/memoq/mcp-server/) to review the document, then fix the rows yourself |
-| Chat with the AI inside the CAT tool | ✓ | ✗ | Chat in Claude Desktop or ChatGPT, connected to memoQ through the [AI assistant link](/memoq/mcp-server/) |
+| Chat with the AI inside the CAT tool | ✓ | ✗ | [Supervertaler Chat](/memoq/chat/) in the Supervertaler window (from 0.1.34): it knows your segment, terms and memory bank, and pops out to sit beside the memoQ grid. Or chat in Claude Desktop or ChatGPT through the [AI assistant link](/memoq/mcp-server/) |
 | One-click prompts on the current segment (QuickLauncher) | ✓ | ✗ | – |
 | Put missing tags back into a translation (AutoTagger) | ✓ | ✗ | – |
 | Voice control (SuperVoice) | ✓ | ✗ | – |
@@ -70,6 +70,6 @@ Almost every ✗ above comes from one of a few missing doors into memoQ. Superve
 | **Read and write access to comments** | Translator's queries and source-defect notes added where they belong, on the row |
 | **Access to projects and documents**: list them, read statistics, save, export | Assistants that can work across a whole project, not just the open document |
 | **A way to start Pre-translate and Run QA, and read the QA results** | Assistants that can finish a job end to end and check their own work in memoQ's terms |
-| **A panel or window inside the memoQ editor** | A chat, proofreading results, QuickLauncher and voice control without leaving memoQ |
+| **A panel or window inside the memoQ editor** | Supervertaler Chat, proofreading results, QuickLauncher and voice control docked in memoQ itself, rather than in a window beside it |
 
 If you know of a memoQ feature or API that already covers one of these, please [get in touch](/trados/support/).

@@ -109,6 +109,7 @@
 * [Self-learning Translation](memoq/self-learning.md)
 * [Local and Cloud Models](memoq/local-models.md)
 * [The Supervertaler Editor](memoq/prompt-editor.md)
+* [Supervertaler Chat](memoq/chat.md)
 * [Removing MT Marks](memoq/remove-mt-marks.md)
 * [Showing Your Changes as Tracked Changes](memoq/tracked-changes.md)
 * [Supervertaler MCP Server (Claude Desktop, ChatGPT)](memoq/mcp-server.md)

@@ -4,6 +4,8 @@ title: "The Supervertaler Editor"
 
 memoQ gives an add-in no window of its own, so everything Supervertaler needs a window for lives in one that runs alongside memoQ: the **Supervertaler editor**. Open it from the Start menu – it is called **Supervertaler for memoQ** there – or with **Edit…** in memoQ's own Supervertaler options dialog.
 
+It is also where you talk to the AI: [Supervertaler Chat](/memoq/chat/) sits beside the prompt (from v0.1.34).
+
 It is where you choose what memoQ uses for each job (model, prompt, memory bank, termbases), edit the **shared Supervertaler prompt library** – the same folder of prompts the Trados plugin uses, so a prompt tuned in one tool is available in the other – draft prompts with [AutoPrompt](#autoprompt-drafting-a-prompt-for-the-open-project), describe a document's figures with [FigureLens](#figurelens), watch what the plugin is doing in the [Activity window](#the-activity-window), connect [AI assistants](/memoq/mcp-server/#setting-it-up) and manage your [licence](/memoq/licensing/).
 
 It also [removes MT marks](/memoq/remove-mt-marks/) from documents you have exported, so that rows you reworked no longer say they came from machine translation.
@@ -27,9 +29,9 @@ Open **Supervertaler for memoQ** from the Start menu, or press **Edit…** besid
 <!-- screenshot: the editor with the tree on the left, a prompt open on the right -->
 
 - **Left:** the library as a tree, folders and prompts, and below them your **Memory banks** with the files in each – `_shared` first, marked *always sent*. Select a prompt or a bank file to open it.
-- **Right:** name, description, which product it is for, sort order, and the prompt text with Markdown headings and `{{PLACEHOLDERS}}` highlighted.
+- **Right:** name, description, which product it is for, sort order, and the prompt text with Markdown headings and `{{PLACEHOLDERS}}` highlighted. Beside it, [Supervertaler Chat](/memoq/chat/) – or, in a narrower window, the two as tabs, **Prompt** and **Chat**.
 - **Toolbar, left:** New, Save, Placeholder, AutoPrompt.
-- **Toolbar, right:** whether Pre-translate goes to Claude Desktop, and the [Activity window](#the-activity-window). Everything else is on the menus: **File** for the library, **memoQ** for the open job, **Settings** for [Translation settings](#settings) and [Connect AI assistant](/memoq/mcp-server/#setting-it-up), and **Help** for this documentation and your [licence](/memoq/licensing/).
+- **Toolbar, right:** whether Pre-translate goes to Claude Desktop, and the [Activity window](#the-activity-window). Everything else is on the menus: **File** for the library, **memoQ** for the open job (including **Chat with the AI**), **Settings** for [Translation settings](#settings) and [Connect AI assistant](/memoq/mcp-server/#setting-it-up), and **Help** for this documentation and your [licence](/memoq/licensing/).
 
 The **Claude Desktop** button on the right is a switch, not a command, and its caption says which mode is *on* rather than what pressing it would do. It decides what Pre-translate does with rows nothing was staged for – translate them through your API key (off) or leave them as they are for the chat (on) – so it is worth a glance before a long run. It is the same setting as **Settings → Pre-translate via Claude Desktop**, and as the checkbox in memoQ’s own dialog – change it anywhere and all three follow.
 
