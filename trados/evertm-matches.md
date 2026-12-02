@@ -37,7 +37,7 @@ For the match you select:
 
 - **Found in**: a tag for each place that has this translation: green **EverTM**, and a blue tag for each Studio TM.
 - **EverTM entry** (or **Studio TM entry**, for a match only a Studio TM has): every field with all its values (Project, Client, Subject, End client, Document, Note), who created and last changed it and when, when it went into EverTM, and its language variants. A Studio TM entry also gives the TM's file or server address.
-- **Came from**: where EverTM got the entry, in words. "Confirmed in Studio project BRANTS (HELLO-003)" means EverTM learned it when you confirmed the segment in that project; "imported from Studio TM Acme.sdltm" and "imported from TMX file Acme.tmx" are imports; a Workbench TM's name is shown as it is. This is history. **Found in** is where the translation is now.
+- **Came from**: where EverTM got the entry, in words. "Confirmed in Studio project Acme (PROJ-003)" means EverTM learned it when you confirmed the segment in that project; "imported from Studio TM Acme.sdltm" and "imported from TMX file Acme.tmx" are imports; a Workbench TM's name is shown as it is. This is history. **Found in** is where the translation is now.
 - Whether a number was replaced, and whether the formatting couldn't be placed.
 
 Drag the line between the list and the details to give either more room.

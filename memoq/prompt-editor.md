@@ -49,7 +49,7 @@ Then four things memoQ will apply to every translation:
 
 **Model**, **Prompt** and **Bank**. Click any of them to change it. Each opens a list with a filter box rather than a dropdown menu, because they grow with the work – a prompt library reaches forty entries quickly, and a bank per client does the same. The bank can also be set to nothing.
 
-**Termbases** is the fourth row, and it is a summary rather than a picker: *BRANTS (project) + BEIJER · 1 of 2 to the model* – which termbases are ticked for this project, which of them is the project's, and how many reach the model. A termbase selection is a set, and a dropdown cannot hold one; clicking the row opens the [Termbases window](/memoq/terminology/#the-termbases-window), which can. It reads *none* in grey when terminology is off.
+**Termbases** is the fourth row, and it is a summary rather than a picker: *ACME (project) + BEIJER · 1 of 2 to the model* – which termbases are ticked for this project, which of them is the project's, and how many reach the model. A termbase selection is a set, and a dropdown cannot hold one; clicking the row opens the [Termbases window](/memoq/terminology/#the-termbases-window), which can. It reads *none* in grey when terminology is off.
 
 These are the choices that change between jobs, which is why they are here rather than in Translation settings: they are what the model knows before it is shown a segment. Each is also the same setting memoQ’s own dialog shows, so either place can change it.
 

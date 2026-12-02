@@ -10,6 +10,7 @@ guesswork.
 
 ## 2026-12-02
 
+- **Placeholder names in examples.** *memoQ prompt editor*, *memoQ terminology* and *EverTM Matches* used a real termbase and project name in their examples; they now use Acme.
 - **Trados 18/19.20.211 released.** The "Coming in 211" notes are gone from *File Attachments*, *TermLens* and *TermLens popup*.
 
 ## 2026-12-01

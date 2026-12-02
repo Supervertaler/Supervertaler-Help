@@ -67,7 +67,7 @@ After that, a termbase you tick Read in the [Termbases window](#the-termbases-wi
 
 **In the prompt.** From the termbases ticked AI only: approved terms are sent as the client's preferred wording, forbidden terms as absolute constraints. While an AutoPrompt-drafted prompt is selected, only the forbidden terms travel – the prompt's own locked table is the authority. See [A drafted prompt is the only source of terminology](/memoq/prompt-editor/#a-drafted-prompt-is-the-only-source-of-terminology).
 
-**In the context bar.** The prompt editor's **Termbases** row summarises the selection – *BRANTS (project) + BEIJER · 1 of 2 to the model* – and opens the window when clicked.
+**In the context bar.** The prompt editor's **Termbases** row summarises the selection – *ACME (project) + BEIJER · 1 of 2 to the model* – and opens the window when clicked.
 
 **For Claude, if you use the [MCP server](/memoq/mcp-server/).** Every row your cursor lands on is looked up by this plugin whatever MT engine is selected, and Supervertaler remembers each one – so a document you pre-translated with Google or from TM alone still becomes visible to Claude as you walk through it. Claude can look terms up, and add a term straight into the project termbase: *"we agreed* draagarm *=* support arm *– add it"*.
 
