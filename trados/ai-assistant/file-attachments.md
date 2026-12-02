@@ -43,10 +43,6 @@ Up to **5 documents** per message, **20 MB** maximum per file (the PDFs in one m
 
 ## PDFs
 
-:::note[Coming in v18/19.20.211]
-Until then, a PDF is always sent as the text extracted from it, and a scanned PDF cannot be attached.
-:::
-
 A PDF can go to the AI in two ways. Click the PDF under the chat input to choose; the label on it shows the choice, and its **▾** means it opens this menu. After you send, your message in the chat says how each PDF went, for example *(1.1 MB, as PDF)* or *(1.1 MB, as text)*.
 
 | Choice | What the AI gets | Good for |

@@ -135,10 +135,6 @@ Quick-add shortcuts use the currently selected source text and the corresponding
 
 ### Segment comments
 
-:::note[Coming in v18/19.20.211]
-Comments in TermLens arrive in Supervertaler for Trados 18/19.20.211, which is not released yet. This section describes them ahead of the release.
-:::
-
 When the active segment has Studio comments, TermLens shows them below the terms, one card per comment, side by side. There is no need to open Studio's Comments pane or its Edit Comment window to read one. A segment without comments looks exactly as before: no empty box, no extra space.
 
 Each card shows:
