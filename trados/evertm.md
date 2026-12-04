@@ -186,7 +186,7 @@ From v18/19.20.212, the **EverTM browser** lists EverTM's translation units in a
 - **Delete** removes the selected rows (at most 1,000 at a time) from EverTM, as **Remove from EverTM** does in EverTM Matches: from EverTM only, never from your Studio TMs. They are listed under **Removed translations**, where you can restore them, and **Undo** brings back the last deletion or edit.
 - **Every copy of the same words.** EverTM treats a translation – the same source and target words – as one, whatever copies it holds of it (from several TMs, in other variants or directions). Editing or deleting one row edits or deletes all of them, so the list can change by more than the row you selected.
 - **Export these to TMX...** saves what the list shows – its language pair, search and filters – as a TMX file, in the background, as [Exporting](#exporting) describes. The order of the list is not kept.
-- **Large memories.** The list reads only the rows you can see, so scrolling stays quick at any size. Searching and sorting run in the background, and **Stop** stops them. With about 900,000 translation units a search or sort takes about a second; with 7 million, 3 to 13 seconds.
+- **Large memories.** The list reads only the rows you can see, so scrolling stays quick at any size. Searching and sorting run in the background, and **Stop** stops them. With about 900,000 translation units a search or sort takes one or two seconds; with 7 million, from a few seconds to about 15 (Studio 2022 and 2024 are the slower ones).
 
 ## What EverTM keeps
 
