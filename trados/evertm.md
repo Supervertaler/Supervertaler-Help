@@ -179,13 +179,13 @@ From v18/19.20.212, the **EverTM browser** lists EverTM's translation units in a
 
 - **One language pair at a time.** Choose it at the top left, in either direction: EverTM holds each pair once and shows it the way round you choose, whatever direction a translation unit was stored in.
 - **Columns:** Source, Target, Project, Client, Subject, Document, Where from, Created, Changed, Changed by and Added to EverTM. Formatting tags show as numbered markers (‹1›…‹/1›), as in the EverTM Matches Edit window, and a line break as ¶.
-- **Search** finds text in the source and target, or in only one of them (the box next to it). Case is ignored for the letters A–Z; accented letters must match.
+- **Search** finds text in the source and target, or in only one of them (the box next to it), and marks it in yellow in the list. Case is ignored for the letters A–Z; accented letters must match.
 - **Filters.** Type in **Project**, **Client**, **End client**, **Subject**, **Document** or **User** to keep only translation units whose field contains that text; open a box to choose from the values EverTM holds. Tick **Created from**, **to**, **Changed from** or **to** to limit the dates (whole days, in your own time zone). **Clear filters** empties them all. The status line says how many translation units are shown, of how many in the pair.
 - **Sort** by clicking a column heading; click again to reverse it. The list starts with the most recently changed first.
 - **Edit...** (or double-click a row) opens the same Edit window as in EverTM Matches: the source, target and fields, with the tags kept.
 - **Delete** removes the selected rows (at most 1,000 at a time) from EverTM, as **Remove from EverTM** does in EverTM Matches: from EverTM only, never from your Studio TMs. They are listed under **Removed translations**, where you can restore them, and **Undo** brings back the last deletion or edit.
 - **Every copy of the same words.** EverTM treats a translation – the same source and target words – as one, whatever copies it holds of it (from several TMs, in other variants or directions). Editing or deleting one row edits or deletes all of them, so the list can change by more than the row you selected.
-- **Export these to TMX...** saves what the list shows – its language pair, search and filters – as a TMX file, in the background, as [Exporting](#exporting) describes. The order of the list is not kept.
+- **Export these to TMX...** saves every row of the list, not only the selected ones: what the list shows – its language pair, search and filters – as a TMX file, in the background, as [Exporting](#exporting) describes. The order of the list is not kept.
 - **Large memories.** The list reads only the rows you can see, so scrolling stays quick at any size. Searching and sorting run in the background, and **Stop** stops them. With about 900,000 translation units a search or sort takes one or two seconds; with 7 million, from a few seconds to about 15 (Studio 2022 and 2024 are the slower ones).
 
 ## What EverTM keeps
