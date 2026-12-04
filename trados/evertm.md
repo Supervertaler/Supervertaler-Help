@@ -58,14 +58,18 @@ EverTM is meant to become the one place for everything you have ever translated:
 
 - **[EverTM Matches](/trados/evertm-matches/), a pane of its own in Studio's Editor.** EverTM's matches with the differences highlighted and a one-line summary under each (client, project, date); the selected match's details, with where EverTM got it; its older translations on request. Insert a match with Alt+Shift+1–9, **remove** a wrong translation from EverTM or **edit** one, with Undo and a list to restore from. Optionally your project's Studio TMs' matches too, clearly marked, so it can take the place of Studio's Translation Results.
 
+### New in v18/19.20.212
+
+- **[Browse EverTM](#browsing-evertm), a window that lists every translation unit like a spreadsheet.** Search, filter by project, client, subject, document, user and dates, sort by any column, edit or delete translation units, and export what the list shows to TMX.
+- **Export to TMX can filter** by the same fields and dates.
+
 ### Planned
 
-- **A manager for EverTM.** Browse what EverTM holds by client, end client, project, subject or where it came from, with the number of translation units in each. Export just the part you need – all patent work for one client, say – to a TMX file.
 - **A profile per project.** Tell EverTM what a project is – its client and subject – and it tags the translations you confirm with them. The same profile limits EverTM's matches to work that fits: patents only, for example, or never medical texts. It applies everywhere EverTM is used – Translation Results, Analyze, Pre-translate, Batch Translate and EverTM Matches. Translation units without any information always pass, and a switch shows the matches that were left out. Projects made from the same Studio template share a profile.
 - **Keeping language variants apart, if you want to.** Each translation unit remembers the language variant it came with (nl-BE, en-GB and so on), but EverTM mixes the variants when it looks for matches: one memory serves them all. That suits translators who adapt UK or US spelling at the end anyway. For those who would rather keep variants apart, as with separate Studio TMs, a **Language variants** setting will offer three choices: mix them (as now, and the default), mark matches from another variant down by a penalty you choose (an en-US match showing 98% in an en-GB project, say), or offer only matches in the project's exact variant. It can be set per project.
 - **Re-tagging in bulk**, for translation units that came in without information.
 - **Context matches**, where the previous segment matches too.
-- **Cleaning up:** finding near-duplicates. (Correcting or removing a single translation unit comes with [EverTM Matches](/trados/evertm-matches/) in v18/19.20.210.)
+- **Cleaning up:** finding near-duplicates. (Correcting or removing translation units comes with [EverTM Matches](/trados/evertm-matches/) in v18/19.20.210 and [Browse EverTM](#browsing-evertm) in v18/19.20.212.)
 
 ## Your own TMs always come first
 
@@ -162,10 +166,27 @@ Install the same version in every Studio you use with EverTM: an older version s
 To take your memory elsewhere – another CAT tool, a colleague, a backup you can read – select EverTM in the project's TM list, click **Settings...** and then **Export TMX...**.
 
 - **Choose what to export.** The window lists what EverTM holds by where it came from (each TMX or TM file, "workbench", "studio" for segments you confirmed), with the number of translation units. Choose a language pair or **All language pairs**, tick the sources you want (**Select all** / **Select none**), click **Export...** and pick where to save the TMX file.
+- **Filter by fields and dates** (from v18/19.20.212). Below the list, type in **Project**, **Client**, **End client**, **Subject**, **Document** or **User** to export only translation units whose field contains that text (case is ignored; open the box to choose from the values EverTM holds), and tick **Created from**, **to**, **Changed from** or **to** to limit the dates. The window counts what will be exported before you start. Leave everything empty to export all of it.
+- **From Browse EverTM.** To export exactly what you have searched and filtered for, use **Export these to TMX...** in [Browse EverTM](#browsing-evertm).
 - **What the file holds.** A standard TMX 1.4 file. Each translation unit is written in the direction and language variants it was first stored with, with its formatting tags, its fields (Project, Client, Subject and so on), when it was created and changed and by whom (where EverTM knows), the date it went into EverTM, and where it came from. Older translations that EverTM hides in Studio are exported too.
 - **Back in, unchanged.** Import the file into EverTM again – on another PC, say – and you get exactly the same translation units back, with their formatting, dates and fields.
 - **Keep working.** The export runs in the background; you can go on translating, in that Studio and in others. With 10 million translation units it takes about 4 minutes and gives a 3.5 GB file.
 - **Stop leaves nothing.** Click **Stop** and the half-written file is removed: you never end up with a partial TMX.
+
+## Browsing EverTM
+
+From v18/19.20.212, the **EverTM browser** lists EverTM's translation units in a window like a spreadsheet, so you can find, correct and remove them, or export a part of them. Open it with **Browse...** in [EverTM's window](#evertms-window), or with **Options → Browse EverTM...** in the [EverTM Matches](/trados/evertm-matches/) pane. It stays open while you work in Studio.
+
+- **One language pair at a time.** Choose it at the top left, in either direction: EverTM holds each pair once and shows it the way round you choose, whatever direction a translation unit was stored in.
+- **Columns:** Source, Target, Project, Client, Subject, Document, Where from, Created, Changed, Changed by and Added to EverTM. Formatting tags show as numbered markers (‹1›…‹/1›), as in the EverTM Matches Edit window, and a line break as ¶.
+- **Search** finds text in the source and target, or in only one of them (the box next to it). Case is ignored for the letters A–Z; accented letters must match.
+- **Filters.** Type in **Project**, **Client**, **End client**, **Subject**, **Document** or **User** to keep only translation units whose field contains that text; open a box to choose from the values EverTM holds. Tick **Created from**, **to**, **Changed from** or **to** to limit the dates (whole days, in your own time zone). **Clear filters** empties them all. The status line says how many translation units are shown, of how many in the pair.
+- **Sort** by clicking a column heading; click again to reverse it. The list starts with the most recently changed first.
+- **Edit...** (or double-click a row) opens the same Edit window as in EverTM Matches: the source, target and fields, with the tags kept.
+- **Delete** removes the selected rows (at most 1,000 at a time) from EverTM, as **Remove from EverTM** does in EverTM Matches: from EverTM only, never from your Studio TMs. They are listed under **Removed translations**, where you can restore them, and **Undo** brings back the last deletion or edit.
+- **Every copy of the same words.** EverTM treats a translation – the same source and target words – as one, whatever copies it holds of it (from several TMs, in other variants or directions). Editing or deleting one row edits or deletes all of them, so the list can change by more than the row you selected.
+- **Export these to TMX...** saves what the list shows – its language pair, search and filters – as a TMX file, in the background, as [Exporting](#exporting) describes. The order of the list is not kept.
+- **Large memories.** The list reads only the rows you can see, so scrolling stays quick at any size. Searching and sorting run in the background, and **Stop** stops them. With about 900,000 translation units a search or sort takes about a second; with 7 million, 3 to 13 seconds.
 
 ## What EverTM keeps
 
