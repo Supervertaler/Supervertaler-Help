@@ -9,6 +9,8 @@ A filter shows only the units you are looking for. Tulip filters as you type or 
 
 Click in the filter box, or press `Ctrl+F`, and type. Tulip shows the units with that text in the source or the target. Capitals do not matter.
 
+What the filter found is marked in yellow in the rows, so you can see at a glance where in a long segment the text is.
+
 Tick **Regular expression** to have the text read as a regular expression: `valve[s]?\b`, `^The `, `\d+ mm`.
 
 ### The row under the filter box
@@ -20,7 +22,7 @@ The lists and date boxes under the filter box narrow the result down without typ
 | **Search in** | with the typed text in **Source and target**, or only in **Source** or **Target** |
 | **Changed by** | last changed by the user you select |
 | **Created by** | created by the user you select |
-| **Changed from** and **to** | last changed in that period, both days included. Tick a date box to use it |
+| **Changed from** and **to** | last changed in that period, both days included. Tick the box in front of a date to use it; a date that is not ticked is greyed and does not count |
 
 The two lists of users are filled from the file itself, and each name has its number of units behind it. They are ready a moment after the file has finished loading; until then they show only **Anyone**. A list holds at most the 300 users with the most units – any other user can still be found with the `by:` keyword below.
 
