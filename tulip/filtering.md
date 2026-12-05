@@ -19,7 +19,7 @@ The lists and date boxes under the filter box narrow the result down without typ
 
 | Choice | Shows the units |
 | --- | --- |
-| **Search in** | with the typed text in **Source and target**, or only in **Source** or **Target** |
+| **Search in** | with the typed text in both languages, or only in one. The list names the file's own languages, for example **Dutch and English**, **Dutch**, **English** |
 | **Changed by** | last changed by the user you select |
 | **Created by** | created by the user you select |
 | **Changed from** and **to** | last changed in that period, both days included. Tick the box in front of a date to use it; a date that is not ticked is greyed and does not count |
@@ -47,6 +47,8 @@ Keywords can be combined with each other and with ordinary text, and a unit must
 ```
 by:USER1 changed>2025 valve
 ```
+
+The keywords are `source:` and `target:` for every file, whatever its languages are.
 
 Put quotation marks round a value with a space in it: `by:"Jan Jansen"`.
 

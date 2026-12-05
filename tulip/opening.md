@@ -20,11 +20,11 @@ Trados Studio does not need to be installed to open a `.sdltm` file.
 
 ### What you see
 
-Each row is one translation unit, with the source on the left and the target on the right. Rows are as tall as their text, so long segments are shown in full.
+Each row is one translation unit, with the source on the left and the target on the right. The column headings name the two languages as the file gives them, for example *Dutch (Netherlands) (nl-NL) – source* and *English (United Kingdom) (en-GB) – target*. Rows are as tall as their text, so long segments are shown in full.
 
 Formatting tags inside a segment are shown as small markers such as `‹bpt1›`, so you can see where they are without reading the code behind them.
 
-Select a row and the panel at the side shows that unit's details: when it was created and last changed, by whom, and the length of the source and the target.
+Select a row and the panel at the side shows that unit's details: when it was created and last changed, by whom, and the length of the text in each language.
 
 The status bar at the bottom shows how many units the file holds and, when a filter is on, how many of them are shown.
 
