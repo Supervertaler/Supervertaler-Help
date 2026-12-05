@@ -20,7 +20,7 @@
  * `label.includes(product.label)`.
  */
 
-export type ProductId = 'trados' | 'memoq' | 'sidekick' | 'workbench';
+export type ProductId = 'trados' | 'memoq' | 'sidekick' | 'workbench' | 'tulip';
 
 export interface Product {
   id: ProductId;
@@ -78,6 +78,17 @@ export const PRODUCTS: Product[] = [
     emoji: '🖥️',
     icon: '/product-icons/sv-workbench.svg',
     llmsSubset: '/_llms-txt/supervertaler-workbench.txt',
+  },
+  {
+    id: 'tulip',
+    label: 'Tulip',
+    fullName: 'Supervertaler Tulip',
+    emoji: '🌷',
+    icon: '/product-icons/sv-tulip.svg',
+    llmsSubset: '/_llms-txt/supervertaler-tulip.txt',
+    banner:
+      '<strong>Supervertaler Tulip is under active development and will be released soon.</strong> ' +
+      'These pages describe what works today and will change as it does.',
   },
 ];
 

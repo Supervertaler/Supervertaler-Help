@@ -25,7 +25,7 @@ export const collections = {
   docs: defineCollection({
     loader: glob({
       pattern: [
-        '{trados,memoq,sidekick,workbench}/**/*.{md,mdx}',
+        '{trados,memoq,sidekick,workbench,tulip}/**/*.{md,mdx}',
         'index.mdx',
         'names.md',
       ],

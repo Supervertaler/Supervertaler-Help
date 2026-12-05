@@ -1025,6 +1025,44 @@ const sidebar = [
         ]
       }
     ]
+  },
+  {
+    "label": "🌷 Supervertaler Tulip",
+    "collapsed": false,
+    "items": [
+      {
+        "label": "Get Started (Tulip)",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "Supervertaler Tulip",
+            "link": "/tulip/"
+          },
+          {
+            "label": "Installation",
+            "link": "/tulip/installation/"
+          }
+        ]
+      },
+      {
+        "label": "Features (Tulip)",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "Opening a translation memory",
+            "link": "/tulip/opening/"
+          },
+          {
+            "label": "Filtering",
+            "link": "/tulip/filtering/"
+          },
+          {
+            "label": "Editing and saving",
+            "link": "/tulip/editing/"
+          }
+        ]
+      }
+    ]
   }
 ];
 export default sidebar;

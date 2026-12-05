@@ -277,3 +277,14 @@
 * [User Data Folder](workbench/reference/data-folder.md)
 * [Changelog](workbench/reference/changelog.md)
 * [Contributing](workbench/reference/contributing.md)
+
+## 🌷 Get Started (Tulip)
+
+* [Supervertaler Tulip](tulip/README.md)
+* [Installation (Tulip)](tulip/installation.md)
+
+## 🌷 Features (Tulip)
+
+* [Opening a translation memory](tulip/opening.md)
+* [Filtering](tulip/filtering.md)
+* [Editing and saving](tulip/editing.md)

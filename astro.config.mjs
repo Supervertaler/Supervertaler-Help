@@ -129,7 +129,10 @@ export default defineConfig({
             'multi-engine translation, AI actions and terminology searches ' +
             'over any application. Supervertaler Workbench is a free, ' +
             'open-source standalone CAT tool with AI translation, translation ' +
-            'memory, terminology and QA.',
+            'memory, terminology and QA. Supervertaler Tulip is a small Windows ' +
+            'program for looking around in translation memories (TMX and Trados ' +
+            '.sdltm) and editing TMX files; it is under development and not ' +
+            'released yet.',
           optionalLinks: [
             {
               label: 'supervertaler.com',
@@ -182,6 +185,12 @@ export default defineConfig({
               description:
                 'Docs for the standalone Workbench app only',
               paths: ['workbench/**'],
+            },
+            {
+              label: 'Supervertaler Tulip',
+              description:
+                'Docs for the Tulip translation memory viewer and editor only',
+              paths: ['tulip/**'],
             },
           ],
         }),

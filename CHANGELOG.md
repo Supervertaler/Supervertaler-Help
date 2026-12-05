@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-12-05
+
+- **New product section: Supervertaler Tulip.** Five pages for the translation memory viewer and editor that is being built: *Supervertaler Tulip*, *Installation*, *Opening a translation memory*, *Filtering* and *Editing and saving*. Every Tulip page carries a banner saying it is under active development and will be released soon; the home page has a card for it. Tulip is the fifth product in `src/products.ts`, with its own sidebar group, search badge and llms.txt subset.
+
 ## 2026-12-02
 
 - **Placeholder names in examples.** *memoQ prompt editor*, *memoQ terminology* and *EverTM Matches* used a real termbase and project name in their examples; they now use Acme.
