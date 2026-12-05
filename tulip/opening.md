@@ -28,6 +28,8 @@ Select a row and the panel at the side shows that unit's details: when it was cr
 
 The status bar at the bottom shows how many units the file holds and, when a filter is on, how many of them are shown.
 
+Tulip opens where you last closed its window: the same place, the same size, and filling the screen if it did then. The first time, or when the screen it was on is no longer connected, it opens in the middle of the screen you started it from.
+
 ### Large files
 
 The first rows appear at once. The rest of the file loads behind them, and you can scroll and read in the meantime. A filter and the lists of users cover the whole file once loading has finished.
