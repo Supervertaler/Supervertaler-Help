@@ -27,7 +27,7 @@ The same text can be stored in a file in more than one way, and on screen you ca
 
 The yellow marks cover the text as it is in the file. Tulip only compares this way: what is shown, edited and saved stays exactly as it is in the file.
 
-To look for one of these characters on purpose – only the units with a non-breaking space, or only `m²` and not `m2` – tick **Regular expression**. A regular expression is compared exactly, character for character. Paste the character into the filter box, or write it by its number: ` ` is a non-breaking space, ` ` a narrow one.
+To look for one of these characters on purpose – only the units with a non-breaking space, or only `m²` and not `m2` – tick **Regular expression**. A regular expression is compared exactly, character for character. Paste the character into the filter box, or write it by its number: `\u00A0` is a non-breaking space, `\u202F` a narrow one.
 
 ### The row under the filter box
 
