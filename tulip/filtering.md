@@ -13,6 +13,22 @@ What the filter found is marked in yellow in the rows, so you can see at a glanc
 
 Tick **Regular expression** to have the text read as a regular expression: `valve[s]?\b`, `^The `, `\d+ mm`.
 
+### Text that looks the same is found
+
+The same text can be stored in a file in more than one way, and on screen you cannot tell the difference. Tulip finds it however it was stored:
+
+| You type | Tulip also finds |
+| --- | --- |
+| `café` | the same word with the accent stored as a separate character after the e |
+| `5 mm`, with an ordinary space | the same with a non-breaking space or a narrow non-breaking space |
+| `filter` | the word written with the ligature ﬁ, or in full-width letters (ｆｉｌｔｅｒ) |
+| `m2` | `m²` – and the other way round |
+| `...` | the single character … – and the other way round |
+
+The yellow marks cover the text as it is in the file. Tulip only compares this way: what is shown, edited and saved stays exactly as it is in the file.
+
+To look for one of these characters on purpose – only the units with a non-breaking space, or only `m²` and not `m2` – tick **Regular expression**. A regular expression is compared exactly, character for character. Paste the character into the filter box, or write it by its number: ` ` is a non-breaking space, ` ` a narrow one.
+
 ### The row under the filter box
 
 The lists and date boxes under the filter box narrow the result down without typing:
@@ -56,6 +72,7 @@ Dates are always written year first: `2025`, `2025-06` or `2025-06-01`.
 
 ### Good to know
 
+- **Ordinary text is compared loosely, a regular expression exactly.** See *Text that looks the same is found* above. This goes for `source:` and `target:` too.
 - **Lists and keywords add up.** A unit is shown when it passes what is chosen in the row and what is typed in the box.
 - **A list is exact, a keyword is not.** A user selected from a list is that exact name. `by:jan` finds every user with *jan* in the name.
 - **Other colons are ordinary text.** Only the keywords in the table are keywords: `http://example.com` or `note:` is looked for as text.
