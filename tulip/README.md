@@ -15,6 +15,8 @@ Tulip cannot be downloaded yet. It is being built and tested now, and these page
 
 **Opens at once, whatever the size.** The first rows are on screen straight away, and the rest of the file loads behind them while you scroll. A file of a million units loads in 5 to 20 seconds and uses about 80 MB of memory. See [Opening a translation memory](/tulip/opening/).
 
+**Shows what is in a Trados package.** Right-click a package and see its exact languages, its translation memories, its termbases and its files on one screen, without opening it in Trados. See [Looking inside a Trados package](/tulip/packages/).
+
 **Filters without typing.** Lists and date boxes under the filter box narrow the rows down: text in the source, the target or both, who changed or created a unit, and when. The same can be typed as short keywords. See [Filtering](/tulip/filtering/).
 
 **Edits a TMX in the grid.** Double-click a cell, type, press Enter. Saving changes only the segments you edited and leaves everything else in the file as it was. See [Editing and saving](/tulip/editing/).
@@ -32,5 +34,6 @@ Tulip cannot be downloaded yet. It is being built and tested now, and these page
 
 - [Installation](/tulip/installation/) – the installer, and opening files with a double-click
 - [Opening a translation memory](/tulip/opening/) – what Tulip opens and what you see
+- [Looking inside a Trados package](/tulip/packages/) – languages, memories, termbases and files at a glance
 - [Filtering](/tulip/filtering/) – the lists, the dates and the keywords
 - [Editing and saving](/tulip/editing/) – correcting a TMX

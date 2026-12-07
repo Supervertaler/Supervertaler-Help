@@ -12,6 +12,8 @@ Tulip opens two kinds of translation memory:
 
 Trados Studio does not need to be installed to open a `.sdltm` file.
 
+Tulip also opens Trados packages, and the translation memories inside them – see [Looking inside a Trados package](/tulip/packages/).
+
 ### Three ways to open a file
 
 - Double-click it in Windows – see [Installation](/tulip/installation/) for setting that up.

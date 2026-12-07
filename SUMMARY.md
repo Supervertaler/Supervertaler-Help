@@ -286,5 +286,6 @@
 ## 🌷 Features (Tulip)
 
 * [Opening a translation memory](tulip/opening.md)
+* [Looking inside a Trados package](tulip/packages.md)
 * [Filtering](tulip/filtering.md)
 * [Editing and saving](tulip/editing.md)

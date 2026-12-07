@@ -1053,6 +1053,10 @@ const sidebar = [
             "link": "/tulip/opening/"
           },
           {
+            "label": "Looking inside a Trados package",
+            "link": "/tulip/packages/"
+          },
+          {
             "label": "Filtering",
             "link": "/tulip/filtering/"
           },
