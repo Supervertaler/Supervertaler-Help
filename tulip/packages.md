@@ -34,10 +34,12 @@ From top to bottom, in the order the questions usually come:
 | Column | What it tells you |
 | --- | --- |
 | The language pair | Which pair the memory is for, for example *en-GB → nl-NL*. Empty when the package does not tie it to one pair |
-| *Main memory* | A memory the project looks things up in |
-| *Project memory* | A memory made for this project |
-| *not in the package* | The project refers to this memory, but whoever made the package did not put it in |
+| *In the package* | The memory's file is in the package. Double-click it to look inside |
+| *In the package (the project's own memory)* | The same, for a project memory: one made for this project and filled as it is translated |
+| *Not in the package: the project only refers to it* | The project uses this memory, but whoever made the package did not put the file in. Only its name is known, so there is nothing to open. This is usual for a return package |
 | *Not a file: on a server, or machine translation* | A memory on a server, or a machine translation service. Only its kind and the server's name are shown |
+
+When none of the memories is in the package, the heading says so: *Translation memories (1) – none of them is in the package*.
 
 **The termbases**, by name, each marked *In the package* or *Not in the package*.
 
