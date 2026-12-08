@@ -3,14 +3,25 @@ title: "Opening a translation memory"
 description: "Which files Supervertaler Tulip opens, what the window shows, and what happens with very large, damaged or locked files."
 ---
 
-Tulip opens two kinds of translation memory:
+Tulip opens two kinds of translation memory, and the bilingual file of Phrase:
 
 | File | What you can do |
 | --- | --- |
 | TMX (`.tmx`) | Look, filter, edit and save |
 | Trados Studio translation memory (`.sdltm`) | Look and filter. It is opened read-only and is never changed |
+| Phrase bilingual file (`.mxliff`) | Look and filter. It is opened read-only and is never changed |
 
 Trados Studio does not need to be installed to open a `.sdltm` file.
+
+### Phrase files
+
+A Phrase file (`.mxliff`, from Phrase TMS, formerly Memsource) is shown one segment to a row, with the date and user of its creation and last change, and can be filtered like a translation memory. A file with several jobs joined shows them one after the other.
+
+- Tags are shown the way Phrase's own editor writes them, such as `{1}` and `{b>bold<b}`, not as Tulip's small markers.
+- A segment's status, match score and lock are not shown yet, nor are the suggestions stored with it.
+- Other bilingual files, such as those of Trados Studio and memoQ, cannot be opened yet. Tulip says so if you try.
+
+### Trados packages
 
 Tulip also opens Trados packages, and the translation memories inside them – see [Looking inside a Trados package](/tulip/packages/).
 

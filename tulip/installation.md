@@ -32,6 +32,10 @@ The two file types are set separately, so do this once for `.tmx` and once for `
 
 For Trados packages (`.sdlppx`, `.sdlrpx`) the installer adds **View in Tulip** to the right-click menu, and Tulip to **Open with**. A double-click on a package stays with Trados Studio. See [Looking inside a Trados package](/tulip/packages/).
 
+### Phrase files
+
+For Phrase files (`.mxliff`) the installer adds Tulip to **Open with**. A double-click stays with the program that opens them now.
+
 ### Installing a newer version
 
 Tulip does not update itself. To get a newer version, close Tulip and run the new installer: it goes over the old version, and your choice for double-clicking stays as it is.
