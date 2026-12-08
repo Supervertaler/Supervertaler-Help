@@ -30,11 +30,11 @@ The two file types are set separately, so do this once for `.tmx` and once for `
 
 ### Trados packages
 
-For Trados packages (`.sdlppx`, `.sdlrpx`) the installer adds **View in Tulip** to the right-click menu, and Tulip to **Open with**. A double-click on a package stays with Trados Studio. See [Looking inside a Trados package](/tulip/packages/).
+For Trados packages (`.sdlppx`, `.sdlrpx`) the installer adds **View in Tulip** and **Unpack with Tulip** to the right-click menu, and Tulip to **Open with**. A double-click on a package stays with Trados Studio. See [Looking inside a Trados package](/tulip/packages/).
 
 ### Phrase files
 
-For Phrase files (`.mxliff`) the installer adds Tulip to **Open with**. A double-click stays with the program that opens them now.
+For Phrase files (`.mxliff`) the installer adds **View in Tulip** to the right-click menu, and Tulip to **Open with**. In Windows 11 the right-click entry is under **Show more options**. A double-click stays with the program that opens them now.
 
 ### Installing a newer version
 

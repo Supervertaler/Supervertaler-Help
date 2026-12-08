@@ -21,7 +21,7 @@ Trados Studio does not need to be installed. Tulip only reads a package and neve
 - **File > Open** in Tulip (`Ctrl+O`).
 - Drag the package onto Tulip's window.
 
-The two right-click entries are added by the installer – see [Installation](/tulip/installation/). A double-click on a package still opens it in Trados Studio, as before.
+The right-click entries are added by the installer – see [Installation](/tulip/installation/). A double-click on a package still opens it in Trados Studio, as before.
 
 ### What you see
 
@@ -55,9 +55,23 @@ The button above the grid, **← Back to the overview of** followed by the packa
 
 A memory that is not in the package, or that is on a server, cannot be opened: Tulip tells you why.
 
+### Unpacking a package to a folder
+
+A package is a zip file under another name. To get at everything in it – the bilingual files, the memories, the termbases, the reference files – Tulip unpacks it into an ordinary folder, with all its folders and subfolders. There are three ways:
+
+- **Unpack to a folder**, the button at the top right of the overview.
+- **File > Unpack the package to a folder**.
+- Right-click the package in Windows and choose **Unpack with Tulip**. In Windows 11 this is under **Show more options** (or hold `Shift` while you right-click). Tulip's window does not open for this.
+
+The folder is made beside the package and gets the package's name. When a file or folder of that name is there already, the new one is called *Name (2)*, then *Name (3)*: nothing that exists is ever written over. When it is done, the folder opens in Explorer.
+
+If the package cannot be unpacked – it is damaged, the disk is full, or the folder may not be written to – Tulip says so and leaves nothing half-unpacked behind.
+
+A very large package takes a moment. From the right-click menu there is nothing to see until the folder opens.
+
 ### What happens to the package
 
-Nothing. Tulip reads the package's list of contents and the project's own description inside it, and unpacks nothing. When you open a memory, that one memory is copied to the Windows temporary folder, read, and the copy is deleted straight away. A large memory therefore needs free disk space there for a moment.
+Nothing: it is only read, also when you unpack it. For the overview, Tulip reads the package's list of contents and the project's own description inside it, and unpacks nothing. When you open a memory, that one memory is copied to the Windows temporary folder, read, and the copy is deleted straight away. A large memory therefore needs free disk space there for a moment.
 
 Opening a package takes well under a second, also when it holds thousands of files or a very large memory.
 
