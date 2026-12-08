@@ -3,7 +3,7 @@ title: "Supervertaler Tulip"
 description: "A small Windows program for looking around in translation memories: double-click a TMX file or a Trados translation memory and see it at once."
 ---
 
-Supervertaler Tulip is a small Windows program with one job: double-click a translation memory and look around in it at once. It opens TMX files, Trados Studio translation memories (`.sdltm`) and Phrase bilingual files (`.mxliff`), filters them on text, users and dates, and lets you correct a TMX in place.
+Supervertaler Tulip is a small Windows program with one job: double-click a translation memory and look around in it at once. It opens TMX files, Trados Studio translation memories (`.sdltm`), and the bilingual files of Trados Studio (`.sdlxliff`) and Phrase (`.mxliff`), filters them on text, users and dates, and lets you correct a TMX in place.
 
 It is a program of its own. It does not need Trados Studio, memoQ or any other Supervertaler product, and it does not use AI or the internet: your translation memories stay on your computer.
 

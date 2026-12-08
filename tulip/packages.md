@@ -43,7 +43,7 @@ When none of the memories is in the package, the heading says so: *Translation m
 
 **The termbases**, by name, each marked *In the package* or *Not in the package*.
 
-**The files**, with the folder each is in and what it is for: *To translate*, *Reference* or *To localise*. This list scrolls on its own, so the languages, memories and termbases stay in view however many files there are.
+**The files**, with the folder each is in and what it is for: *To translate*, *Reference* or *To localise*. This list scrolls on its own, so the languages, memories and termbases stay in view however many files there are. Double-click a file to see its source and target text – see *Looking inside a file* below.
 
 **The package's kind, the project's name and where the package is**, in grey at the bottom.
 
@@ -56,6 +56,15 @@ Double-click a memory that is in the package, or select it and press `Enter`. It
 The button above the grid, **← Back to the overview of** followed by the package's name, takes you back.
 
 A memory that is not in the package, or that is on a server, cannot be opened: Tulip tells you why.
+
+### Looking inside a file
+
+Double-click a file to translate, or select it and press `Enter`. Its bilingual version – the source text in segments, with the translation beside it – opens in the grid, where you can read and filter it. See [Opening a translation memory](/tulip/opening/) for what is and is not shown. It is read-only.
+
+The button above the grid, **← Back to the overview of** followed by the package's name, takes you back.
+
+- In a package for several target languages, the file opens for the first target language that has it. The title says which.
+- A reference file, such as a PDF, has no bilingual version, so there is nothing to show in the grid: Tulip says so. To get at the file itself, unpack the package.
 
 ### Unpacking a package to a folder
 
@@ -85,5 +94,7 @@ Opening a package takes well under a second, also when it holds thousands of fil
 
 ### Not added yet
 
-- Opening a termbase, or one of the files to translate, from the overview.
+- Opening a termbase from the overview.
+- Choosing which target language a file is opened for.
+- A preview of the original documents, such as a Word file.
 - Word counts, and how far each file has been translated.

@@ -3,15 +3,27 @@ title: "Opening a translation memory"
 description: "Which files Supervertaler Tulip opens, what the window shows, and what happens with very large, damaged or locked files."
 ---
 
-Tulip opens two kinds of translation memory, and the bilingual file of Phrase:
+Tulip opens two kinds of translation memory and two kinds of bilingual file:
 
 | File | What you can do |
 | --- | --- |
 | TMX (`.tmx`) | Look, filter, edit and save |
 | Trados Studio translation memory (`.sdltm`) | Look and filter. It is opened read-only and is never changed |
+| Trados Studio bilingual file (`.sdlxliff`) | Look and filter. It is opened read-only and is never changed |
 | Phrase bilingual file (`.mxliff`) | Look and filter. It is opened read-only and is never changed |
 
-Trados Studio does not need to be installed to open a `.sdltm` file.
+Trados Studio does not need to be installed to open a `.sdltm` or `.sdlxliff` file.
+
+### Trados bilingual files
+
+A Trados Studio bilingual file (`.sdlxliff`) is one of the files of a project as Studio translates it: the source text cut into segments, with the translation beside it. Tulip shows one segment to a row, with the date and user where Studio recorded them, and it can be filtered like a translation memory.
+
+- Tags are shown as small markers, as for a Trados translation memory.
+- A paragraph that Studio did not cut into segments is shown as one row.
+- Text deleted by a tracked change is left out, so a row reads as the text now stands.
+- A segment's status (translated, draft and so on), match percentage and lock are not shown yet, and comments are not marked.
+
+A bilingual file inside a Trados package can be opened straight from the package's overview – see [Looking inside a Trados package](/tulip/packages/).
 
 ### Phrase files
 
@@ -19,7 +31,7 @@ A Phrase file (`.mxliff`, from Phrase TMS, formerly Memsource) is shown one segm
 
 - Tags are shown the way Phrase's own editor writes them, such as `{1}` and `{b>bold<b}`, not as Tulip's small markers.
 - A segment's status, match score and lock are not shown yet, nor are the suggestions stored with it.
-- Other bilingual files, such as those of Trados Studio and memoQ, cannot be opened yet. Tulip says so if you try.
+- Other bilingual files, such as those of memoQ, cannot be opened yet. Tulip says so if you try.
 
 ### Trados packages
 
