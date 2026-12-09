@@ -35,6 +35,10 @@ The **Scope** column is filled in as `client`, which is the safe default – it 
 If the bank's `terminology.md` has no table yet – which is the case for a bank converted from the old layout, where terminology arrives as prose – Quick Add creates one under a **Quick-added terms** heading at the end of the file. Your converted content is left alone.
 :::
 
+### In an approved bank
+
+*From v18/19.20.212.* If the bank is [marked approved](/trados/ai-assistant/super-memory/#approved-banks-supervertaler-does-not-write-to-them), the row goes to the open project's own file in it, `projects\<project>.md`, with the scope `project`, and `terminology.md` is left alone. The line under the bank list shows where it will go. The file is made with its own table the first time. With no project open, or with *Save as background reference instead* ticked, nothing is written into an approved bank, and the dialogue says why.
+
 ## Raw notes
 
 Tick **Save as raw note** and the text goes to the bank's `reference/` folder instead, as a plain Markdown note.

@@ -46,6 +46,8 @@ The text comes without tags, with any tracked changes accepted. The file heading
 
 **Why `brief.md`.** It is the one bank file a translation always sends whole. A large bank is narrowed down for each document – `terminology.md` keeps only the rows whose term occurs in the document, and other files are put to a short AI check – and either would leave whole segments out (see [AI Integration](/trados/ai-assistant/super-memory/ai-integration/#a-large-bank-sends-only-what-each-document-needs)). The rest of your brief is left exactly as it was.
 
+**In an approved bank** *(from v18/19.20.212)* the section goes into the open project's own file instead, `projects\<project>.md`, and `brief.md` is not touched (see [Approved banks](/trados/ai-assistant/super-memory/#approved-banks-supervertaler-does-not-write-to-them)). That file is sent only with this project's jobs, and like `brief.md` its passages are kept whole when a large bank is narrowed down for a document. The line under the bank list says where the segments will go.
+
 **Adding again replaces the section.** A bank holds one client's material, so a job's reference translations would otherwise go with that client's next job too. When the job is done, delete the section – **Settings → Library → SuperMemory →** your bank **→ brief.md → Edit** – or leave it to be replaced next time.
 
 ## What it costs

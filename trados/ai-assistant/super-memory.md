@@ -54,6 +54,44 @@ audience: assistant
 
 The AI Assistant chat and the AI tools connected through the MCP server still read it; Batch Translate, Translate active segment, Preview prompt, SuperBench and AutoPrompt leave it out. See [AI Integration](/trados/ai-assistant/super-memory/ai-integration/#notes-for-the-assistants-only).
 
+### A file for one project
+
+*From v18/19.20.212.* A bank can hold notes for one Trados project only, in a `projects` folder inside the bank, named after the project:
+
+```
+acme-legal├── brief.md
+├── terminology.md
+├── style.md
+└── projects    └── PROJ-001 Acme.md
+```
+
+- **It goes with that project's jobs only.** Other projects using the same bank never see it.
+- **Where it disagrees with the rest of the bank, the project file wins.** The bank says how the client wants things done; the project file says what was decided for this job.
+- **It is made the first time something is written to it** (see the next section), or you can make it yourself. Its name is the project's name as Trados shows it; characters Windows does not allow in a file name are replaced.
+- **Settings → Library** lists it under the bank's **projects** folder, and the [Report](#the-report-button) says when the open project has one.
+
+### Approved banks: Supervertaler does not write to them
+
+*From v18/19.20.212.* If a bank holds only rules your client has signed off, you may not want Quick Add or *Add segments* adding to it in the middle of a job. Mark the bank as approved by putting this at the very top of its `brief.md`:
+
+```
+---
+approved: true
+---
+```
+
+From then on Supervertaler does not change the bank's files:
+
+| What | Goes to |
+| --- | --- |
+| [Quick Add](/trados/ai-assistant/super-memory/quick-add/) | A row in the project file, `projects\<project>.md`, with scope `project` |
+| [Add segments to SuperMemory](/trados/ai-assistant/super-memory/add-segments/) | The project file, under **Reference translations** |
+| Quick Add's *Save as background reference instead*, **Harvest changes**, saving a chat answer to the memory bank, FigureLens's `figures.md` | Nothing: they are refused, saying why. Choose another bank for them |
+
+The bank is still read exactly as before, project file included. You can go on editing its files yourself, in **Settings → Library** or any editor; the mark only stops Supervertaler. Remove the lines, or write `approved: false`, to lift it. Quick Add and *Add segments* need a document of the project open, since the project's name is the file's name. `_shared` cannot be marked approved, and has no project files.
+
+So a reviser can approve the bank once the client has signed it off, and whatever turns up during a job collects in that job's file, where it can be checked and then moved into the bank, or left behind.
+
 ### Why terminology is a table
 
 A table is the format in which a *wrong* entry is findable. You can scan a hundred rows in half a minute and spot the one that says the wrong thing; you cannot do that with a hundred files. Since the only reason to keep notes is that you can check them, the format that makes checking possible is the one that matters.
@@ -140,9 +178,9 @@ Right-click a bank for **Set as active memory bank**, **Rename memory bank…**,
 
 **Write in it.** Open the folder, edit `brief.md`, add rows to the table. This is the normal way, and there is no processing step between what you write and what the AI reads.
 
-**[Quick Add](/trados/ai-assistant/super-memory/quick-add/) (Ctrl+Alt+M)** captures a decision without leaving the segment you are on. It appends one row to `terminology.md`.
+**[Quick Add](/trados/ai-assistant/super-memory/quick-add/) (Ctrl+Alt+M)** captures a decision without leaving the segment you are on. It appends one row to `terminology.md`, or to the project's own file in an [approved bank](#approved-banks-supervertaler-does-not-write-to-them).
 
-**[Add segments to SuperMemory](/trados/ai-assistant/super-memory/add-segments/) (Ctrl+Alt+Shift+A)** copies a range of reviewed segments into `brief.md`, so that the part of a document you have reviewed – the definitions of a contract, say – becomes the reference for the rest of the job.
+**[Add segments to SuperMemory](/trados/ai-assistant/super-memory/add-segments/) (Ctrl+Alt+Shift+A)** copies a range of reviewed segments into `brief.md` (in an approved bank, into the project's own file), so that the part of a document you have reviewed – the definitions of a contract, say – becomes the reference for the rest of the job.
 
 **Drop source material into `reference/`** – a client style guide, a PDF, a glossary. Nothing happens to it automatically. When you want it in the bank, read it and write the parts that matter into the three files, or paste it into the chat and ask the assistant to draft the rows for you to check.
 
