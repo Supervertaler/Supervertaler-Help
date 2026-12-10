@@ -21,7 +21,8 @@ A Trados Studio bilingual file (`.sdlxliff`) is one of the files of a project as
 - Tags are shown as small markers, as for a Trados translation memory.
 - A paragraph that Studio did not cut into segments is shown as one row.
 - Text deleted by a tracked change is left out, so a row reads as the text now stands.
-- A segment's status (translated, draft and so on), match percentage and lock are not shown yet, and comments are not marked.
+- Comments are not marked.
+- Each segment's status is shown in a column of its own – see *The Status column* below.
 
 A bilingual file inside a Trados package can be opened straight from the package's overview – see [Looking inside a Trados package](/tulip/packages/).
 
@@ -30,8 +31,41 @@ A bilingual file inside a Trados package can be opened straight from the package
 A Phrase file (`.mxliff`, from Phrase TMS, formerly Memsource) is shown one segment to a row, with the date and user of its creation and last change, and can be filtered like a translation memory. A file with several jobs joined shows them one after the other.
 
 - Tags are shown the way Phrase's own editor writes them, such as `{1}` and `{b>bold<b}`, not as Tulip's small markers.
-- A segment's status, match score and lock are not shown yet, nor are the suggestions stored with it.
+- The suggestions stored with a segment (matches from a memory or from machine translation) are not shown.
+- Each segment's status is shown in a column of its own – see *The Status column* below.
 - Other bilingual files, such as those of memoQ, cannot be opened yet. Tulip says so if you try.
+
+### The Status column
+
+A bilingual file gets one more column than a translation memory: **Status**, between the target and the date. It says how far each segment is, and on a second line where its translation came from.
+
+For a Trados file the status is in the words Studio's own editor uses:
+
+| Status | Meaning |
+| --- | --- |
+| **Not translated** | nothing has been done with the segment yet |
+| **Draft** | there is a translation, but it has not been confirmed |
+| **Translated** | confirmed by the translator |
+| **Translation rejected** / **Translation approved** | the reviewer's verdict |
+| **Sign-off rejected** / **Signed off** | the verdict at sign-off |
+
+For a Phrase file the status is **Confirmed** or **Not confirmed**.
+
+The second line is there only when the file records something for the segment:
+
+| Shown | Meaning |
+| --- | --- |
+| `TM 85%` | from a translation memory, with the match percentage |
+| `CM` | a context match (Trados) |
+| `PM` | a perfect match (Trados) |
+| `MT` | machine translation |
+| `AP` | auto-propagated from another segment (Trados) |
+| `NT` | non-translatable (Phrase) |
+| `locked` | the segment is locked |
+
+A paragraph that Studio did not cut into segments has no status.
+
+To see how far along a file is, open the status list in the row at the top: it gives every status with its number of segments. Choosing one shows only those segments – see [Filtering](/tulip/filtering/).
 
 ### Trados packages
 

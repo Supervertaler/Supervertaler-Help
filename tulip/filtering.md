@@ -3,7 +3,7 @@ title: "Filtering"
 description: "Finding units in Supervertaler Tulip by text, user and date: the three filter boxes, the lists and date boxes above them, and the keywords you can type."
 ---
 
-A filter shows only the units you are looking for. Tulip filters as you type or choose, over the whole file, and works the same for a TMX and a Trados translation memory.
+A filter shows only the units you are looking for. Tulip filters as you type or choose, over the whole file, and works the same for a translation memory and a bilingual file.
 
 ### Text
 
@@ -48,11 +48,20 @@ The lists and date boxes above the filter boxes narrow the result down without t
 | --- | --- |
 | **Changed by** | last changed by the user you select |
 | **Created by** | created by the user you select |
+| **Any status** | with the status you select. Only there for a Trados or Phrase bilingual file |
 | **Changed from** and **to** | last changed in that period, both days included. Tick the box in front of a date to use it; a date that is not ticked is greyed and does not count |
 
 The two lists of users are filled from the file itself, and each name has its number of units behind it. They are ready a moment after the file has finished loading; until then they show only **Anyone**. A list holds at most the 300 users with the most units – any other user can still be found with the `by:` keyword below.
 
+The list of statuses works the same way: every status that occurs in the file, with its number of segments, so it also tells you how far along the file is. What the statuses mean is in [The Status column](/tulip/opening/#the-status-column).
+
 **Clear** empties the three filter boxes and sets the lists and dates back, so all units are shown again.
+
+### Back to a unit among its neighbours
+
+When the filter goes, Tulip stays on the unit you were on. So to see a unit in its context: filter until you have found it, click it, and click **Clear**. All units are shown again, with that one still selected and a few of the units before it above it. The same happens when you empty the boxes by hand.
+
+This is only so when the filter goes altogether. While you type or choose, Tulip shows the result from the top.
 
 ### Keywords
 
@@ -67,6 +76,7 @@ The same, and a little more, can be typed in the **Anywhere** box as keywords. T
 | `created:2024` | the same, for the date of creation |
 | `source:klep` | with that text in the source only – the same as typing it in the source box |
 | `target:valve` | with that text in the target only – the same as typing it in the target box |
+| `status:draft` | in a bilingual file: with a status that begins with that, or with that in the second line of the Status column (`status:tm`, `status:mt`, `status:locked`) |
 
 Keywords can be combined with each other and with ordinary text, and a unit must pass all of them:
 
@@ -76,7 +86,7 @@ by:USER1 changed>2025 valve
 
 The keywords are `source:` and `target:` for every file, whatever its languages are.
 
-Put quotation marks round a value with a space in it: `by:"Jan Jansen"`.
+Put quotation marks round a value with a space in it: `by:"Jan Jansen"`, `status:"not translated"`.
 
 Dates are always written year first: `2025`, `2025-06` or `2025-06-01`.
 
@@ -85,6 +95,7 @@ Dates are always written year first: `2025`, `2025-06` or `2025-06-01`.
 - **Ordinary text is compared loosely, a regular expression exactly.** See *Text that looks the same is found* above. This goes for `source:` and `target:` too.
 - **Lists, boxes and keywords add up.** A unit is shown when it passes what is chosen in the row and what is typed in each of the boxes.
 - **A list is exact, a keyword is not.** A user selected from a list is that exact name. `by:jan` finds every user with *jan* in the name.
+- **`status:` looks at the beginning of the status.** `status:translated` shows the segments that are *Translated*, not the ones that are *Not translated*; for those, type `status:not`. In a translation memory, which has no statuses, `status:` finds nothing.
 - **Other colons are ordinary text.** Only the keywords in the table are keywords: `http://example.com` or `note:` is looked for as text.
 - **A keyword Tulip cannot use changes nothing.** If you type `changed:banana`, the rows stay as they were and the status bar says what is wrong.
 - **A unit without a date never matches a date filter.** Some translation memories hold units with no change date. They are shown again when the date filter is off.
