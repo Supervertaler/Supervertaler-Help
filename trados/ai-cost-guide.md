@@ -15,6 +15,7 @@ The **Reports** tab shows **real billed token counts and cost** as reported by y
 The number is cache-aware:
 
 * **Anthropic (Claude) native + OpenRouter → Claude**: real usage from `usage.input_tokens` + `cache_creation_input_tokens` + `cache_read_input_tokens`. Cache reads are billed at 0.1× the input rate (0.05× on Claude Opus 5.5 and Claude Sonnet 5.5, 0.025× on Claude Fable 5.1 and 5.2), cache writes at 1.25×, or 2× for the one-hour cache that Translate active segment (Alt+T) and Chat use from v18/19.20.208. See [Prompt caching](#prompt-caching) below.
+* **Claude through a custom OpenAI-compatible provider** such as Cortecs *(from v18/19.20.212)*: the cached and written token counts the provider reports. Supervertaler does not know such a provider's prices, so the cost shown is an upper limit; the provider's own dashboard has the exact amount.
 * **OpenAI**: real `prompt_tokens` and `completion_tokens` plus `prompt_tokens_details.cached_tokens` for the auto-cache discount (90–95% off cached input on the current models).
 * **DeepSeek**: real `prompt_tokens` / `completion_tokens` with auto-cache (90% off cached input).
 * **Gemini 2.5+**: real `usageMetadata` with implicit cache (90% off cached input; 95% off on Gemini 4 Argon, from v18/19.20.203).
@@ -63,7 +64,7 @@ Most of what Supervertaler sends with each request is the same every time: the i
 
 **In the AI Assistant chat** (from v18/19.20.205), every message you send goes to the AI together with the instructions, your SuperMemory context, the document and the conversation so far. From the second message on, all of that is read from the cache, and only your new message and the details of the active segment – its position, the segments around it, its TM matches and its terms – are paid in full. When you move to another segment, those details and the conversation are sent again in full, but they are short; the document part is still read from the cache. When the AI uses a tool to answer, each step reads the one before it from the cache too.
 
-**With Claude** (directly, or through OpenRouter), Supervertaler marks the shared part of the prompt for Claude's cache:
+**With Claude** (directly, through OpenRouter, or from v18/19.20.212 through a [custom OpenAI-compatible provider](/trados/settings/ai-settings/#claude-through-a-custom-provider-prompt-caching) such as Cortecs), Supervertaler marks the shared part of the prompt for Claude's cache:
 
 * The **first** request pays extra on that part, to store it: 25% extra for the five-minute cache, and twice the normal input price for the one-hour cache.
 * **Every request after that** reads it back for a tenth of the normal input price, or less: a twentieth on Claude Opus 5.5 and Claude Sonnet 5.5, and a fortieth on Claude Fable 5.1 and 5.2.
@@ -81,10 +82,10 @@ A prompt shorter than Claude's minimum is simply not cached, and costs nothing e
 
 **OpenAI, DeepSeek and Gemini (2.5 and later)** cache automatically, with no marker needed. Because Supervertaler keeps the shared part of the prompt the same, they give their cache discount too – see [Estimates vs actual cost](#estimates-vs-actual-cost) for the rates.
 
-**Why an hour for Alt+T and Chat** *(from v18/19.20.208)*. When you translate segment by segment or ask questions in the chat, the next request often comes after a pause of more than five minutes: you were reading, checking a term, answering an email. With the five-minute cache, that next request paid the full price for everything again. With the one-hour cache the first request costs a little more (storing the shared part costs twice the normal input price instead of 1.25×), and every request after a pause of five minutes to an hour costs far less. In a batch run, a proofreading run and SuperBench the requests follow each other within seconds, so they keep the shorter, cheaper cache. This applies to Claude directly and to Claude models through OpenRouter; other providers are unchanged.
+**Why an hour for Alt+T and Chat** *(from v18/19.20.208)*. When you translate segment by segment or ask questions in the chat, the next request often comes after a pause of more than five minutes: you were reading, checking a term, answering an email. With the five-minute cache, that next request paid the full price for everything again. With the one-hour cache the first request costs a little more (storing the shared part costs twice the normal input price instead of 1.25×), and every request after a pause of five minutes to an hour costs far less. In a batch run, a proofreading run and SuperBench the requests follow each other within seconds, so they keep the shorter, cheaper cache. This applies to Claude directly, to Claude models through OpenRouter and, from v18/19.20.212, to Claude through a custom OpenAI-compatible provider; other providers are unchanged.
 
 :::note
-**What Anthropic keeps, and for how long.** With the one-hour cache, Anthropic holds the cached part of your request – your document and memory bank among it – for up to an hour after the last use, instead of five minutes. It is kept for your account only and is not shared with anyone else.
+**What Anthropic keeps, and for how long.** With the one-hour cache, Anthropic holds the cached part of your request – your document and memory bank among it – for up to an hour after the last use, instead of five minutes. It is kept for your account only and is not shared with anyone else. Through a gateway such as Cortecs, the cache is held by the service that runs Claude for the gateway (Amazon Bedrock, for example), in the region the gateway uses.
 :::
 
 **What makes it start over.** The cache only helps when the shared part is exactly the same. The next request pays the full price again (plus the cost of storing it, with Claude) after:

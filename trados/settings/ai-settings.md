@@ -149,6 +149,16 @@ For providers that expose an OpenAI-compatible API (e.g., Azure OpenAI, together
 | **Model** | The model identifier to use (e.g., `llama-3-70b`) |
 | **API Key** | The authentication key for this endpoint |
 
+### Claude through a custom provider: prompt caching
+
+*From v18/19.20.212.* Some providers that offer an OpenAI-compatible API pass requests on to Claude: Cortecs, for example, an EU-based service that lets you choose where Claude runs. When the **Model** contains `claude` (such as `claude-sonnet-5:latest` on Cortecs), Supervertaler marks the shared part of each prompt for Claude's cache, as it does for Claude directly and through OpenRouter. Batch Translate, Translate active segment (Alt+T) and the AI Assistant chat then pay a fraction of the normal price for it from the second request on. See [Prompt caching](/trados/ai-cost-guide/#prompt-caching).
+
+For Cortecs, set **Endpoint** to `https://api.cortecs.ai/v1`. Whether caching works also depends on where the provider sends Claude: on Cortecs it works through Amazon Bedrock, so if the provider can be chosen, choose that one.
+
+* **A provider that does not accept the marking** answers the first request with an error. Supervertaler then sends the same request again without it, and sends the rest of that run or chat without it too, so nothing fails.
+* **Models whose name does not contain `claude`** are sent no marking. Providers that cache by themselves still give their discount.
+* **Costs.** Supervertaler does not know a custom provider's prices, so the Reports tab shows an upper limit, with the cached tokens counted at Claude's reduced rate. The provider's own dashboard has the exact amount.
+
 ### Managing multiple endpoints
 
 You can configure more than one custom endpoint and switch between them without re-entering credentials. Each endpoint is stored as a named **profile** in the **Profile** dropdown.
