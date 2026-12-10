@@ -167,9 +167,9 @@ If your termbase contains incorrect or low-quality entries, these will be inject
 
 After you save it, the generated prompt is selected in the prompt dropdown on the Batch Operations tab. It works with all scopes and providers, just like any other prompt.
 
-**AutoPrompt always uses your configured AI provider**
+**AutoPrompt in Clipboard Mode**
 
-[Clipboard Mode](/trados/clipboard-mode/) does **not** apply to AutoPrompt – ticking the Clipboard Mode checkbox affects only the actual Translate / Proofread passes, not prompt generation. AutoPrompt always sends the meta-prompt request to whichever provider is selected in [AI Settings](/trados/settings/ai-settings/). This enables a useful pattern: keep Clipboard Mode ticked, click AutoPrompt to generate the prompt via your paid API, then run the bulk Translate via clipboard against a free web-tier model. See [Combining with AutoPrompt – the hybrid pattern](/trados/clipboard-mode/#combining-with-autoprompt--the-hybrid-pattern) for the full workflow.
+*(From v18/19.20.213.)* With [Clipboard Mode](/trados/clipboard-mode/) ticked on the Batch Operations tab, AutoPrompt uses no API: **Copy request** puts the request on the clipboard, you paste it into a chat window such as claude.ai, copy the reply and click **Paste prompt from Clipboard**. The reply gets the same checks, and an incomplete one is refused with nothing saved. See [AutoPrompt in Clipboard Mode](/trados/clipboard-mode/#autoprompt-in-clipboard-mode). Before v18/19.20.213, AutoPrompt always used the provider in AI Settings, whatever the tick box said.
 
 **Regenerate when the project changes**
 

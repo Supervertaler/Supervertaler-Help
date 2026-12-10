@@ -170,22 +170,30 @@ Both modes use the same prompts, terminology, document context, and tag handling
 Many users start with Clipboard Mode to explore AI translation with zero setup, then move to API Mode later for larger projects where full automation is more efficient. The two modes complement each other – you can switch between them at any time by ticking or unticking the Clipboard Mode checkbox.
 :::
 
-## Combining with AutoPrompt – the hybrid pattern
+## AutoPrompt in Clipboard Mode
 
-[AutoPrompt](/trados/generate-prompt/) **always uses your configured AI provider** to generate the meta-prompt – Clipboard Mode does **not** apply to AutoPrompt, only to the actual Translate / Proofread passes. This is intentional, and it enables a useful hybrid workflow:
+*(From v18/19.20.213.)* [AutoPrompt](/trados/generate-prompt/) follows the **Clipboard Mode** tick box too. With it ticked, AutoPrompt sends nothing to an API: it copies its request, and you pass it through a chat window yourself. No API key is needed.
 
-1. Tick **Clipboard Mode**.
-2. Click **AutoPrompt…** – the prompt-generation request still goes through your configured API (a small, one-shot call, even on an Opus-class model this is cheap relative to bulk translation).
-3. Refine the generated prompt in the AI Assistant chat and **Save as Prompt…**.
-4. Select the saved prompt from the dropdown.
-5. Click **Copy to Clipboard** – Supervertaler builds a ready-to-paste batch for your web-based AI using the AutoPrompt-generated system prompt.
-6. Paste into ChatGPT / Claude.ai / Gemini, copy the response, click **Paste from Clipboard**.
+1. Tick **Clipboard Mode** on the Batch Operations tab, in **Translate** mode.
+2. Click **AutoPrompt…**. Check the domain in the dialogue (in Clipboard Mode it is guessed from the document's wording, not read by an AI), add a briefing if you like, and click **Copy request**.
+3. Paste the request into a new chat in claude.ai, Gemini, ChatGPT or another chat window, and send it.
+4. When the reply is complete, copy it with the chat's own **Copy** button.
+5. Back in Trados, click **Paste prompt from Clipboard**. While an AutoPrompt request is waiting, the paste button carries this name.
+6. Name the prompt. It is saved in the Translate category and becomes the prompt Batch Translate uses, as it does after AutoPrompt through the API.
 
-The result: paid API for the small-but-clever prompt-writing call, free web tier for the expensive bulk translation. You get the full AutoPrompt analysis pipeline (TermScan, domain detection, sampling of confirmed reference pairs) without paying per-token API rates for the bulk Translate.
+The pasted reply gets the same checks as a reply from the API, and a reply that fails any of them is refused whole, with nothing saved:
 
-:::note
-If you want to run AutoPrompt without using any API key – for example before you have signed up for a provider – you'll need to use API Mode-only features (the in-app Chat panel) at least once for the prompt-generation step. There is currently no clipboard-only AutoPrompt path; AutoPrompt always sends the meta-prompt request to a configured provider.
-:::
+* **An empty clipboard**, or **text that is not an AutoPrompt reply** (no `===PROMPT_START===` line): copy the reply again and paste.
+* **A reply that stops part-way** (no `===PROMPT_END===` line), or that is missing its last sections. A long prompt is a long reply, and a chat window may stop before the end. Run AutoPrompt again in a new chat rather than asking the chat to continue: the two halves do not join up reliably.
+* **A reply selected by hand** can lose its headings and fail the checks. Use the chat's **Copy** button.
+
+The request stays waiting after a refused paste, so you can copy the reply again and click **Paste prompt from Clipboard** once more. Copying a batch with **Copy to Clipboard**, or running AutoPrompt again, replaces it.
+
+**How big the request is.** AutoPrompt reads the whole document, so the request is long: on a 276-segment patent it was about 155,000 characters. claude.ai turns a paste that long into an attachment and accepts it, and Gemini takes it easily; what ChatGPT accepts depends on your plan and model. From about 100,000 tokens, AutoPrompt asks before copying.
+
+**What is left out.** Two small API calls AutoPrompt makes in API mode are skipped: the AI's reading of the domain (you confirm it in the dialogue instead), and the gloss register, which settles how bracketed glosses in the source are handled. The log says when the gloss register was left out.
+
+To generate the prompt through your API instead, untick **Clipboard Mode** before clicking **AutoPrompt…**, and tick it again afterwards for the batch.
 
 ## Tips
 
