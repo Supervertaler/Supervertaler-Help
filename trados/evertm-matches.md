@@ -42,6 +42,16 @@ For the match you select:
 
 Drag the line between the list and the details to give either more room.
 
+### Folding the details away
+
+On a small screen, the details can take room the matches need. Click **▾ Details**, the strip above them, to fold them away: the list then fills the pane, and the strip stays at the bottom with the selected match in one line, for example "▸ Match 1 · 100% exact · confirmed in Studio project Acme (PROJ-001) · 10 Dec 2026".
+
+- **Hover over the strip** to see all the details in a pop-up. It follows the match you select, and it never takes the cursor from the editor, so you can keep typing.
+- **Click the strip** (or Tab to it and press Enter) to bring the details back.
+- **"2 older ▸"** opens the details while you look at the older translations, and folds them again when you close them.
+
+The pane remembers whether the details are folded the next time you start Trados Studio.
+
 ## Inserting a match
 
 - **Double-click** it, or select it with **Up/Down** and press **Enter**, or press **1** to **9** while the pane has the keyboard.

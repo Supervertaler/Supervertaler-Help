@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-12-11
+
+- **Folding the details away in EverTM Matches (Trados 213).** *EverTM Matches* has a new section, *Folding the details away*: the ▾ Details strip, the one-line summary, the hover pop-up and what "2 older" does while they are folded.
+
 ## 2026-12-10
 
 - **Prompt caching for Claude through a custom provider (Trados 212).** *AI Settings* has a new section, *Claude through a custom provider: prompt caching*, with Cortecs as the example; *AI cost guide* now names custom providers where it says which routes to Claude are cached, and says where a gateway's cache is held.
