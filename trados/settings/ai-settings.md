@@ -203,7 +203,7 @@ The model dropdown includes a curated selection of the best models for translati
 | **DeepSeek V4 Pro** | DeepSeek flagship – strong multilingual, competitive pricing |
 | **DeepSeek V4.1 Flash** | DeepSeek fast – great for high-volume translation |
 
-Qwen 3.8 27B (Free) left the list in v18/19.20.213: OpenRouter has withdrawn its free route. If you had it selected, Supervertaler moves you to the same model at its paid price ($0.06 / $1.96 per million tokens).
+Qwen 3.8 27B (Free) left the list in v18/19.20.213: OpenRouter has withdrawn its free route. If you had it selected, Supervertaler moves you to the same model at its paid price ($0.06 / $1.96 per million tokens, charged by OpenRouter) and says so once, in the AI Assistant chat, the next time the AI Assistant opens. To use a different model, choose one here.
 
 ### Using any OpenRouter model
 
