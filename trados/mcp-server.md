@@ -71,7 +71,7 @@ The server exposes these tools to the AI app:
 | `list_open_documents` | The documents open in Studio's Editor, one per tab: project, language, files, whether it has unsaved changes and which one is active *(from v18/19.20.213)* |
 | `activate_document` | Switch to another open document, so the assistant works on that one *(from v18/19.20.213)* |
 | `close_document` | Close an open document. One with unsaved changes is closed only if you say to save it first *(from v18/19.20.213)* |
-| `close_project` | Close a project so Studio no longer holds it: its documents are closed and it leaves this Studio's Projects list. Its files stay where they are *(from v18/19.20.213)* |
+| `close_project` | Close all of a project's open documents in the Editor. The project stays in the Projects list, unchanged *(from v18/19.20.213)* |
 | `update_segments` | Write translations and/or set confirmation statuses (see safety rails below). *From v18/19.20.198* it can also update the project's main translation memory as it goes, for the segments it confirms – only when you ask. *From v18/19.20.205* it can also fill a segment with a copy of its source, as Ctrl+Insert does – the way it fills a segment that holds only tags |
 | `merge_segments` | Merge neighbouring segments of one paragraph into one, as Studio's **Merge Segments** (Ctrl+Alt+S) does – when two short sentences read better as one in your target language. The AI suggests it and waits for your yes *(v18/19.20.210; see [Merging and splitting segments](#merging-and-splitting-segments-from-v181920210))* |
 | `split_segment` | Split a segment in two before the words you name, as Studio's **Split Segment** (Alt+Shift+T) does – also the way to undo a merge *(v18/19.20.210)* |
@@ -281,7 +281,7 @@ Your assistant can see which documents are open in the Editor and move between t
 
 **Unsaved work is never thrown away.** A document with unsaved changes is closed only when you ask for it to be saved first (*"Save and close spec.docx"*): the assistant saves it, waits until Studio has finished saving, then closes it. Asked to close it without saving, it refuses, because Studio would have to ask you whether to save, and the assistant never leaves a question open in Studio. Close it yourself in Studio if you want to discard the changes.
 
-**Closing a project** (*"Close PROJ-001"*) closes its documents (with the same rule about unsaved changes) and takes it out of this Studio's Projects list, as Studio's own project **Close** does. Studio marks it as archived there. Its folder and files are not touched, and the assistant can add it back later with `open_project`. Use this, for example, before a script changes the project file.
+**Closing a project** (*"Close PROJ-001"*) closes all of its open documents, as clicking the **X** on each of their tabs would, with the same rule about unsaved changes. Nothing else changes: the project stays in the Projects list with the same status (it is not archived), and its folder and files are not touched. If none of its documents is open, there is nothing to close and the assistant says so.
 
 Every reply says what is open afterwards: the current project and the documents in the Editor.
 
