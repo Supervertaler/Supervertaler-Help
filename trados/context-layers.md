@@ -84,6 +84,8 @@ Where a termbase gives the AI flat pairs of terms, SuperMemory gives it the **re
 
 **Toggles:** AI Settings → *Include SuperMemory knowledge base in AI context* / *Use knowledge base when generating prompts (AutoPrompt)*.
 
+**Project instructions** *(from v18/19.20.214)* travel in this layer too. A file called `supervertaler-instructions.md` in the Studio project folder, with the client's instructions or a brief for this project, is sent with every AI task, after the client's bank and before the bank's project notes, and ranks between them. Unlike the bank, it is sent even when the SuperMemory tick box is off, because it belongs to the project. See [Project Instructions](/trados/project-instructions/).
+
 ### 8. List numbering
 
 Word numbers claims, letters steps and bullets lists as paragraph properties, not as text – so the segment grid never contains the `a)` or the `9.`, and neither did anything the AI received. On a real patent that produced a model reading six unlettered steps, translating "steps a. to f." faithfully, and then flagging it as a possible defect in the source: a note that would have reached the client.
@@ -128,7 +130,7 @@ We have not published composition presets (e.g. "Mature client – memory bank o
 
 ## Seeing and controlling the layers
 
-To see exactly what is being sent, click **👁 Preview prompt** next to the Translate button on the Batch Operations tab. It opens a read-only dialog with the assembled prompt – every layer, in the order the model receives it – and makes no AI call.
+To see exactly what is being sent, click **👁 Preview prompt** next to the Translate button on the Batch Operations tab. It opens a read-only dialog with the assembled prompt – every layer, in the order the model receives it – and makes no AI call. Project instructions show there under their own heading, **Project instructions**, inside the memory bank part, or as **PROJECT INSTRUCTIONS** on their own when no bank is sent. The preview reads the file afresh each time, so an edit shows the next time you click.
 
 To change what is sent, open the settings dialog's **AI Settings** tab, where you can toggle TM matches, term metadata and memory bank context, and choose which termbases contribute. Document content has a tick box of its own on the Chat tab and one on the Batch Operations tab *(from v18/19.20.208; before, it was one tick box in AI Settings)*.
 

@@ -78,12 +78,14 @@ In practice: `_shared` might say *voorkeursvorm → preferred embodiment*, and a
 
 | Order | Source | Note |
 | --- | --- | --- |
-| 1 | **The client's bank** – the active bank | Its term decisions included |
-| 2 | **Your termbase** | Wins over your house defaults |
-| 3 | **`_shared`** | Your house defaults |
-| 4 | **Translation memory matches** | References only: every source above wins over them |
+| 1 | **The bank's project notes** – `projects\<project>.md` | Decided during the work on this project |
+| 2 | **[Project instructions](/trados/project-instructions/)** – `supervertaler-instructions.md` in the Studio project folder | *From v18/19.20.214.* Written for this project before the work started |
+| 3 | **The client's bank** – the active bank | Its term decisions included |
+| 4 | **Your termbase** | Wins over your house defaults |
+| 5 | **`_shared`** | Your house defaults |
+| 6 | **Translation memory matches** | References only: every source above wins over them |
 
-So a term decision in the client's bank beats the termbase, and the termbase beats a term in `_shared`.
+So a term decision in the client's bank beats the termbase, and the termbase beats a term in `_shared`. The project's own sources come first: the instructions written for the project beat the client's bank, and what was decided during the work beats the instructions. A row is listed only when that source is in the request.
 
 ## The bank is the selection
 

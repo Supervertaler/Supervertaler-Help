@@ -44,6 +44,10 @@ A project made from a [project template](/trados/settings/project-templates/) st
 
 A memory bank can also hold a file for one project, `projects\<project>.md` inside the bank (see [A file for one project](/trados/ai-assistant/super-memory/#a-file-for-one-project)). That file is not a project setting: it lives in the bank, and it is found by the **project's name**. Moving the project's folder does not affect it. Renaming the project in Studio does: the renamed project looks for a file with its new name, so rename the file in the bank's `projects` folder to match.
 
+### The project's instructions file
+
+*From v18/19.20.214.* Instructions written for the project before the work starts, such as the client's instructions or a brief, go in `supervertaler-instructions.md` at the top of the Studio project folder, beside the `.sdlproj` file. Like the bank's project file, it is not a setting in the table above: it is a file in the project folder, so it is archived with the project and travels with it when the folder is copied or moved. Renaming the project does not affect it. Open it, or create it, with **Instructions** on the SuperMemory toolbar. See [Project Instructions](/trados/project-instructions/).
+
 ## Where the settings are kept
 
 Supervertaler keeps each project's settings in two places:
@@ -66,7 +70,7 @@ This happens only when the project's old `.sdlproj` is gone:
 * **A copied project** has the same id, but its original still exists. The original keeps its settings, and the copy starts as a project opened for the first time (see above), apart from what the Studio project itself holds.
 * **A project whose old place is on a drive that is not connected** (a USB disk, a network share that is offline) is left alone, because it may simply be offline. Its settings stay with the old path.
 
-Either way, the memory bank, prompts, client and termbase choices stored in the Studio project itself go with it, since v18/19.20.209.
+Either way, the memory bank, prompts, client and termbase choices stored in the Studio project itself go with it, since v18/19.20.209. So does the project's [instructions file](/trados/project-instructions/), which is read from wherever the project folder is now.
 
 :::note
 A settings file written before v18/19.20.198 does not yet record Studio's id for the project. It gains it the next time you open that project, so open a project once before moving it if you last used it with an older version.

@@ -70,6 +70,7 @@ acme-legal├── brief.md
 - **Where it disagrees with the rest of the bank, the project file wins.** The bank says how the client wants things done; the project file says what was decided for this job.
 - **It is made the first time something is written to it** (see the next section), or you can make it yourself. Its name is the project's name as Trados shows it; characters Windows does not allow in a file name are replaced.
 - **Settings → Library** lists it under the bank's **projects** folder, and the [Report](#the-report-button) says when the open project has one.
+- **Instructions written before the work starts** (the client's instructions, or a brief) can instead go in the Studio project folder, where other tools can manage them and they are archived with the project. See [Project Instructions](/trados/project-instructions/) *(from v18/19.20.214)*; this file ranks above them.
 
 ### Approved banks: Supervertaler does not write to them
 

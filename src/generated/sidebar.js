@@ -206,6 +206,10 @@ const sidebar = [
             ]
           },
           {
+            "label": "Project Instructions",
+            "link": "/trados/project-instructions/"
+          },
+          {
             "label": "EverTM",
             "items": [
               {

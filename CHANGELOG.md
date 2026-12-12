@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-12-14
+
+- **Project instructions (Trados 214).** New page *Project Instructions*, under Memory: a `supervertaler-instructions.md` file in the Studio project folder, with per-language files, that every AI task sends above the memory bank; where it ranks, editing it with **Instructions** on the SuperMemory toolbar, reading it afresh, the size limit and what is not sent. *AI Integration*'s "Which source wins" list gains the bank's project notes and the instructions; *Context layers*, *Project Settings* and *SuperMemory* say where the file goes and how Preview prompt shows it.
+
 ## 2026-12-13
 
 - **Clipboard Mode works for Revise too (Trados 213).** *Clipboard Mode* now names all three Batch Operations modes, Translate, Proofread and Revise, and links to the one case Revise refuses: a document merged from several files.

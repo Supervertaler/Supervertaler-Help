@@ -50,6 +50,7 @@
   * [Active Prompt](trados/ai-assistant/super-memory/active-prompt.md)
   * [AI Integration](trados/ai-assistant/super-memory/ai-integration.md)
   * [Obsidian Setup](trados/ai-assistant/super-memory/obsidian-setup.md)
+* [Project Instructions](trados/project-instructions.md)
 * [EverTM](trados/evertm.md)
   * [EverTM Matches](trados/evertm-matches.md)
 
