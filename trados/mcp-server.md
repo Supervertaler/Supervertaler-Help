@@ -67,7 +67,11 @@ The server exposes these tools to the AI app:
 | `list_tms` | The file TMs on this machine (Studio folders + project references) *(v18.20.111)* |
 | `list_project_templates` | Your Trados project templates *(v18.20.111)*: every template Studio offers under **New Project** → **Use Settings from**, wherever the file is stored, with its Studio version and whether Studio lists it *(templates outside the `Project Templates` folders from v18/19.20.199)* |
 | `create_project` | Create a new Trados Studio project from your source files, optionally from one of your project templates, and add it to the Projects list *(v18/19.20.206)* |
-| `open_project` | Open a project from Studio's Projects list – by its name, or by its project file (`.sdlproj`) – as double-clicking it in the Projects view does. Ask, and it also opens the project's files in the Editor: all of them, or the ones you name *(v18/19.20.206)* |
+| `open_project` | Open a project from Studio's Projects list – by its name, or by its project file (`.sdlproj`) – as double-clicking it in the Projects view does. Ask, and it also opens the project's files in the Editor: all of them, or the ones you name *(v18/19.20.206)*. From v18/19.20.213 it can also add a project that is not in the list yet, and open the files each in its own tab |
+| `list_open_documents` | The documents open in Studio's Editor, one per tab: project, language, files, whether it has unsaved changes and which one is active *(from v18/19.20.213)* |
+| `activate_document` | Switch to another open document, so the assistant works on that one *(from v18/19.20.213)* |
+| `close_document` | Close an open document. One with unsaved changes is closed only if you say to save it first *(from v18/19.20.213)* |
+| `close_project` | Close a project so Studio no longer holds it: its documents are closed and it leaves this Studio's Projects list. Its files stay where they are *(from v18/19.20.213)* |
 | `update_segments` | Write translations and/or set confirmation statuses (see safety rails below). *From v18/19.20.198* it can also update the project's main translation memory as it goes, for the segments it confirms – only when you ask. *From v18/19.20.205* it can also fill a segment with a copy of its source, as Ctrl+Insert does – the way it fills a segment that holds only tags |
 | `merge_segments` | Merge neighbouring segments of one paragraph into one, as Studio's **Merge Segments** (Ctrl+Alt+S) does – when two short sentences read better as one in your target language. The AI suggests it and waits for your yes *(v18/19.20.210; see [Merging and splitting segments](#merging-and-splitting-segments-from-v181920210))* |
 | `split_segment` | Split a segment in two before the words you name, as Studio's **Split Segment** (Alt+Shift+T) does – also the way to undo a merge *(v18/19.20.210)* |
@@ -263,7 +267,34 @@ It refuses, opening nothing, when:
 * a file you named isn't in the project;
 * the project isn't in this Studio's Projects list – if it is in another Studio version's list, it says which.
 
-If Studio shows a message while opening – asking to upgrade an older project, say – the assistant tells you to answer it in Studio.
+If Studio shows a message while opening – asking to upgrade an older project, say – the assistant tells you to answer it in Studio. From v18/19.20.213 it says so at once, quoting the message, rather than after half a minute of waiting.
+
+**From v18/19.20.213:**
+
+* **A project that is not in the Projects list yet.** Give the assistant the full path of its project file and ask it to add the project – *"Open C:\Projects\PROJ-001\PROJ-001.sdlproj, and add it to the list"*. It adds the project to this Studio's Projects list, as **File** → **Open** → **Open Project** does, and opens it. Without that request it still refuses, because adding a project changes your Projects list.
+* **Each file in its own tab.** Ask for the files to be opened separately – *"Open all the files of PROJ-001, each in its own tab"* – instead of as one document. The assistant works on the active tab and can switch between them (see [Switching and closing documents](#switching-and-closing-documents-from-v181920213)).
+* **It answers once Studio shows the files.** The reply lists what is open afterwards, so the assistant can check it is in the right document before it writes anything.
+
+### Switching and closing documents *(from v18/19.20.213)*
+
+Your assistant can see which documents are open in the Editor and move between them – *"Which documents are open?"*, *"Switch to claims.docx"*, *"Close spec.docx"*. It names a document by the name of one of its files, or by the id that `list_open_documents` gives it. If a file name fits two open documents, it asks which.
+
+**Unsaved work is never thrown away.** A document with unsaved changes is closed only when you ask for it to be saved first (*"Save and close spec.docx"*): the assistant saves it, waits until Studio has finished saving, then closes it. Asked to close it without saving, it refuses, because Studio would have to ask you whether to save, and the assistant never leaves a question open in Studio. Close it yourself in Studio if you want to discard the changes.
+
+**Closing a project** (*"Close PROJ-001"*) closes its documents (with the same rule about unsaved changes) and takes it out of this Studio's Projects list, as Studio's own project **Close** does. Studio marks it as archived there. Its folder and files are not touched, and the assistant can add it back later with `open_project`. Use this, for example, before a script changes the project file.
+
+Every reply says what is open afterwards: the current project and the documents in the Editor.
+
+### Running Studio with no one at the keyboard *(from v18/19.20.213)*
+
+Some setups drive Studio from a script or an AI agent with nobody watching – for example, a folder watcher that creates a project for each file that arrives. The assistant never clicks anything in Studio's own windows, so none of these tools may wait for a person:
+
+* **If Studio shows a window that waits for an answer** – a question about saving, an upgrade prompt, an error message – the tool stops within a few seconds and replies with an error that quotes the window's title and text. The step that raised it is still waiting inside Studio, and finishes if someone answers the window.
+* **While such a window is open, the tools that change documents refuse to start**, and `list_open_documents` says the window is there. Studio cannot do anything else until it is answered.
+* **Only one of these operations runs at a time**, and none runs while a batch task (pre-translate, analysis, creating a project) is still going.
+* Every tool takes `instance`, so a pipeline that works with one Studio version never acts on another (see [Two Studios open at once](#two-studios-open-at-once-from-v1820184)).
+
+A typical run: `list_open_documents` → `close_document` (with save) → `open_project` with the new project's file (adding it to the list) → translate and check → `close_document` → `activate_document` to go back to the previous job.
 
 ## Prompt cookbook
 

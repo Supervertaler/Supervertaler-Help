@@ -10,6 +10,7 @@ guesswork.
 
 ## 2026-12-12
 
+- **Opening, switching and closing documents over MCP (Trados 213).** *Supervertaler MCP Server* lists `list_open_documents`, `activate_document`, `close_document` and `close_project`, and describes what is new in `open_project` (adding a project to the Projects list, one tab per file). Two new sections: *Switching and closing documents*, and *Running Studio with no one at the keyboard*, on how the tools behave when Studio shows a window that waits for an answer.
 - **EverTM Settings (Trados 213).** EverTM's window is now called *EverTM Settings*: *EverTM* renames its section and the links to it, and *Browsing EverTM* describes the browser's new **EverTM Settings...** and **Removed translations...** buttons. *EverTM Matches* lists the two window items in *Options* and says where to restore a removed translation.
 
 ## 2026-12-11
