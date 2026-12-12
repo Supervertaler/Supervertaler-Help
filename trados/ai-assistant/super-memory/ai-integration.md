@@ -25,7 +25,8 @@ Within each, the three files are sent: `brief.md`, then `terminology.md`, then `
 - A file for a language without a variant (`style.nl.md`) goes with every variant of that language.
 - A job into Dutch (Belgium) gets both `style.nl.md` and `style.nl-BE.md`. Where they disagree, the Belgian one wins.
 - With no document open – in the chat, say – every language file is sent.
-- Only two-letter language codes count, so a file such as `notes.may.md` stays an ordinary file.
+- The code must start with a two-letter language code, which may be followed by a region or script (`nl`, `nl-BE`, `en-GB`, `sr-Latn-RS`). Anything else, such as `notes.may.md`, stays an ordinary file.
+- A code names one target language, not a language pair: `terminology.fr-nl.md` is read as French (Netherlands), so it is left out of jobs into Dutch.
 
 The **☰ Report** button has a paragraph, **Files for one language**, that says which of these files are included for the open document and which are left out. See [SuperMemory](/trados/ai-assistant/super-memory/#files-for-one-target-language) for how to name the files.
 

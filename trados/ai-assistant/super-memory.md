@@ -37,7 +37,8 @@ So a bank – or `_shared` – can keep house conventions for several languages 
 
 - **A job into Dutch (Belgium) gets both** `style.nl.md` and `style.nl-BE.md`. Where the two disagree, the Belgian one wins.
 - **With no document open** – in the chat, say – every language file is sent.
-- **Only two-letter language codes count.** A file such as `notes.may.md` stays an ordinary file and is sent with every job.
+- **The code starts with a two-letter language code**, which may be followed by a region or script: `nl`, `nl-BE`, `en-GB` and `sr-Latn-RS` all work. Anything else, such as `notes.may.md`, stays an ordinary file and is sent with every job.
+- **A code names one target language, not a pair.** `terminology.fr-nl.md` is read as French (Netherlands), so it is left out of jobs into Dutch. Language pairs are not added yet.
 - **A bank without such files** works exactly as before.
 
 The bank's [Report](#the-report-button) says which language files go with the open document and which are left out.
