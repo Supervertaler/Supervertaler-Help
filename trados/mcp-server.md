@@ -80,7 +80,7 @@ The server exposes these tools to the AI app:
 | `delete_term` | Remove an entry from your Write termbases – destructive, so the AI confirms first *(v18.20.113)* |
 | `import_project_termbase` | Copy the Trados termbase attached to the open project (`.sdltb` / `.ttb`) into a Supervertaler termbase in one step – the same job as the *Import .sdltb/.ttb…* button. Ask for a dry run first and it reports the entry count, language pair and field mapping before writing anything; running it twice adds nothing the second time. An existing destination must be Write-enabled, a new name is created for you, and your Trados termbase is only ever read *(v18.20.175)*. Abbreviation fields, and the abbreviation columns of a CSV or TSV glossary, go into the entries' abbreviation fields *(from v18/19.20.205)* |
 | `insert_into_active_segment` | Insert text into the active segment's target (like Apply-to-target) |
-| `save_document` | Save the open document (Ctrl+S) – only when you ask or approve *(v18.20.115)* |
+| `save_document` | Save the open document (Ctrl+S) – only when you ask or approve *(v18.20.115)*. From v18/19.20.213 it answers only once the file on disk was written, and never leaves a Save As window waiting |
 | `go_to_segment` | Move the Studio editor to a specific segment (by grid number or id) |
 | `find_and_replace` | Find & replace across the target text – tag-safe, with a preview before applying |
 | `get_comments` | Read the Trados comments on a segment – author, date, severity, text, and *(from v18.20.191)* which side each is on, whether it covers the whole segment or a range, and for a range the exact words |
@@ -91,7 +91,7 @@ The server exposes these tools to the AI app:
 | `analyze_files` | Run **Analyse Files** – computes the perfect/exact/fuzzy/new/repetition leverage breakdown *(v18.20.106)* |
 | `pretranslate` | Run **Pre-translate Files** – fill untranslated segments with their TM matches |
 | `update_tm` | Run **Update Main Translation Memories** – write confirmed segments to the project TM |
-| `export_target` | Run **Generate Target Translations** – write out the translated target files |
+| `export_target` | Run **Generate Target Translations** – write out the translated target files. From v18/19.20.213 the project's documents must be closed first |
 | `get_task_status` | Check a background batch task's progress (analyse, pre-translate, …) *(v18.20.104)* |
 | `list_prompts` | Browse your Supervertaler prompt library, optionally filtered by folder or search term *(v18.20.101)* |
 | `get_prompt` | Read the full text of one of your prompts *(v18.20.101)* |
@@ -292,9 +292,11 @@ Some setups drive Studio from a script or an AI agent with nobody watching – f
 * **If Studio shows a window that waits for an answer** – a question about saving, an upgrade prompt, an error message – the tool stops within a few seconds and replies with an error that quotes the window's title and text. The step that raised it is still waiting inside Studio, and finishes if someone answers the window.
 * **While such a window is open, the tools that change documents refuse to start**, and `list_open_documents` says the window is there. Studio cannot do anything else until it is answered.
 * **Only one of these operations runs at a time**, and none runs while a batch task (pre-translate, analysis, creating a project) is still going.
+* **Saving never asks where to save.** `save_document` (and closing with save) answers only once Studio has written the file to disk. If Studio would ask where to save the document, it refuses and saves nothing, so no Save As window appears.
+* **Export with the documents closed.** Studio's **Generate Target Translations** records each exported file as the newest version of its file in the project. A document left open during the export then has no SDLXLIFF to save to, and Studio would ask where to save it. So `export_target` refuses while a document of the project is open: save and close them first (`close_project` with save), then export.
 * Every tool takes `instance`, so a pipeline that works with one Studio version never acts on another (see [Two Studios open at once](#two-studios-open-at-once-from-v1820184)).
 
-A typical run: `list_open_documents` → `close_document` (with save) → `open_project` with the new project's file (adding it to the list) → translate and check → `close_document` → `activate_document` to go back to the previous job.
+A typical run: `list_open_documents` → `close_document` (with save) → `open_project` with the new project's file (adding it to the list) → translate and check → `close_project` (with save) → `export_target` → `activate_document` to go back to the previous job.
 
 ## Prompt cookbook
 
