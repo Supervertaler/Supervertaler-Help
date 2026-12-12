@@ -14,12 +14,12 @@ Choose one of the supported AI providers:
 
 | Provider | Models | Where to get a key |
 |----------|--------|--------------------|
-| **OpenAI** | GPT-6 Astra, GPT-6.1 Sol (the default), GPT-6 Luna | [platform.openai.com/api-keys](https://platform.openai.com/api-keys) |
+| **OpenAI** | GPT-6.3 Astra, GPT-6.2 Sol (the default), GPT-6 Luna | [platform.openai.com/api-keys](https://platform.openai.com/api-keys) |
 | **Claude (Anthropic)** | Claude Haiku 5.5, Claude Sonnet 5.5 (the default), Claude Opus 5.5, Claude Fable 5.2 | [console.anthropic.com](https://console.anthropic.com) |
-| **Gemini (Google)** | Gemini 3.8 Flash (the default), Gemini 3.5 Flash-Lite, Gemini 4 Argon | [aistudio.google.com/apikey](https://aistudio.google.com/apikey) |
+| **Gemini (Google)** | Gemini 3.8 Flash (the default), Gemini 3.5 Flash-Lite, Gemini 4 Carbon | [aistudio.google.com/apikey](https://aistudio.google.com/apikey) |
 | **Grok (xAI)** | Grok 4.3 | [console.x.ai](https://console.x.ai) |
 | **Mistral AI** | Mistral Large, Mistral Small | [console.mistral.ai](https://console.mistral.ai) |
-| **DeepSeek** | DeepSeek V4 Pro, DeepSeek V4 Flash | [platform.deepseek.com](https://platform.deepseek.com) |
+| **DeepSeek** | DeepSeek V4 Pro, DeepSeek Flash (V4.1) | [platform.deepseek.com](https://platform.deepseek.com) |
 | **[OpenRouter](#openrouter)** | 200+ models from all major providers, one key | [openrouter.ai/keys](https://openrouter.ai/keys) |
 | **Ollama (Local)** | Runs models on your own machine | No key needed |
 | **Custom (OpenAI-compatible)** | Any OpenAI-compatible API | From whoever runs the endpoint |
@@ -28,9 +28,9 @@ Choose one of the supported AI providers:
 You only need one provider to get started. If you would rather not manage several accounts, **OpenRouter** gives you access to models from all of the above with a single key.
 :::
 
-**The OpenAI models** (from v18/19.20.199) are OpenAI's three current tiers, most capable first: GPT-6 Astra ($10 / $50 per million tokens), GPT-6.1 Sol ($2 / $10) and GPT-6 Luna ($0.10 / $0.50), all with a 1M-token context. GPT-6.1 Sol is the default for a new installation. Earlier versions list GPT-5.6 Sol, Terra and Luna and GPT-5.4 Mini; if you have one of those selected, it keeps working and is still costed. In the AI Assistant chat, GPT-6.1 Sol can use the [Studio Tools](/trados/ai-assistant/studio-tools/) lookups from v18/19.20.201, with your own OpenAI key: OpenAI lets it use tools only through its newer Responses API, which Supervertaler now uses for this model's chat. Supervertaler asks OpenAI not to store those conversations, and the chat shows the tokens OpenAI reports, its reasoning included. Through OpenRouter, and in v18/19.20.199 and 200, it answers without the lookups, while the current segment, its terms and its TM matches still go with every message.
+**The OpenAI models** (from v18/19.20.213) are the three OpenAI names as its starting points, most capable first: GPT-6.3 Astra ($8 / $40 per million tokens), GPT-6.2 Sol ($2 / $10) and GPT-6 Luna ($0.10 / $0.50), all with a 1M-token context. GPT-6.2 Sol is the default for a new installation. Versions 199 to 212 list GPT-6 Astra and GPT-6.1 Sol instead, and earlier versions GPT-5.6 Sol, Terra and Luna and GPT-5.4 Mini; if you have one of those selected, it keeps working and is still costed. GPT-5 and GPT-5 Mini, which OpenAI shut down on 11 December 2026, move to OpenAI's own replacements, GPT-6.2 Sol and GPT-6.1 Terra. In the AI Assistant chat, GPT-6.3 Astra and GPT-6.2 Sol can use the [Studio Tools](/trados/ai-assistant/studio-tools/) lookups with your own OpenAI key or through OpenRouter. GPT-6.1 Sol can use the [Studio Tools](/trados/ai-assistant/studio-tools/) lookups from v18/19.20.201, with your own OpenAI key: OpenAI lets it use tools only through its newer Responses API, which Supervertaler now uses for this model's chat. Supervertaler asks OpenAI not to store those conversations, and the chat shows the tokens OpenAI reports, its reasoning included. Through OpenRouter, and in v18/19.20.199 and 200, it answers without the lookups, while the current segment, its terms and its TM matches still go with every message.
 
-**The Gemini models** (from v18/19.20.203) are Gemini 3.8 Flash ($0.75 / $3.75 per million tokens until the end of 2026), Gemini 3.5 Flash-Lite ($0.30 / $2.50) and Gemini 4 Argon, Google's most capable model open to developers ($2 / $10 until 30 November 2026, $4 / $20 from 1 December), all with a 1M-token context. Gemini 3.8 Flash is the default. Supervertaler counts Argon at its December price, so until then the cost it shows for Argon is twice what Google charges. Earlier versions list Gemini 3.1 Pro (Preview) in Argon's place; if you have it selected, it keeps working and is still costed.
+**The Gemini models** (from v18/19.20.213) are Gemini 3.8 Flash, Gemini 3.5 Flash-Lite ($0.30 / $2.50 per million tokens) and Gemini 4 Carbon, Google's strongest reasoning model ($4 / $20), all with a 1M-token context. Gemini 3.8 Flash is the default. It costs $0.75 / $3.75 until 31 December 2026 and $1.50 / $7.50 from 1 January 2027; Supervertaler already counts it at the January price, so until then the cost it shows is twice what Google charges. Gemini 4 Argon, listed from v18/19.20.203 to 212, is retired: from 15 December 2026 Google sends its requests to Carbon at the same price, and Supervertaler moves a saved Argon to Carbon. Gemini 2.5 Pro and 2.5 Flash, which Google shut down on 1 December 2026, move to Gemini 3.8 Flash and 3.5 Flash-Lite. Gemini 3.1 Pro (Preview), listed before v18/19.20.203, keeps working and is still costed.
 
 **The Claude models** (from v18/19.20.209) are Anthropic's four current models, cheapest first: Claude Haiku 5.5 ($0.10 / $0.50 per million tokens), Claude Sonnet 5.5 ($2 / $10), Claude Opus 5.5 ($4 / $20) and Claude Fable 5.2 ($8 / $40). Sonnet 5.5 is the default for a new installation. Haiku 5.5 is new in this list: it is meant for the **Light tasks** list below, not for translating whole documents. On a request whose prompt is over 100,000 tokens, Haiku 5.5 costs five times as much, and Supervertaler's cost figures do not yet take that into account: for such a request they show too little. A light task never comes near that size. Earlier versions list Sonnet, Opus and Fable only.
 
@@ -137,6 +137,8 @@ To use DeepSeek directly:
 2. Go to **API Keys** and create a key
 3. In Supervertaler, select **DeepSeek** as the provider and paste your key
 
+From v18/19.20.213 the list offers **DeepSeek Flash (V4.1)**, DeepSeek's current Flash model, in place of DeepSeek V4 Flash, which DeepSeek has retired; a saved V4 Flash moves to it. Supervertaler counts DeepSeek at its peak-hour price, so outside peak hours, when DeepSeek charges half, the cost it shows is twice the bill.
+
 DeepSeek models are also available via [OpenRouter](#openrouter) if you prefer a single-key setup.
 
 ## Custom OpenAI-compatible provider
@@ -190,17 +192,18 @@ The model dropdown includes a curated selection of the best models for translati
 | **Claude Sonnet 5.5** | Recommended – newest Sonnet, near-Opus quality at Sonnet cost, 1M context |
 | **Claude Opus 5.5** | Premium – Anthropic's newest Opus, 1M context. Top choice for hard legal/technical work |
 | **Claude Fable 5.2** | Maximum capability – Anthropic's most capable model, at double Opus pricing |
-| **GPT-6 Astra** | OpenAI's most capable model, 1M context. For the hardest work when cost is secondary |
-| **GPT-6.1 Sol** | Close to Astra's quality at a fifth of its price, 1M context |
+| **GPT-6.3 Astra** | OpenAI's most capable model, 1M context. For the hardest work when cost is secondary |
+| **GPT-6.2 Sol** | OpenAI's balance of quality and cost, 1M context |
 | **GPT-6 Luna** | OpenAI's cheapest – for high-volume work |
 | **Gemini 3.8 Flash** | Google's newest Flash – strong quality at low cost, 1M context |
-| **Gemini 4 Argon** | Google's most capable model, 1M context (from v18/19.20.203; earlier versions list Gemini 3.1 Pro) |
+| **Gemini 4 Carbon** | Google's strongest reasoning model, 1M context (from v18/19.20.213; Gemini 4 Argon from v18/19.20.203, Gemini 3.1 Pro before that) |
 | **Gemma 4 31B** | Open-source – strong multilingual quality, 256K context |
 | **Gemma 4 26B MoE** | Open-source – near-31B quality at a fraction of the cost |
 | **Mistral Small 4** | Very fast and cheap – good multilingual support |
-| **Qwen 3.8 27B (Free)** | Free and rate-limited – providers of free models may keep what you send, so not for confidential work |
 | **DeepSeek V4 Pro** | DeepSeek flagship – strong multilingual, competitive pricing |
-| **DeepSeek V4 Flash** | DeepSeek fast – great for high-volume translation |
+| **DeepSeek V4.1 Flash** | DeepSeek fast – great for high-volume translation |
+
+Qwen 3.8 27B (Free) left the list in v18/19.20.213: OpenRouter has withdrawn its free route. If you had it selected, Supervertaler moves you to the same model at its paid price ($0.06 / $1.96 per million tokens).
 
 ### Using any OpenRouter model
 

@@ -10,6 +10,7 @@ guesswork.
 
 ## 2026-12-12
 
+- **AI models brought up to date (Trados 213).** *AI Settings*, *AI providers*, *AI cost guide* and *SuperBench* list GPT-6.3 Astra, GPT-6.2 Sol (the new OpenAI default), Gemini 4 Carbon and DeepSeek Flash (V4.1), say what happens to a saved model the provider has retired (Gemini 4 Argon, Gemini 2.5, GPT-5, DeepSeek V4 Flash, the free Qwen 3.8), and give Gemini 3.8 Flash's January 2027 price.
 - **Revise prompts over MCP (Trados 213).** *Supervertaler MCP Server* says that `get_active_prompt`, `set_active_prompt` and `get_active_project` cover the Revise prompt too, and when a Revise run with it would be refused.
 - **Revise (Trados 213).** New page *Revise*, under Batch Operations: the third Batch Operations mode, which makes a change you describe to existing translations and shows each change as a proposal on the Reports tab. It covers writing a Revise prompt, what is sent, applying the changes, segments with no answer, Clipboard Mode and the saved report. *Batch Operations* lists the mode.
 - **Opening, switching and closing documents over MCP (Trados 213).** *Supervertaler MCP Server* lists `list_open_documents`, `activate_document`, `close_document` and `close_project`, and describes what is new in `open_project` (adding a project to the Projects list, one tab per file). Two new sections: *Switching and closing documents*, and *Running Studio with no one at the keyboard*, on how the tools behave when Studio shows a window that waits for an answer.

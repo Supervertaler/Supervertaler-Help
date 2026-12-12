@@ -15,12 +15,12 @@ The current provider and model are shown in the status area at the bottom of the
 
 | Provider | Models |
 | -------- | ------ |
-| **OpenAI** | GPT-6 Astra, GPT-6.1 Sol, GPT-6 Luna |
+| **OpenAI** | GPT-6.3 Astra, GPT-6.2 Sol, GPT-6 Luna |
 | **Anthropic** | Claude Sonnet 5.5, Claude Opus 5.5, Claude Fable 5.2 |
-| **Google** | Gemini 3.8 Flash, Gemini 3.5 Flash-Lite, Gemini 4 Argon |
+| **Google** | Gemini 3.8 Flash, Gemini 3.5 Flash-Lite, Gemini 4 Carbon |
 | **Grok** | Grok 4.3 |
 | **Mistral** | Mistral Large, Mistral Small |
-| **DeepSeek** | DeepSeek V4 Pro, DeepSeek V4 Flash |
+| **DeepSeek** | DeepSeek V4 Pro, DeepSeek Flash (V4.1) |
 | **OpenRouter** | Claude, GPT, Gemini, DeepSeek, and 200+ others via a single API key |
 | **Ollama** | TranslateGemma, Qwen 3, Aya Expanse (local, no API key needed) |
 | **Custom** | Any OpenAI-compatible API endpoint |
@@ -43,7 +43,7 @@ The full test, with every paragraph side by side, is on supervertaler.com: [Can 
 
 ## Choosing a Model
 
-For everyday translation questions, a smaller and cheaper model like **GPT-6 Luna**, **Gemini 3.5 Flash-Lite**, or **DeepSeek V4 Flash** works well. For complex tasks like document analysis, prompt generation, or when you need the highest quality suggestions, use a larger model like **Claude Sonnet 5.5**, **GPT-6 Astra**, or **DeepSeek V4 Pro**.
+For everyday translation questions, a smaller and cheaper model like **GPT-6 Luna**, **Gemini 3.5 Flash-Lite**, or **DeepSeek Flash** works well. For complex tasks like document analysis, prompt generation, or when you need the highest quality suggestions, use a larger model like **Claude Sonnet 5.5**, **GPT-6.3 Astra**, or **DeepSeek V4 Pro**.
 
 Some features are provider-specific:
 
