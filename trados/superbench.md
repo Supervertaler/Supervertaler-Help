@@ -7,7 +7,7 @@ Which model should you use for this project? SuperBench answers that with eviden
 
 ## What it does
 
-1. You pick **three models**, one per slot – any provider each. The defaults are Claude Opus 5.5, GPT-6.1 Sol and Gemini 4 Argon (GPT-6.1 Sol from v18/19.20.199, Gemini 4 Argon from v18/19.20.203; Gemini 3.1 Pro before that).
+1. You pick **three models**, one per slot – any provider each. The defaults are Claude Opus 5.5, GPT-6.2 Sol and Gemini 4 Carbon (from v18/19.20.213; before that GPT-6.1 Sol and Gemini 4 Argon, with Gemini 3.1 Pro before v18/19.20.203).
 2. You pick a **judge** – Claude Fable 5.2 by default – and how many segments of the open document to use. Twenty is a good start.
 3. Each model translates those segments through the batch pipeline itself. The selected prompt, the termbase terms that occur in the text, the document context, SuperMemory and the batch size are exactly what a real Batch Translate would send; only the model changes. **Nothing is written to the document.** From v18/19.20.208 the document context follows the tick box **Include full document content in AI context** on the [Batch Operations tab](/trados/batch-operations/#include-full-document-content-in-ai-context-from-v181920208), as a real run does.
 4. The judge reads the source and the three translations **blind** – labelled A, B and C in a shuffled order, so no brand name colours the verdict – together with the same approved terms and instructions, and writes a short report: a ranked verdict, the significant errors per candidate with segment numbers, how each handled terminology and tags, and a recommendation for this project.
