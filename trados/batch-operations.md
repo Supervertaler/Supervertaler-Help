@@ -15,7 +15,7 @@ Both modes share the same prompt selector, provider/model configuration, and sco
 
 ### Clipboard Mode
 
-Both Translate and Proofread modes support **[Clipboard Mode](/trados/clipboard-mode/)** – an alternative workflow that lets you use any web-based AI (ChatGPT, Claude, Gemini, etc.) without an API key. Tick the **Clipboard Mode** checkbox to switch from API-based processing to a manual copy/paste workflow. See [Clipboard Mode](/trados/clipboard-mode/) for full details.
+Both Translate and Proofread modes support **[Clipboard Mode](/trados/clipboard-mode/)** – an alternative workflow that lets you use any web-based AI (ChatGPT, Claude, Gemini, etc.) without an API key. Tick the **Clipboard Mode** checkbox to switch from API-based processing to a manual copy/paste workflow. [AutoPrompt](/trados/clipboard-mode/#autoprompt-in-clipboard-mode) follows the same tick box *(from v18/19.20.213)*. See [Clipboard Mode](/trados/clipboard-mode/) for full details.
 
 ### Include full document content in AI context (from v18/19.20.208)
 
