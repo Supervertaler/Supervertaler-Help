@@ -119,11 +119,11 @@ Studio replaces numbers more freely, so in those cases Studio's own TM may show 
 2. Fill EverTM: click **Import TMX...**, **Import Studio TM...** or **Import from Workbench** (see [Importing](#importing)). The import runs in the background, so you can click **Add** and keep working; Studio starts using the new translation units as soon as EverTM has updated its search index. You can also start empty and let EverTM fill up as you work.
 3. Tick **Lookup** and **Concordance** for EverTM in the list, as for any TM, and tick **Update** if you want it to learn from the segments you confirm. When you add EverTM, Studio ticks Update for you only if no other TM in the project has Update ticked.
 
-To import more later, see what EverTM holds, or rebuild its index, select EverTM in the list and click **Settings...**.
+To import more later, see what EverTM holds, or rebuild its index, select EverTM in the list and click **Settings...**: that opens [EverTM Settings](#evertm-settings).
 
-### EverTM's window
+### EverTM Settings
 
-EverTM's window (**Settings...**) opens with a short description: EverTM is one translation memory for all your work, so your Dutch–English translations also help in English–Dutch projects, and en-GB translations show up in en-US projects. Below that, it shows what EverTM holds, for example:
+The **EverTM Settings** window opens with a short description: EverTM is one translation memory for all your work, so your Dutch–English translations also help in English–Dutch projects, and en-GB translations show up in en-US projects. Below that, it shows what EverTM holds, for example:
 
 - **Translation units: 871,290** – how many EverTM holds.
 - **Metadata: 285 projects, 55 clients, 15 subjects** – shown once EverTM has any (see [What EverTM keeps](#what-evertm-keeps)).
@@ -178,7 +178,7 @@ To take your memory elsewhere – another CAT tool, a colleague, a backup you ca
 
 ## Browsing EverTM
 
-From v18/19.20.212, the **EverTM browser** lists EverTM's translation units in a window like a spreadsheet, so you can find, correct and remove them, or export a part of them. Open it with **Browse...** in [EverTM's window](#evertms-window), or with **Options → Browse EverTM...** in the [EverTM Matches](/trados/evertm-matches/) pane. It stays open while you work in Studio.
+From v18/19.20.212, the **EverTM browser** lists EverTM's translation units in a window like a spreadsheet, so you can find, correct and remove them, or export a part of them. Open it with **Browse...** in [EverTM Settings](#evertm-settings), or with **Options → Browse EverTM...** in the [EverTM Matches](/trados/evertm-matches/) pane. It stays open while you work in Studio.
 
 - **One language pair at a time.** Choose it at the top left, in either direction: EverTM holds each pair once and shows it the way round you choose, whatever direction a translation unit was stored in. It also takes in every variant: "nl > en (876,815, all variants)" includes nl, nl-NL, nl-BE, en, en-GB and en-US.
 - **Columns:** Source, Target, Project, Client, Subject, Document, Where from, Created, Changed, Changed by and Added to EverTM. Formatting tags show as numbered markers (‹1›…‹/1›), as in the EverTM Matches Edit window, and a line break as ¶.
@@ -189,6 +189,8 @@ From v18/19.20.212, the **EverTM browser** lists EverTM's translation units in a
 - **Delete** removes the selected rows (at most 1,000 at a time) from EverTM, as **Remove from EverTM** does in EverTM Matches: from EverTM only, never from your Studio TMs. They are listed under **Removed translations**, where you can restore them, and **Undo** brings back the last deletion or edit.
 - **Every copy of the same words.** EverTM treats a translation – the same source and target words – as one, whatever copies it holds of it (from several TMs, in other variants or directions). Editing or deleting one row edits or deletes all of them, so the list can change by more than the row you selected.
 - **Export these to TMX...** saves every row of the list, not only the selected ones: what the list shows – its language pair, search and filters – as a TMX file, in the background, as [Exporting](#exporting) describes. The order of the list is not kept. First it asks how to write the language codes: **One language pair** to start with, in the direction the list shows (nl > en, say, as nl-NL > en-GB), or **As stored** (see [Exporting](#exporting)).
+- **EverTM Settings...** (from v18/19.20.213) opens [EverTM Settings](#evertm-settings) over the browser, to import, export or rebuild the index. Its **Browse...** button takes you back to the browser.
+- **Removed translations...** (from v18/19.20.213) lists what you have deleted, here or in EverTM Matches. Select one and click **Restore** to bring it back exactly as it was; it reappears in the list by itself.
 - **Large memories.** The list reads only the rows you can see, so scrolling stays quick at any size. Searching and sorting run in the background, and **Stop** stops them. With about 900,000 translation units a search or sort takes one or two seconds; with 7 million, from a few seconds to about 15 (Studio 2022 and 2024 are the slower ones).
 
 ## What EverTM keeps
@@ -231,7 +233,7 @@ EverTM stamps every segment you confirm with where it was translated and by whom
 | **Document** | The document's name. |
 | **User** | Your user name. |
 
-Each has a tick box in [EverTM's window](#evertms-window), after **Stamped on segments you confirm:**. All six are ticked to start with.
+Each has a tick box in [EverTM Settings](#evertm-settings), after **Stamped on segments you confirm:**. All six are ticked to start with.
 
 - **Unticking one** stops EverTM storing it from then on. Translation units already in EverTM keep what they have.
 - **With Project unticked**, the Source field says only *Studio*, without the project's name, so the name is not stored anywhere.

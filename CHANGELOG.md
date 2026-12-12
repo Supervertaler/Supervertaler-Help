@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-12-12
+
+- **EverTM Settings (Trados 213).** EverTM's window is now called *EverTM Settings*: *EverTM* renames its section and the links to it, and *Browsing EverTM* describes the browser's new **EverTM Settings...** and **Removed translations...** buttons. *EverTM Matches* lists the two window items in *Options* and says where to restore a removed translation.
+
 ## 2026-12-11
 
 - **Folding the details away in EverTM Matches (Trados 213).** *EverTM Matches* has a new section, *Folding the details away*: the ▾ Details strip, the one-line summary, the hover pop-up and what "2 older" does while they are folded.

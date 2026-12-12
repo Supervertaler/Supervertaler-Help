@@ -72,6 +72,8 @@ The pane remembers whether the details are folded the next time you start Trados
 - **Also show matches from the project's Studio TMs** (off to start with): see below.
 - **Keep Translation Results behind Supervertaler's panes** (off to start with): see [above](#translation-results-keeps-coming-to-the-front).
 - **Best match first** or **Newest first**.
+- **EverTM Settings (import, export, rebuild)...** opens [EverTM Settings](/trados/evertm/#evertm-settings), as Studio's TM settings > EverTM > **Settings...** does.
+- **Browse EverTM...** opens the [EverTM browser](/trados/evertm/#browsing-evertm).
 
 They are remembered between Studio sessions, except the order, which starts on best match first.
 
@@ -91,7 +93,7 @@ A typo you once confirmed, or a bad translation from an agency TM: right-click t
 - The next translation takes its place, usually within a second.
 - **Only EverTM changes.** Your Studio TMs, TMX files and the document are never touched.
 - It stays removed: importing a TMX file or Studio TM that has it skips it, and so does Studio's **Update Main Translation Memories**. Confirming it yourself in the editor brings it back.
-- To bring one back later: EverTM's window (Project Settings > Translation Memory > EverTM > **Settings**) > **Removed translations...** > select it > **Restore**. It comes back exactly as it was.
+- To bring one back later: **Removed translations...** in [EverTM Settings](/trados/evertm/#evertm-settings) (**Options > EverTM Settings (import, export, rebuild)...**, or Project Settings > Translation Memory > EverTM > **Settings...**) or in the [EverTM browser](/trados/evertm/#browsing-evertm) > select it > **Restore**. It comes back exactly as it was.
 
 ## Editing a translation
 
