@@ -132,6 +132,10 @@ const sidebar = [
                 "link": "/trados/ai-proofreader/"
               },
               {
+                "label": "Revise",
+                "link": "/trados/revise/"
+              },
+              {
                 "label": "Clipboard Mode",
                 "link": "/trados/clipboard-mode/"
               },

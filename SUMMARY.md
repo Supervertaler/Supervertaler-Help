@@ -33,6 +33,7 @@
   * [Batch Translate](trados/batch-translate.md)
   * [FuzzyFixer](trados/fuzzyfixer.md)
   * [AI Proofreader](trados/ai-proofreader.md)
+  * [Revise](trados/revise.md)
   * [Clipboard Mode](trados/clipboard-mode.md)
   * [AutoPrompt (Trados)](trados/generate-prompt.md)
 * [Import/Export](trados/import-export.md)
