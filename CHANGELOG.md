@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-12-13
+
+- **The Library's preview and folder order (Trados 213).** *Organising Prompts* says how to edit a prompt (double-click or right-click it in the list or in the read-only preview, or the toolbar's **Edit**), that a built-in prompt is copied with **Clone**, and that the main folders follow the Batch Operations order: Translate, Proofread, Revise, then QuickLauncher.
+
 ## 2026-12-12
 
 - **Saving and exporting over MCP (Trados 213).** *Supervertaler MCP Server* says that `save_document` answers only once the file on disk was written and never leaves a Save As window waiting, and that `export_target` needs the project's documents closed first, with the reason, under *Running Studio with no one at the keyboard*.
