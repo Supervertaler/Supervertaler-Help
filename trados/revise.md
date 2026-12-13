@@ -28,7 +28,7 @@ When the run ends, the **Reports** tab shows one card per proposed change. **Not
 
 Revise has no instructions of its own beyond the reply format, so the prompt is the whole task. Revise prompts live in the **Revise** folder of the Library (**Settings > Library**), and only prompts from that folder are listed in Revise mode.
 
-Supervertaler comes with a **Default Revise Prompt**. It is a template: open it in the Library and replace the paragraph under *The change to make* with your own description. A run with the template's example text still in it is refused, and nothing is sent. You can also copy it and keep one prompt per kind of change.
+Supervertaler comes with a **Default Revise Prompt**. It is a template, and like every built-in prompt it cannot be edited itself: in the Library, right-click it and choose **Clone**, then edit your copy (**Default Revise Prompt (2)**, in the **Revise** folder) and replace the paragraph under *The change to make* with your own description. A run with the template's example text still in it is refused, and nothing is sent. Clone it again to keep one prompt per kind of change.
 
 Describe the change plainly and say where it applies, for example:
 
