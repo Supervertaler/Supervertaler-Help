@@ -10,6 +10,7 @@ guesswork.
 
 ## 2026-12-13
 
+- **Clipboard Mode works for Revise too (Trados 213).** *Clipboard Mode* now names all three Batch Operations modes, Translate, Proofread and Revise, and links to the one case Revise refuses: a document merged from several files.
 - **The Library's preview and folder order (Trados 213).** *Organising Prompts* says how to edit a prompt (double-click or right-click it in the list or in the read-only preview, or the toolbar's **Edit**), that a built-in prompt is copied with **Clone**, and that the main folders follow the Batch Operations order: Translate, Proofread, Revise, then QuickLauncher.
 
 ## 2026-12-12
