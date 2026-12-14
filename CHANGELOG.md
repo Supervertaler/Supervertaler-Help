@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-12-14
+
+- **Batch tasks on a named project (Trados 214).** *Supervertaler MCP Server* says that `analyze_files`, `pretranslate`, `update_tm` and `export_target` take `project`, why an unattended run passes it to `export_target` after closing a job's documents, and that a refusal names the project.
+
 ## 2026-12-13
 
 - **Clipboard Mode works for Revise too (Trados 213).** *Clipboard Mode* now names all three Batch Operations modes, Translate, Proofread and Revise, and links to the one case Revise refuses: a document merged from several files.

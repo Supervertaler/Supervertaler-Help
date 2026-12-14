@@ -109,6 +109,8 @@ The server exposes these tools to the AI app:
 
 > The four batch tasks (`analyze_files`, `pretranslate`, `update_tm`, `export_target`) run in the **background** and return immediately – the AI polls `get_task_status` and tells you when they finish, so a long analysis never stalls the chat.
 >
+> By default a batch task works on the project of the document open in the Editor. From v18/19.20.214 each of the four takes `project` (a project's name or the full path of its .sdlproj file), so the AI can run it on another project in Studio's Projects list – for example a job whose documents it has just closed while you still have another job open. If it refuses, the message names the project it looked at.
+>
 > This list grows over time. For the current set on your installed version, just ask the AI *"what can I do?"* (the `help` tool).
 
 ### Safety rails on write actions
@@ -293,10 +295,10 @@ Some setups drive Studio from a script or an AI agent with nobody watching – f
 * **While such a window is open, the tools that change documents refuse to start**, and `list_open_documents` says the window is there. Studio cannot do anything else until it is answered.
 * **Only one of these operations runs at a time**, and none runs while a batch task (pre-translate, analysis, creating a project) is still going.
 * **Saving never asks where to save.** `save_document` (and closing with save) answers only once Studio has written the file to disk. If Studio would ask where to save the document, it refuses and saves nothing, so no Save As window appears.
-* **Export with the documents closed.** Studio's **Generate Target Translations** records each exported file as the newest version of its file in the project. A document left open during the export then has no SDLXLIFF to save to, and Studio would ask where to save it. So `export_target` refuses while a document of the project is open: save and close them first (`close_project` with save), then export.
+* **Export with the documents closed.** Studio's **Generate Target Translations** records each exported file as the newest version of its file in the project. A document left open during the export then has no SDLXLIFF to save to, and Studio would ask where to save it. So `export_target` refuses while a document of the project is open: save and close them first (`close_project` with save), then export. Closing the documents makes Studio switch to whatever document is still open, so from v18/19.20.214 the export names its project: `export_target` with `project`.
 * Every tool takes `instance`, so a pipeline that works with one Studio version never acts on another (see [Two Studios open at once](#two-studios-open-at-once-from-v1820184)).
 
-A typical run: `list_open_documents` → `close_document` (with save) → `open_project` with the new project's file (adding it to the list) → translate and check → `close_project` (with save) → `export_target` → `activate_document` to go back to the previous job.
+A typical run: `list_open_documents` → `close_document` (with save) → `open_project` with the new project's file (adding it to the list) → translate and check → `close_project` (with save) → `export_target` with the new project → `activate_document` to go back to the previous job.
 
 ## Prompt cookbook
 
