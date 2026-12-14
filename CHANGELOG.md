@@ -10,6 +10,7 @@ guesswork.
 
 ## 2026-12-14
 
+- **"Not a bilingual file" after an export (Trados).** *Supervertaler MCP Server* says why Studio will not reopen a file after Generate Target Translations, and that **Revert to SDLXLIFF** in the Files view makes it editable again.
 - **Batch tasks on a named project (Trados 214).** *Supervertaler MCP Server* says that `analyze_files`, `pretranslate`, `update_tm` and `export_target` take `project`, why an unattended run passes it to `export_target` after closing a job's documents, and that a refusal names the project.
 
 ## 2026-12-13
