@@ -44,9 +44,12 @@ When you click **Copy to Clipboard**, Supervertaler builds a comprehensive promp
 * **Terminology** – terms from your enabled termbases, including definitions and domains (when term metadata is enabled in AI Settings)
 * **Document context** – source segments from the document, when **Include full document content in AI context** is ticked on the [Batch Operations tab](/trados/batch-operations/#include-full-document-content-in-ai-context-from-v181920208) *(from v18/19.20.208; before, this was a tick box in AI Settings)*, so the AI understands the document type and domain
 * **Translation memory matches** – the closest match from the project's TMs for each segment that has one, as a reference for the AI to check, with the source sentence it was made for *(from v18/19.20.198)*; see [Translation memory matches](#translation-memory-matches) below
+* **[Project instructions](/trados/project-instructions/)** – the project's `supervertaler-instructions.md`, when it has one, under its own heading *(from v18/19.20.214)*
 * **Numbered bilingual segments** – each segment is numbered and formatted with status annotations
 
 This is not just a list of segments – it is a fully self-contained prompt ready to paste into any LLM chat window.
+
+**Not copied: the memory bank.** Clipboard Mode leaves out [SuperMemory](/trados/ai-assistant/super-memory/), the client's bank and `_shared`, even when it is switched on in AI Settings. Only API Mode sends it. If the AI needs a client decision from the bank, paste it into the chat yourself.
 
 ### Segment Format
 
@@ -164,7 +167,7 @@ Most web-based AI chat interfaces have a context limit that determines how many 
 | **Model choice** | Any web-based LLM | OpenAI, Anthropic, Google, Ollama |
 | **Best for** | Getting started, quick jobs, trying new models | Large projects, automation, batch processing |
 
-Both modes use the same prompts, terminology, document context, and tag handling – the only difference is how the text gets to and from the AI.
+Both modes use the same prompts, terminology, document context, project instructions and tag handling. Apart from how the text gets to and from the AI, the one difference is the memory bank, which only API Mode sends.
 
 :::note
 Many users start with Clipboard Mode to explore AI translation with zero setup, then move to API Mode later for larger projects where full automation is more efficient. The two modes complement each other – you can switch between them at any time by ticking or unticking the Clipboard Mode checkbox.
