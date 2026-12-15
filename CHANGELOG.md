@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-12-15
+
+- **Segment numbers, document content and stopping the TM search (Trados 214).** *Revise* and *AI Proofreader* say that segments carry the numbers Studio shows, in the request, the reply and the Reports tab, and that a request already holding the whole document does not send it again. *Clipboard Mode* says the same, and that **■ Stop TM search** ends a long TM search with nothing copied. Publish with Trados 214.
+
 ## 2026-12-13
 
 - **Clipboard Mode works for Revise too (Trados 213).** *Clipboard Mode* now names all three Batch Operations modes, Translate, Proofread and Revise, and links to the one case Revise refuses: a document merged from several files.

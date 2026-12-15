@@ -40,7 +40,7 @@ Your termbase terms are sent as usual and are kept, unless the change you descri
 
 * **Your prompt**, as the task.
 * **Each segment's source and translation.** Tick **Translation only (no source)** to send the translation alone, for a change such as spelling that does not need the source. No termbase entries are sent then either.
-* **The termbase, your memory bank and the document**, as for a proofreading run (*Include full document content in AI context* decides about the document).
+* **The termbase, your memory bank and the document**, as for a proofreading run (*Include full document content in AI context* decides about the document). When one request holds every translated segment of the document – in Clipboard Mode, or a short document through the API – the document is not sent a second time; the request says its segments are the whole document *(from v18/19.20.214)*.
 * **The reply format**, which Supervertaler adds at the end and your prompt cannot override. For every segment the AI answers either *UNCHANGED*, or *REVISED* with a short reason and the whole revised translation, with its tags.
 
 **Locked segments and segments without a translation are never sent.** Revise uses the same scope options as the [AI Proofreader](/trados/ai-proofreader/#scope).
@@ -58,6 +58,8 @@ Each card on the **Reports** tab shows the reason the AI gave and the revised tr
 These are the same safeguards as for [applying the AI Proofreader's fixes](/trados/ai-proofreader/#applying-fixes-from-v181920200).
 
 Tick **Add reasons as Trados comments** to have the reason for each change added to its segment as a Trados comment when you apply it. The comment starts *AI revision (model name):*. Nothing is added for a proposal you do not apply.
+
+Each segment carries the number Studio shows for it, in the request, in the reply and on the Reports tab: after a merge the numbers have a gap, and a split segment is *331 a* and *331 b*, as in the Editor *(from v18/19.20.214; before, Revise numbered the segments of a run 1, 2, 3 …)*.
 
 ## Segments with no answer
 
