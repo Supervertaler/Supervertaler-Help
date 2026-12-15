@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-12-15
+
+- **Clipboard Mode copies the memory bank (Trados 214).** *Clipboard Mode* lists SuperMemory among what is copied and gains a section, *The memory bank*: the same block as a run, under the same setting, and how a large bank is narrowed without an AI call (a run's earlier selection for the document, else terminology only). *Revise*, *AI Proofreader* and *Project Instructions* no longer say Clipboard Mode leaves the bank out.
+
 ## 2026-12-14
 
 - **Project instructions (Trados 214).** New page *Project Instructions*, under Memory: a `supervertaler-instructions.md` file in the Studio project folder, with per-language files, that every AI task sends above the memory bank; where it ranks, editing it with **Instructions** on the SuperMemory toolbar, reading it afresh, the size limit and what is not sent. *AI Integration*'s "Which source wins" list gains the bank's project notes and the instructions; *Context layers*, *Project Settings* and *SuperMemory* say where the file goes and how Preview prompt shows it; *SuperMemory* describes the Report's new paragraph on it, and *Supervertaler MCP Server* says that `get_supermemory_context` (also with SuperMemory off) and `get_prompt_context` return it. *Clipboard Mode* lists the instructions among what is copied and now says plainly that the memory bank is not copied.

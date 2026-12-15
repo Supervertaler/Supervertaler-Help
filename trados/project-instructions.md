@@ -46,7 +46,7 @@ Every AI task that sends the memory bank also sends the project instructions:
 * [FuzzyFixer](/trados/fuzzyfixer/)
 * The [AI Assistant chat](/trados/ai-assistant/chat/)
 * [AutoPrompt](/trados/generate-prompt/)
-* [Clipboard Mode](/trados/clipboard-mode/), in all three modes. Clipboard Mode leaves out the memory bank, but not the project instructions.
+* [Clipboard Mode](/trados/clipboard-mode/), in all three modes, with the memory bank (from v18/19.20.214).
 
 They are sent even when the memory bank is switched off in [AI Settings](/trados/settings/ai-settings/), or when the project has no bank: they belong to the project, not to your bank. **👁 Preview prompt** on the Batch Operations tab shows them where the AI sees them, and the Batch log names the file each time a batch starts or a Clipboard Mode text is copied.
 
