@@ -40,10 +40,39 @@ Your termbase terms are sent as usual and are kept, unless the change you descri
 
 * **Your prompt**, as the task.
 * **Each segment's source and translation.** Tick **Translation only (no source)** to send the translation alone, for a change such as spelling that does not need the source. No termbase entries are sent then either.
+* **Where each translation came from** *(from v18/19.20.214)*. Every segment carries its origin as Trados records it, on a line under the segment's number: *85% fuzzy match*, *100% match*, *100% context match (CM)*, *perfect match (PM)*, *machine translation*, *edited in Trados (was: 92% fuzzy match)* or *translated or edited in Trados*. A segment Trados records no origin for has no such line. So a prompt can name the segments it is about, for example "only the fuzzy matches" or "only the 100% and context matches". Supervertaler's own AI translations are recorded the way Trados records a translation typed in the editor, so they read *translated or edited in Trados*.
+* **Translation memory matches** *(from v18/19.20.214)*, when **Send TM matches to the AI** is ticked on the Batch Operations tab. See [Adapting fuzzy matches](#adapting-fuzzy-matches-from-v181920214).
 * **The termbase, your memory bank and the document**, as for a proofreading run (*Include full document content in AI context* decides about the document). In [Clipboard Mode](/trados/clipboard-mode/#the-memory-bank) the memory bank is copied too *(from v18/19.20.214; before, it was left out)*.
 * **The reply format**, which Supervertaler adds at the end and your prompt cannot override. For every segment the AI answers either *UNCHANGED*, or *REVISED* with a short reason and the whole revised translation, with its tags.
 
 **Locked segments and segments without a translation are never sent.** Revise uses the same scope options as the [AI Proofreader](/trados/ai-proofreader/#scope).
+
+## Adapting fuzzy matches (from v18/19.20.214)
+
+A segment Trados pre-translated from an 85% match holds the translation of a slightly different sentence. To adapt it, the AI needs to see what is different, and the translation memory has the answer: the sentence the match was made for.
+
+With **Send TM matches to the AI** ticked, Revise searches the project's translation memories as [Batch Translate](/trados/batch-translate/#ai-context-in-batch-translate) does and sends each match with the source it was made for, next to the segment's own source:
+
+```
+Segment 0012 – 85% match
+  this segment:          The valve opens slowly.
+  source in memory:      The valve opens.
+  translation in memory: (the same as the segment's current translation)
+```
+
+The AI compares the two sources word by word and can see what the translation still lacks. A match is evidence, not an instruction: the AI is told that a memory can be wrong, even at 100%, that the termbase and the document take precedence, and to make no change because of a match unless your prompt asks for it.
+
+* **Only matches that add something are sent.** A 100% match with the translation the segment already has is left out, and a segment Trados records as an unedited 100% or context match is not searched at all.
+* Matches at or above **Lowest TM match to send** in [AI Settings](/trados/settings/ai-settings/#lowest-tm-match-to-send) are sent, 70% by default, from the memories that are switched on in the project, and from [EverTM](/trados/evertm/) when it is one of them.
+* **Not with Translation only**: there is no source to compare the match with, so the box is greyed out.
+* The log says how many segments got a match and how long the search took. It takes about a hundredth of a second for each segment searched, so ten seconds or more for a thousand segments. Stop ends a run while it searches.
+* **Preview prompt** shows the matches and the origin lines of the first request, and [Clipboard Mode](/trados/clipboard-mode/) copies them.
+
+A prompt for this could read:
+
+> Adapt each segment whose origin is a fuzzy match to its own source. Compare the segment's source with the source in memory, and change the translation only where the two differ. Leave every other segment unchanged.
+
+Switch on **Track Changes** before you apply the changes: each segment then shows exactly what the AI changed in the match.
 
 ## Reviewing and applying the changes
 

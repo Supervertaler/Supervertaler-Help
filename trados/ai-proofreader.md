@@ -73,7 +73,7 @@ Leaving the source out takes roughly half off the segments and the document cont
 * **It works in Clipboard Mode too**: the copied prompt then carries the translation only.
 * **Preview prompt** shows exactly what is sent.
 
-The box takes the place of **Send TM matches to the AI** and **Retry segments left empty**, which apply to Batch Translate and are hidden in Proofread mode.
+The box takes the place of **Retry segments left empty**, which applies to Batch Translate and is hidden in Proofread mode. **Send TM matches to the AI** is shown beside it *(from v18/19.20.214; hidden in Proofread mode before)* and greyed out while the box is ticked.
 
 ## Prompt Selection
 
@@ -201,7 +201,10 @@ Batch Proofread builds a richer context than Batch Translate – it has to, beca
 * **Custom prompts** – the selected proofreading prompt provides domain-specific quality checks on top of all of the above.
 * **SuperMemory** *(from v18/19.20.200)* – when **Include SuperMemory knowledge base in AI context** is on in [AI Settings](/trados/settings/ai-settings/#supermemory-context), the active [memory bank](/trados/ai-assistant/super-memory/) and `_shared` are sent too, exactly as for a translation of the same document. The proofreader treats them as the client's instructions: a translation that departs from a term decision, style rule or client preference recorded in the bank is reported as an issue, even where it would otherwise pass as a matter of style, and the **Issue:** line names the rule it breaks. A point the bank says nothing about is never flagged on its account. Notes marked `audience: assistant` stay out, and a large bank is narrowed to what the document needs, using the same selection as a translation of the document ([how](/trados/ai-assistant/super-memory/ai-integration/#a-large-bank-sends-only-what-each-document-needs)). The Batch Operations log says what was sent, and **Preview prompt** shows it. Clipboard Mode copies it too *(from v18/19.20.214)*, without the AI's choice of notes for a large bank ([how](/trados/clipboard-mode/#the-memory-bank)).
 
-TM matches and surrounding segments are **not** included in proofreading – these are Chat & QuickLauncher features only. See the [AI Settings](/trados/settings/ai-settings/) page for a full comparison table.
+* **Where each translation came from** *(from v18/19.20.214)* – every segment carries its origin as Trados records it, on a line under its number: *85% fuzzy match*, *100% context match (CM)*, *machine translation*, *edited in Trados (was: 92% fuzzy match)* and so on. A proofreading prompt can then name the segments it is about, such as "check the fuzzy matches against the source with extra care".
+* **Translation memory matches** *(from v18/19.20.214)* – with **Send TM matches to the AI** ticked, the project's translation memories are searched as for [Revise](/trados/revise/#adapting-fuzzy-matches-from-v181920214), and each match is sent with the source it was made for, next to the segment's own. A translation made from a fuzzy match that still says what the memory's source said, where the two sources differ, is then reported as an accuracy error. The proofreader checks each translation against its own source, never against the memory, and does not report a translation only because it differs from the memory's. Not with Translation only.
+
+Surrounding segments are **not** included in proofreading – that is a Chat & QuickLauncher feature. See the [AI Settings](/trados/settings/ai-settings/) page for a full comparison table.
 
 :::caution
 **Token cost:** Sending the full bilingual document roughly doubles the context size compared to source-only. For typical patent / legal / technical jobs (under ~500 segments) this is a minor cost increase – usually a few extra cents per batch on Sonnet-class models. For very long documents the cost scales linearly; if you proofread a 5,000-segment book you may want to untick **Include full document content in AI context** on the Batch Operations tab *(before v18/19.20.208: in AI Settings)* and rely on per-batch context only.

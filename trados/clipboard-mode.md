@@ -121,6 +121,8 @@ The segments are listed below the block exactly as before, and **Paste from Clip
 
 From v18/19.20.208 the search covers only the memories that are **Enabled** and have **Lookup** ticked in Project Settings, as in Batch Translate; see [Which translation memories are searched](/trados/batch-translate/#which-translation-memories-are-searched-from-v181920208).
 
+From v18/19.20.214, Proofread and Revise copy the matches too, together with each segment's origin, in the words those modes use; see [Adapting fuzzy matches](/trados/revise/#adapting-fuzzy-matches-from-v181920214).
+
 :::note
 Before v18/19.20.198, Copy to Clipboard did not search the memory. The only matches in the clipboard text were those Trados had already put into a segment – shown as `[fuzzy, N%]`, with the match on the target line – so the file had to be pre-translated first (**Batch Tasks → Pre-translate Files**), or each segment opened in the editor. On those versions, use the **All unfinished segments** or **Filtered segments** scope after pre-translating: **Empty segments only** skips segments that hold a match.
 :::
