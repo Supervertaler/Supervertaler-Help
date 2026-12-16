@@ -15,6 +15,8 @@ guesswork.
 ## 2026-12-14
 
 - **Project instructions (Trados 214).** New page *Project Instructions*, under Memory: a `supervertaler-instructions.md` file in the Studio project folder, with per-language files, that every AI task sends above the memory bank; where it ranks, editing it with **Instructions** on the SuperMemory toolbar, reading it afresh, the size limit and what is not sent. *AI Integration*'s "Which source wins" list gains the bank's project notes and the instructions; *Context layers*, *Project Settings* and *SuperMemory* say where the file goes and how Preview prompt shows it; *SuperMemory* describes the Report's new paragraph on it, and *Supervertaler MCP Server* says that `get_supermemory_context` (also with SuperMemory off) and `get_prompt_context` return it. *Clipboard Mode* lists the instructions among what is copied and now says plainly that the memory bank is not copied.
+- **"Not a bilingual file" after an export (Trados).** *Supervertaler MCP Server* says why Studio will not reopen a file after Generate Target Translations, and that **Revert to SDLXLIFF** in the Files view makes it editable again.
+- **Batch tasks on a named project (Trados 214).** *Supervertaler MCP Server* says that `analyze_files`, `pretranslate`, `update_tm` and `export_target` take `project`, why an unattended run passes it to `export_target` after closing a job's documents, and that a refusal names the project.
 
 ## 2026-12-13
 
