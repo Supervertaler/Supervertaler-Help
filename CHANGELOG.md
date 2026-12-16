@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-12-16
+
+- **Where each translation came from, and TM matches, in Revise and the AI Proofreader (Trados 214).** *Revise* says that every segment carries its origin as Trados records it (a fuzzy or 100% match with its score, a context match, machine translation or work done in Trados), and gains a section, *Adapting fuzzy matches*: with **Send TM matches to the AI** ticked, a fuzzy match's source is shown next to the segment's own. *AI Proofreader*, *Batch Translate* and *Clipboard Mode* say the same where it applies.
+
 ## 2026-12-15
 
 - **Clipboard Mode copies the memory bank (Trados 214).** *Clipboard Mode* lists SuperMemory among what is copied and gains a section, *The memory bank*: the same block as a run, under the same setting, and how a large bank is narrowed without an AI call (a run's earlier selection for the document, else terminology only). *Revise*, *AI Proofreader* and *Project Instructions* no longer say Clipboard Mode leaves the bank out.
