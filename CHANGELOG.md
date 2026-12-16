@@ -11,6 +11,7 @@ guesswork.
 ## 2026-12-15
 
 - **Clipboard Mode copies the memory bank (Trados 214).** *Clipboard Mode* lists SuperMemory among what is copied and gains a section, *The memory bank*: the same block as a run, under the same setting, and how a large bank is narrowed without an AI call (a run's earlier selection for the document, else terminology only). *Revise*, *AI Proofreader* and *Project Instructions* no longer say Clipboard Mode leaves the bank out.
+- **Segment numbers, document content and stopping the TM search (Trados 214).** *Revise* and *AI Proofreader* say that segments carry the numbers Studio shows, in the request, the reply and the Reports tab, and that a request already holding the whole document (for Revise, every translated segment) does not send it again. *Clipboard Mode* says the same, and that **■ Stop TM search** ends a long TM search with nothing copied. Publish with Trados 214.
 
 ## 2026-12-14
 

@@ -42,7 +42,7 @@ Your termbase terms are sent as usual and are kept, unless the change you descri
 * **Each segment's source and translation.** Tick **Translation only (no source)** to send the translation alone, for a change such as spelling that does not need the source. No termbase entries are sent then either.
 * **Where each translation came from** *(from v18/19.20.214)*. Every segment carries its origin as Trados records it, on a line under the segment's number: *85% fuzzy match*, *100% match*, *100% context match (CM)*, *perfect match (PM)*, *machine translation*, *edited in Trados (was: 92% fuzzy match)* or *translated or edited in Trados*. A segment Trados records no origin for has no such line. So a prompt can name the segments it is about, for example "only the fuzzy matches" or "only the 100% and context matches". Supervertaler's own AI translations are recorded the way Trados records a translation typed in the editor, so they read *translated or edited in Trados*.
 * **Translation memory matches** *(from v18/19.20.214)*, when **Send TM matches to the AI** is ticked on the Batch Operations tab. See [Adapting fuzzy matches](#adapting-fuzzy-matches-from-v181920214).
-* **The termbase, your memory bank and the document**, as for a proofreading run (*Include full document content in AI context* decides about the document). In [Clipboard Mode](/trados/clipboard-mode/#the-memory-bank) the memory bank is copied too *(from v18/19.20.214; before, it was left out)*.
+* **The termbase, your memory bank and the document**, as for a proofreading run (*Include full document content in AI context* decides about the document). In [Clipboard Mode](/trados/clipboard-mode/#the-memory-bank) the memory bank is copied too *(from v18/19.20.214; before, it was left out)*. When one request holds every translated segment of the document – in Clipboard Mode, or a short document through the API – the document is not sent a second time; the request says instead that its segments are all the translated segments of the document *(from v18/19.20.214)*.
 * **The reply format**, which Supervertaler adds at the end and your prompt cannot override. For every segment the AI answers either *UNCHANGED*, or *REVISED* with a short reason and the whole revised translation, with its tags.
 
 **Locked segments and segments without a translation are never sent.** Revise uses the same scope options as the [AI Proofreader](/trados/ai-proofreader/#scope).
@@ -87,6 +87,8 @@ Each card on the **Reports** tab shows the reason the AI gave and the revised tr
 These are the same safeguards as for [applying the AI Proofreader's fixes](/trados/ai-proofreader/#applying-fixes-from-v181920200).
 
 Tick **Add reasons as Trados comments** to have the reason for each change added to its segment as a Trados comment when you apply it. The comment starts *AI revision (model name):*. Nothing is added for a proposal you do not apply.
+
+Each segment carries the number Studio shows for it, in the request, in the reply and on the Reports tab: after a merge the numbers have a gap, and a split segment is *331 a* and *331 b*, as in the Editor *(from v18/19.20.214; before, Revise numbered the segments of a run 1, 2, 3 …)*.
 
 ## Segments with no answer
 
