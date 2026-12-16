@@ -40,7 +40,7 @@ Your termbase terms are sent as usual and are kept, unless the change you descri
 
 * **Your prompt**, as the task.
 * **Each segment's source and translation.** Tick **Translation only (no source)** to send the translation alone, for a change such as spelling that does not need the source. No termbase entries are sent then either.
-* **The termbase, your memory bank and the document**, as for a proofreading run (*Include full document content in AI context* decides about the document). When one request holds every translated segment of the document – in Clipboard Mode, or a short document through the API – the document is not sent a second time; the request says its segments are the whole document *(from v18/19.20.214)*.
+* **The termbase, your memory bank and the document**, as for a proofreading run (*Include full document content in AI context* decides about the document). When one request holds every translated segment of the document – in Clipboard Mode, or a short document through the API – the document is not sent a second time; the request says instead that its segments are all the translated segments of the document *(from v18/19.20.214)*.
 * **The reply format**, which Supervertaler adds at the end and your prompt cannot override. For every segment the AI answers either *UNCHANGED*, or *REVISED* with a short reason and the whole revised translation, with its tags.
 
 **Locked segments and segments without a translation are never sent.** Revise uses the same scope options as the [AI Proofreader](/trados/ai-proofreader/#scope).
