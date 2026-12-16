@@ -253,6 +253,8 @@ It refuses, creating nothing, when the project name is already in use, a file is
 
 Creating runs in the background, so Studio stays usable even with hundreds of files. If Studio can't convert one of the files, or anything else goes wrong on the way, the project is not created, the files concerned are named, and nothing is left behind – no folder and no entry in the Projects view. The new project is not analysed or pre-translated yet. Ask the assistant to open it, and it does so with `open_project` (see below).
 
+From v18/19.20.215 the assistant also runs **Translation Count** on the new files, so the Files view can show each file's progress. If the Progress (Segments) column is empty, select the files and run **Batch Tasks > Translation Count**. That is also the fix for a project made with an earlier version, where the column stays empty and Confirmation Statistics can show a negative Not Translated count.
+
 It works with the regular Studio licence as well as Professional: it uses Studio's own project API from inside Studio. Tested in Studio 2022, 2024 and 2026.
 
 ### Opening a project *(from v18/19.20.206)*

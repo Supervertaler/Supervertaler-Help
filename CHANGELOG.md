@@ -10,6 +10,7 @@ guesswork.
 
 ## 2026-12-16
 
+- **An empty Progress (Segments) column after creating a project (Trados 215).** *MCP Server*, under *Creating a project*, says that the assistant now runs Translation Count on a new project's files, and that selecting the files and running **Batch Tasks > Translation Count** fills an empty Progress (Segments) column, also for a project made with an earlier version. Publish with Trados 215.
 - **Where each translation came from, and TM matches, in Revise and the AI Proofreader (Trados 214).** *Revise* says that every segment carries its origin as Trados records it (a fuzzy or 100% match with its score, a context match, machine translation or work done in Trados), and gains a section, *Adapting fuzzy matches*: with **Send TM matches to the AI** ticked, a fuzzy match's source is shown next to the segment's own. *AI Proofreader*, *Batch Translate* and *Clipboard Mode* say the same where it applies.
 
 ## 2026-12-15
