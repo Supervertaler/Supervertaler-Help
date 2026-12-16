@@ -96,7 +96,7 @@ When the AI leaves a segment out of its reply, gives an answer Supervertaler can
 
 Revise works in [Clipboard Mode](/trados/clipboard-mode/): **Copy to Clipboard** copies the whole request, you paste it into a chat window, copy the reply and click **Paste from Clipboard**. The changes then appear on the Reports tab, exactly as after a run.
 
-One request holds the whole scope, so in a document merged from several files (where each file numbers its segments from 1) Clipboard Mode is refused. Filter the document to one file, or run Revise without Clipboard Mode.
+In a document merged from several files, where Studio numbers each file's segments from 1, every segment in the copied request also names its file – `[SEGMENT 0012, FILE 2]` – and the request lists which file is which. An answer is matched to its segment by file and number, so an answer that leaves the file out is listed as not answered rather than guessed. *(From v18/19.20.214. Before, Clipboard Mode was refused in a merged document: filter it to one file, or run Revise without Clipboard Mode.)*
 
 ## The saved report
 

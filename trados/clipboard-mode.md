@@ -12,7 +12,7 @@ Clipboard Mode is also ideal if you want to use a model that is not available vi
 
 ## How It Works
 
-Clipboard Mode is available in all three modes on the Batch Operations tab: **Translate**, **Proofread** and **Revise** (Revise from v18/19.20.213). For Revise, the proposed changes appear on the Reports tab, as after a normal run; in a document merged from several files it is refused, see [Revise](/trados/revise/#clipboard-mode).
+Clipboard Mode is available in all three modes on the Batch Operations tab: **Translate**, **Proofread** and **Revise** (Revise from v18/19.20.213). For Revise, the proposed changes appear on the Reports tab, as after a normal run; in a document merged from several files each segment names its file, see [Revise](/trados/revise/#clipboard-mode) *(from v18/19.20.214; before, it was refused there)*.
 
 ### Translating with Clipboard Mode
 
@@ -70,18 +70,22 @@ SuperMemory (bank 'acme'): 1,840 tokens in the request, the whole bank.
 Each segment is formatted as a numbered bilingual block:
 
 ```
-Segment 1 [new]:
+Segment 175 [new]:
 Dutch: Polyvision breidt de mogelijkheden uit.
 English:
 
-Segment 2 [fuzzy, 85%]:
+Segment 176 [fuzzy, 85%]:
 Dutch: Nieuwe toepassingen in onderwijs.
 English: New applications in education.
 
-Segment 3 [translated, 100%]:
+Segment 177 [translated, 100%]:
 Dutch: Doelstelling lange termijn.
 English: Long-term objective.
 ```
+
+Each segment carries the number Studio shows for it in the editor, the same number the document content above uses and the [MCP tools](/trados/mcp-server/) use, so you and the AI can refer to "segment 176" and mean the same segment. The numbers need not start at 1: the second file of a project may start at 175. In a document made of several files Studio numbers each file from 1, so each segment also names its file – `Segment 12, file 2 [new]:` – and the copied text lists which file is which. *(From v18/19.20.214. Before, the segments were numbered 1, 2, 3 down the copied list whatever Studio showed, and a document of several files ran on without a break.)*
+
+The AI is asked to repeat only the first few words of each source sentence in its reply *(from v18/19.20.214)*. That is enough for **Paste from Clipboard** to check that each translation goes back to the right segment, and it keeps a long reply short enough for one chat answer. A reply that repeats whole sentences is read the same way.
 
 The per-segment labels use short language names (e.g. "Dutch", "English") to save tokens. The full language names with regional variants (e.g. "Dutch (Netherlands)", "English (United Kingdom)") are stated once in the system prompt at the top.
 
@@ -109,7 +113,7 @@ These annotations help the AI understand the state of each segment and respond a
 
 These are earlier translations of similar sentences, found in the project's translation memory. A memory can hold translations made for other documents, products or clients, and they can be wrong, even at 100% … Where a match does not fit, or you are in doubt, translate from the source. …
 
-Segment 2 – 85% match
+Segment 176 – 85% match
   this segment:          Nieuwe toepassingen in onderwijs.
   source in memory:      Nieuwe toepassingen in het onderwijs.
   translation in memory: New applications in education.
@@ -154,6 +158,8 @@ If a tag is missing or malformed in the AI's response, Supervertaler reports a w
 *(From v18/19.20.198.)* The copied instructions tell the AI to return each translation and nothing else, with one exception: where something must be brought to your attention – a defect in the source, a real ambiguity – it may end that segment's translation with a single `[[TC: …]]` marker, 5 to 20 words written as your comment to the client.
 
 When you click **Paste from Clipboard**, each translation is checked the way an API run checks it (see [What the AI may send back](/trados/batch-translate/#what-the-ai-may-send-back)). A translation that carries more than that – a note after it, the model explaining its own choices, markdown or a line break the source does not have – is **not imported**: its segment is left as it was, and the log names it by the number the AI chat shows, with the reason. Nobody can be asked again from here, so ask the AI for those segments again, or translate them by hand. The summary line counts them as *not imported*.
+
+*(From v18/19.20.214.)* Each translation goes only to the segment whose number heads it in the reply, and only if the source words the reply repeats belong to that segment. A translation whose number is not one of the copied segments, which comes twice, or whose source words are another segment's is left out, and the log names it. If half the reply or more does not match – the AI renumbered the segments, or dropped the file from the headers of a document of several files – nothing is written at all, and the request stays waiting: ask the AI to give the reply again with every `Segment` header as it was given, and paste that.
 
 A `[[TC: …]]` marker is kept at the end of the target, or added as a Trados comment if you have ticked **Add the AI's [[TC: …]] notes as Trados comments** in [AI Settings](/trados/settings/ai-settings/).
 
