@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-12-17
+
+- **Banks with a folder name of your own, and a missing bank (Trados 215).** *SuperMemory*, under *Creating*, says that a bank made outside Supervertaler is read under its folder's own name, why earlier versions could leave such a bank out without a word (and the rename that works round it), and that a missing active bank now gives a line in the Batch Translate log, the warning in Preview prompt and a notice in the chat. Under *Seeing, renaming and deleting*, renaming works for such banks and for a change of capitals only. Publish with Trados 215.
+
 ## 2026-12-16
 
 - **An empty Progress (Segments) column after creating a project (Trados 215).** *MCP Server*, under *Creating a project*, says that the assistant now runs Translation Count on a new project's files, and that selecting the files and running **Batch Tasks > Translation Count** fills an empty Progress (Segments) column, also for a project made with an earlier version. Publish with Trados 215.

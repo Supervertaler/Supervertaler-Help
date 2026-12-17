@@ -170,11 +170,15 @@ Pick **+ New memory bank…** at the bottom of the dropdown, give it a short nam
 
 You do not need to create `_shared` this way: it is made for you (see [The `_shared` bank](#the-_shared-bank)).
 
+**A bank you made yourself** – a folder created in Explorer or Obsidian, or copied from a colleague – is listed under its folder's own name, whatever that name is. *From v18/19.20.215* it is also read under that name. Before that, a folder name with a leading or trailing underscore, a space, a dot or an accented letter was listed but not found when Supervertaler went to read it, so the bank was quietly left out; renaming the folder to lowercase letters, digits, hyphens and underscores, with Trados closed, works round it in earlier versions.
+
+**If the active bank's folder is missing** – renamed, moved or deleted outside Supervertaler – *from v18/19.20.215* you are told: a line in the Batch Translate log, the amber warning in **Preview prompt**, and a notice in the chat (shown once, and not sent to the AI). Nothing from that bank is sent until you pick it again or its folder comes back.
+
 ### Seeing, renaming and deleting
 
 **Settings → Library** lists every bank beneath your prompt folders, under **SuperMemory**, with the files in each *(from v18/19.20.184)*. `_shared` is marked *(loaded with every bank)*, the active bank *(active)*, and `reference/` *(not read into prompts)*. Select a file to read it, laid out as Markdown, and click **Edit** to change it. A file changed by Obsidian or a colleague while you have it open is not overwritten: you are told first.
 
-Right-click a bank for **Set as active memory bank**, **Rename memory bank…**, **Delete memory bank…** and **Open bank folder**. Renaming the active bank keeps it active. Deleting does not destroy anything: the bank is moved to `memory-banks\.trash\`, under its name and the time, and you can put it back by renaming that folder. Two things are refused: deleting the bank you are using (switch to another first), and renaming or deleting `_shared`, which is loaded by that exact name.
+Right-click a bank for **Set as active memory bank**, **Rename memory bank…**, **Delete memory bank…** and **Open bank folder**. Renaming the active bank keeps it active, and *from v18/19.20.215* renaming works for a bank whose folder you named yourself, and for a change of capitals only. Deleting does not destroy anything: the bank is moved to `memory-banks\.trash\`, under its name and the time, and you can put it back by renaming that folder. Two things are refused: deleting the bank you are using (switch to another first), and renaming or deleting `_shared`, which is loaded by that exact name.
 
 ## Filling a bank
 
