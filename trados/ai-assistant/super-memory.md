@@ -170,6 +170,8 @@ Pick **+ New memory bank…** at the bottom of the dropdown, give it a short nam
 
 You do not need to create `_shared` this way: it is made for you (see [The `_shared` bank](#the-_shared-bank)).
 
+**A name may start or end with an underscore** *(from v18/19.20.216)*. The list of banks sorts such names after the others, so a name like `_draft-acme` keeps an unfinished bank at the end. The same goes for **Rename** in the Library tab. Earlier versions removed an underscore at the start or end of the name you typed; there, create or rename the folder in File Explorer instead. The name `_shared` stays reserved for the shared bank.
+
 **A bank you made yourself** – a folder created in Explorer or Obsidian, or copied from a colleague – is listed under its folder's own name, whatever that name is. *From v18/19.20.215* it is also read under that name. Before that, a folder name with a leading or trailing underscore, a space, a dot or an accented letter was listed but not found when Supervertaler went to read it, so the bank was quietly left out; renaming the folder to lowercase letters, digits, hyphens and underscores, with Trados closed, works round it in earlier versions.
 
 **If the active bank's folder is missing** – renamed, moved or deleted outside Supervertaler – *from v18/19.20.215* you are told: a line in the Batch Translate log, the amber warning in **Preview prompt**, and a notice in the chat (shown once, and not sent to the AI). Nothing from that bank is sent until you pick it again or its folder comes back.
