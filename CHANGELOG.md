@@ -10,7 +10,7 @@ guesswork.
 
 ## 2026-12-17
 
-- **Keeping tools away from ChatGPT, and a tidier config block.** *Supervertaler MCP Server* (Trados) gains a step on `disabled_tools`: a line in the server's block in `config.toml` that stops ChatGPT and Codex using the tools it lists, with an example that keeps the assistant with the open project (`open_project`, `list_projects`, `list_tms`), and a warning that **Set up ChatGPT desktop** rewrites the block and drops the line. The memoQ and Workbench MCP pages say the same briefly. The `type = "stdio"` line is gone from the ChatGPT config blocks on the Trados and Workbench pages: Codex does not use it and warns about it. Publish with Trados 215.
+- **Keeping tools away from ChatGPT, and a tidier config block.** *Supervertaler MCP Server* (Trados) gains a step on `disabled_tools`: a line in the server's block in `config.toml` that stops ChatGPT and Codex using the tools it lists, with an example that keeps the assistant with the open project (`open_project`, `list_projects`, `list_tms`), and a note that **Set up ChatGPT desktop** keeps the line (and an `enabled_tools` line) from Trados 215 on. The memoQ and Workbench MCP pages cover it briefly; the memoQ page says its button still drops the line for now. The `type = "stdio"` line is gone from the ChatGPT config blocks on the Trados and Workbench pages: Codex does not use it and warns about it. Publish with Trados 215.
 
 ## 2026-12-16
 

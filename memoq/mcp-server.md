@@ -74,7 +74,7 @@ To stop ChatGPT (and Codex) using particular Supervertaler tools, open `C:\Users
 disabled_tools = ["stage_translations", "add_term"]
 ```
 
-Restart ChatGPT desktop afterwards. Pressing **Set up ChatGPT desktop** again rewrites the block and removes the line, so add it again after that.
+Restart ChatGPT desktop afterwards. For now, pressing **Set up ChatGPT desktop** again rewrites the block and removes the line, so add it again after that. Keeping the line (as Supervertaler for Trados does from version 215) has not been added to Supervertaler for memoQ yet.
 
 ### Claude Desktop
 
