@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-12-17
+
+- **Keeping tools away from ChatGPT, and a tidier config block.** *Supervertaler MCP Server* (Trados) gains a step on `disabled_tools`: a line in the server's block in `config.toml` that stops ChatGPT and Codex using the tools it lists, with an example that keeps the assistant with the open project (`open_project`, `list_projects`, `list_tms`), and a warning that **Set up ChatGPT desktop** rewrites the block and drops the line. The memoQ and Workbench MCP pages say the same briefly. The `type = "stdio"` line is gone from the ChatGPT config blocks on the Trados and Workbench pages: Codex does not use it and warns about it. Publish with Trados 215.
+
 ## 2026-12-16
 
 - **An empty Progress (Segments) column after creating a project (Trados 215).** *MCP Server*, under *Creating a project*, says that the assistant now runs Translation Count on a new project's files, and that selecting the files and running **Batch Tasks > Translation Count** fills an empty Progress (Segments) column, also for a project made with an earlier version. Publish with Trados 215.

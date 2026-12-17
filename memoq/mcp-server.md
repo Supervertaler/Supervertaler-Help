@@ -68,6 +68,14 @@ Press **Set up ChatGPT desktop**. Supervertaler fetches the server ChatGPT needs
 
 The same entry is read by Codex CLI and the Codex extension for VS Code, since they share ChatGPT's settings file. If you also use Supervertaler for Trados, the two register side by side and each reaches its own CAT tool.
 
+To stop ChatGPT (and Codex) using particular Supervertaler tools, open `C:\Users\<you>\.codex\config.toml` and add a `disabled_tools` line inside the `[mcp_servers.supervertaler_memoq]` block, before the next `[...]` heading. For example, to let the assistant read the project and check it but not stage translations or add terms:
+
+```toml
+disabled_tools = ["stage_translations", "add_term"]
+```
+
+Restart ChatGPT desktop afterwards. Pressing **Set up ChatGPT desktop** again rewrites the block and removes the line, so add it again after that.
+
 ### Claude Desktop
 
 Claude Desktop installs extensions from inside its own settings, so this is two steps rather than one:

@@ -481,7 +481,6 @@ Version tags like *(from v18.20.111)* show the plugin version a capability first
 
     ```toml
     [mcp_servers.supervertaler]
-    type = "stdio"
     command = 'C:\Users\<you>\Supervertaler\mcp\SupervertalerMcpServer.exe'
     args = []
     enabled = true
@@ -494,6 +493,18 @@ Version tags like *(from v18.20.111)* show the plugin version a capability first
     **e. Check it.** With Trados Studio running, ask ChatGPT: *"What Trados project is open?"* It should name your project, and `SupervertalerMcpServer` should appear under **Sources** in the reply.
 
     > **If nothing happens**, work through these in order: is Trados Studio actually running? Does the path in `config.toml` point at a file that exists? Did you fully quit ChatGPT from the notification area? And is the rest of the file still valid TOML – a stray character anywhere in it can stop *every* server loading, not just this one.
+
+    **f. Optional: keep some tools away from ChatGPT.** To stop ChatGPT (and Codex) using particular Supervertaler tools, add a `disabled_tools` line inside the server's block, listing the tool names from the table at the top of this page. For example, a firm that wants the assistant to stay with the project that is already open, rather than browse every project and translation memory on the machine, could use:
+
+    ```toml
+    [mcp_servers.supervertaler]
+    command = 'C:\Users\<you>\Supervertaler\mcp\SupervertalerMcpServer.exe'
+    args = []
+    enabled = true
+    disabled_tools = ["open_project", "list_projects", "list_tms"]
+    ```
+
+    The line must sit inside the `[mcp_servers.supervertaler]` block, before the next `[...]` heading. Restart ChatGPT desktop as in step d; the listed tools are then no longer offered to it. The setting belongs to ChatGPT and Codex, not to Supervertaler: other AI apps ignore it, and anyone who can edit `config.toml` can take it out again. If you use **Set up ChatGPT desktop** in the **Connect AI assistant…** dialog, it rewrites this block and the `disabled_tools` line is lost, so add it again afterwards.
 
 4. **Mistral Vibe CLI** *(Windows)*: Vibe is Mistral's terminal coding agent – the CLI half of the product that used to be called le Chat. It runs local STDIO servers, so it can drive Trados just as Claude Code does. Worth knowing about if you need an EU-based, GDPR-compliant provider, or want to work on Mistral's free tier. You chat in a terminal window rather than a polished desktop app; there is no Mistral desktop client, and Vibe's *web* connectors are remote-only, so the CLI (or Vibe inside VS Code, JetBrains or Zed) is the only route to a local server.
 
