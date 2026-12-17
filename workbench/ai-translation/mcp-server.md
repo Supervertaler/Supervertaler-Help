@@ -62,12 +62,13 @@ For ChatGPT desktop, which reads `%UserProfile%\.codex\config.toml` (see the [Tr
 
 ```toml
 [mcp_servers.supervertaler-workbench]
-type = "stdio"
 command = 'C:\Users\<you>\Supervertaler\workbench\mcp\SupervertalerMcpServer.exe'
 args = []
 env = { SUPERVERTALER_HOST = "workbench" }
 enabled = true
 ```
+
+To keep particular tools away from ChatGPT, add a `disabled_tools` line to that block, as described on the [Trados page](/trados/mcp-server/#setting-it-up).
 
 Cloud-hosted clients (the claude.ai and chatgpt.com websites) cannot reach a program on your PC.
 
