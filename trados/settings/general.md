@@ -18,6 +18,8 @@ From v18/19.20.216, each section heading in the Settings dialogue has a **? Help
 
 Tick **Show SuperSearch as a tab in the Supervertaler Assistant panel** to have [SuperSearch](/trados/supersearch/) as a tab in that panel instead of in a panel of its own, then restart Trados Studio. This needs a Supervertaler licence; without one, SuperSearch stays in its own panel.
 
+Tick **Show TermLens and EverTM Matches on a Matches tab in the Supervertaler Assistant panel** to have TermLens, EverTM Matches and the segment's comments together on the first tab of that panel, the [Matches tab](/trados/matches-tab/), instead of in panels of their own, then restart Trados Studio. It is off by default and needs a Supervertaler licence; without one, both stay in their own panels.
+
 ## Studio translation memories
 
 Studio can add a value – the project's name, say – to every translation unit it stores in a TM. It does so only if the TM has a field for that value and you typed the value in the project's TM settings. That is easy to forget. Supervertaler can fill in the project's name and its client for you, each time you open a project.

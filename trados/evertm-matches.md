@@ -16,6 +16,8 @@ In **File > Options > Keyboard Shortcuts > Editor**, select **1. Insert symbol**
 
 **View > EverTM Matches** in the Editor. It opens at the bottom of the Editor; drag it wherever you like and Studio remembers where.
 
+You can also have EverTM Matches on the [Matches tab](/trados/matches-tab/) of the Supervertaler Assistant panel, together with TermLens and the segment's comments, instead of in a pane of its own.
+
 ### Translation Results keeps coming to the front
 
 Studio brings its **Translation Results** pane to the front on every segment, and reopens it if you closed it. There is no setting for this in Studio. Two ways round it:

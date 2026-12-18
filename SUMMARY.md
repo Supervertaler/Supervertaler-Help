@@ -25,6 +25,7 @@
 ## 🧩 Supervertaler Assistant
 
 * [Overview](trados/ai-assistant.md)
+* [Matches tab](trados/matches-tab.md)
 * [Context layers](trados/context-layers.md)
 * [Chat](trados/ai-assistant/chat.md)
   * [File Attachments](trados/ai-assistant/file-attachments.md)
