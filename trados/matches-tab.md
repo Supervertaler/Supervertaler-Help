@@ -29,7 +29,7 @@ Everything works as it does in the separate panes: **Alt+1** to **Alt+9** insert
 ## Arranging the boxes
 
 * **Resize:** drag the grey line between two boxes. The boxes keep their proportions when the pane gets taller or shorter.
-* **Reorder:** click the small arrow (**▾**) at the right of a box's title bar, or right-click the title bar, and choose **Move up** or **Move down**. A box takes its height along.
+* **Reorder:** click the small arrow (**▾**) at the right of a box's title bar, or right-click the title bar, and choose **Move up** or **Move down**. A box takes its height along. TermLens has no separate title bar: its own header, with the bold **TermLens**, is the bar, and the arrow is at its right-hand end, after the settings and help buttons.
 
 The order and the heights are remembered, also after a restart.
 
