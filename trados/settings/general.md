@@ -14,11 +14,16 @@ From v18/19.20.216, each section heading in the Settings dialogue has a **? Help
 
 **Share anonymous usage statistics (no personal data)** switches the anonymous ping at startup on or off. The change takes effect the next time you start Trados Studio. See [Usage Statistics](/trados/settings/usage-statistics/) for exactly what is sent and what is not.
 
-## Panels
+<a id="panels"></a>
 
-Tick **Show SuperSearch as a tab in the Supervertaler Assistant panel** to have [SuperSearch](/trados/supersearch/) as a tab in that panel instead of in a panel of its own, then restart Trados Studio. This needs a Supervertaler licence; without one, SuperSearch stays in its own panel.
+## Supervertaler Assistant pane
 
-Tick **Show TermLens and EverTM Matches on a Matches tab in the Supervertaler Assistant pane** to have TermLens, EverTM Matches and the segment's comments together on the first tab of that pane, the [Matches tab](/trados/matches-tab/), instead of in panes of their own, then restart Trados Studio. It is off by default and needs a Supervertaler licence; without one, both stay in their own panes.
+Two tick boxes under **Show in the Supervertaler Assistant pane (restart required):** decide what else that pane shows. Each takes effect after you restart Trados Studio, and each needs a Supervertaler licence; without one, nothing moves.
+
+* **SuperSearch, as a tab** – [SuperSearch](/trados/supersearch/) becomes a tab in the Supervertaler Assistant pane instead of a pane of its own.
+* **TermLens and EverTM Matches, on a Matches tab** – TermLens, EverTM Matches and the segment's comments are together on the first tab of that pane, the [Matches tab](/trados/matches-tab/), instead of in panes of their own. Off by default.
+
+Until version 217 this section was headed **Panels**, and the SuperSearch tick box was called **Show SuperSearch as a tab in the Supervertaler Assistant panel**.
 
 ## Studio translation memories
 

@@ -8,8 +8,8 @@ It is off until you switch it on. With it off, TermLens and EverTM Matches are p
 
 ## Switching it on
 
-1. Open **Settings > General > Panels**.
-2. Tick **Show TermLens and EverTM Matches on a Matches tab in the Supervertaler Assistant pane**.
+1. Open **Settings > General** and find **Supervertaler Assistant pane**.
+2. Under **Show in the Supervertaler Assistant pane**, tick **TermLens and EverTM Matches, on a Matches tab**.
 3. Restart Trados Studio.
 
 This needs a Supervertaler licence (or the trial). Without one, TermLens and EverTM Matches stay in their own panes.
