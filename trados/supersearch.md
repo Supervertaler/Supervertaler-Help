@@ -181,6 +181,18 @@ Termbases are listed as *name (kind)* – for example `BEIJER (Supervertaler)` �
 These selections persist for the current session. When you switch to a different project, all files, TMs and termbases are included again by default.
 :::
 
+## Searching GroupShare translation memories
+
+SuperSearch searches a project's server-based GroupShare TMs as well as its file TMs. For that it needs your GroupShare login, which you enter once, in **Settings → GroupShare**:
+
+| Field | What to enter |
+| --- | --- |
+| **Server URL** | The address of your GroupShare server, for example `https://groupshare.example.com/` |
+| **Login provider** | **GroupShare Authentication** for a GroupShare account, or **Windows Authentication** for a Windows (Active Directory) account |
+| **Username** and **Password** | The account's own. For Windows Authentication, your Active Directory user name and password |
+
+The password is stored encrypted (Windows DPAPI), and only on this computer. To remove the stored login, leave all the fields empty.
+
 ## Navigating to a Segment
 
 **Double-click** a row (or select it and press **Enter**) to jump to that segment in the editor.

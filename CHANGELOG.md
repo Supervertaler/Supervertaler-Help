@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-12-18
+
+- **Sections for the Settings dialogue's new Help links to open (Trados 216).** From 216 each section heading in the Settings dialogue has a **? Help** link that opens the heading here that explains it. Two sections had no text yet: *General settings* gains **Diagnostics** (the diagnostic log, where it is and what the three buttons do), and *SuperSearch* gains **Searching GroupShare translation memories** (the login on the GroupShare tab). *General settings*, under *Team folder*, now mentions the usage tick box. Renaming a heading that a link opens breaks the link: the plugin's `tools\settings_help_links_test.ps1` shows which.
+
 ## 2026-12-17
 
 - **The Set up ChatGPT desktop button is on the Trados MCP page.** *Supervertaler MCP Server* (Trados), step 3, now starts with the button in the **Connect AI assistant…** dialog, which fetches the server and writes the entry in ChatGPT's settings file for you. The steps by hand stay, as the alternative.
