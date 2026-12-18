@@ -147,14 +147,15 @@ Everything the Trados server can do that memoQ *cannot* comes down to one fact: 
 | --- | :---: | --- |
 | `help` | ✓ | A menu of what you can ask, memoQ edition |
 | `get_project` | ✓ | Language pair, client/domain/subject, captured and live documents, what is staged. The live document your cursor is in is marked `isActive`, and a document you close in memoQ drops out within about 45 seconds |
-| `get_segments` | ✓ | With the live link: rows in memoQ's order with source, **target**, and the active row marked – plus, for rows memoQ has already asked about, the source with its inline tags, so Claude can put bold, italics and other tags in the right places. Without: the source segments captured from translation requests |
+| `get_segments` | ✓ | With the live link: rows in memoQ's order with source, **target**, and the active row marked – plus, for rows memoQ has already asked about, each row's own source with its inline tags, so Claude can put bold, italics and other tags in the right places. A paragraph that memoQ splits into several rows lists its sentences, each with its own tags. Without the live link, or when Claude asks for the requests view: the source segments captured from translation requests, row by row |
 | `get_active_segment` | ✓ | The row your cursor is on, with what is selected – needs the live link |
 | `go_to_segment` | ✓ | Asks memoQ to select a row – needs the live link |
 | `get_confirmed_pairs` | ✓ | Segments you have confirmed, via [Self-learning](/memoq/self-learning/) |
 | `lookup_term` / `add_term` | ✓ | Your Supervertaler [termbases](/memoq/terminology/), not memoQ's term bases. `add_term` writes to the project termbase. `lookup_term` hits name their termbase and give the entry's number, so an entry added twice shows up *(from 0.1.34)* |
 | `list_terms` | ✓ | Reads a whole Supervertaler termbase, a page at a time, and changes nothing: every entry with its number, all its source and target terms (synonyms included), definition, notes and dates. Lets the assistant find entries whose form in your text differs from the termbase – inflected, split, or with another preposition – which looking terms up misses. Not memoQ's term bases *(from 0.1.34)* |
-| `stage_translations` | ✓ | **The write channel.** Translations wait until you Pre-translate |
+| `stage_translations` | ✓ | **The write channel.** Translations wait until you Pre-translate. Each row gets its translation in its own tags, also when two rows have the same words |
 | `get_staged` / `clear_staged` | ✓ | Inspect and reset the staging area |
+| `compare_staged_to_grid` | ✓ | Did the staged translations land? Compares the words in the grid with what was staged, and lists separately the rows where the tags could not be placed – needs the live link |
 | `list_prompts` / `get_prompt` / `save_prompt` | ✓ | The shared [prompt library](/memoq/prompt-editor/). A prompt Claude saves is recorded as drafted by the chat and marked for memoQ, so it does not appear in Trados’s list and the runtime treats its terminology the way it treats [AutoPrompt’s](/memoq/prompt-editor/#a-drafted-prompt-is-the-only-source-of-terminology) |
 | `list_supermemory_banks` | ✓ | Your [memory banks](#memory-banks), and how many articles each holds |
 | `get_supermemory_context` | ✓ | One bank’s brief, terminology and style, formatted for the model |
@@ -162,7 +163,7 @@ Everything the Trados server can do that memoQ *cannot* comes down to one fact: 
 | `update_segments`, `insert_into_active_segment` | ✗ | No write access to the editor – use `stage_translations` + Pre-translate |
 | `merge_segments`, `split_segment` | ✗ | memoQ lets no plugin join or split rows. When two short sentences would read better as one in your target language, Claude suggests joining them and asks you to do it (select both rows, **Ctrl+J**), then reads the rows again |
 | `search_tm`, `search_studio_tm`, `compare_document_to_tm` | ✗ | memoQ's TMs are not readable by plugins; confirmed pairs are the substitute |
-| `check_numbers`, `check_tags`, `check_nbsp`, `check_terminology` | ✓ | QA over the live document, paragraph by paragraph – needs the live link. `check_terminology` runs against the termbases ticked Read, so give it a project one: [Termbase from this prompt's terms](/memoq/prompt-editor/#termbase-from-this-prompts-terms) from an AutoPrompt draft |
+| `check_numbers`, `check_tags`, `check_nbsp`, `check_terminology` | ✓ | QA over the live document, paragraph by paragraph – needs the live link. `check_tags` compares memoQ's own tags in the translations Supervertaler delivered; rows filled from a translation memory or edited afterwards it cannot check, and it says how many those are – memoQ's own QA covers them. `check_terminology` runs against the termbases ticked Read, so give it a project one: [Termbase from this prompt's terms](/memoq/prompt-editor/#termbase-from-this-prompts-terms) from an AutoPrompt draft |
 | `find_inconsistencies` | ✓ | Repeated source paragraphs translated differently – needs the live link |
 | `run_verification` | ✗ | memoQ's own QA cannot be run by a plugin; use memoQ's Run QA |
 | `get_files`, `get_project_statistics`, `export_target` | ✗ | No project or file API |
@@ -208,11 +209,15 @@ Reading is all this does: Claude cannot change a bank through memoQ. You edit th
 
 **Claude says the project is empty.** Nothing has been captured yet. Run Pre-translate once, or visit some segments.
 
-**Staged translations do not appear after Pre-translate.** They are matched by source text, with inline tags and spacing set aside. If you edited a source segment after Claude read it, the match fails – ask Claude to re-read and re-stage that segment. Also check that Supervertaler is the selected MT engine for the Pre-translate run.
+**Staged translations do not appear after Pre-translate.** They are matched by source text. A row that has tags gets the translation staged for that row; one staged without tags still reaches it. If you edited a source segment after Claude read it, the match fails – ask Claude to re-read and re-stage that segment. Also check that Supervertaler is the selected MT engine for the Pre-translate run.
 
 **Pre-translate reports "No staged translation for this segment" on many rows.** That is the [checkbox](#the-checkbox) ticked, doing its job: nothing was staged for those rows, so Supervertaler tells memoQ it has no result and memoQ leaves them as they were. On the capture pass it appears on every row. Stage translations for the rows you want filled and run Pre-translate again, or untick the checkbox to have the rest translated through your API key.
 
 **A staged row says "inline tags not placed".** Claude's translation reached the row, but without the tags the source has, so memoQ's tag check will flag it. Ask Claude to read the segments again – it can see each row's tags once memoQ has asked about it – and re-stage those rows with the tags in place, then Pre-translate again.
+
+**A row stays empty and memoQ says a translation is staged "for a row with different tags".** The same words occur elsewhere in the document with other tags, for example in the table of contents and as a heading, and the staged translation was written for the other row. Supervertaler writes nothing rather than a translation without its tags. Ask Claude to stage that row again with its own tags, then Pre-translate again; `compare_staged_to_grid` lists these rows.
+
+**Staged translations are gone after restarting memoQ.** The staging area lives in memoQ's memory and is emptied when memoQ closes. Pre-translate before closing memoQ, or ask Claude to stage them again.
 
 **`get_confirmed_pairs` is always empty.** Self-learning is not on. See [Self-learning translation](/memoq/self-learning/).
 
