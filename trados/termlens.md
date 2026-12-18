@@ -15,7 +15,7 @@ When you select a segment in the Trados editor, TermLens analyses the source tex
 
 This gives you an at-a-glance overview of every term in the segment that has a termbase entry – without hovering or clicking anything.
 
-You can also have TermLens on the [Matches tab](/trados/matches-tab/) of the Supervertaler Assistant panel, together with EverTM Matches and the segment's comments, instead of in a panel of its own.
+You can also have TermLens on the [Matches tab](/trados/matches-tab/) of the Supervertaler Assistant pane, together with EverTM Matches and the segment's comments, instead of in a pane of its own.
 
 #### Selection tracking
 
