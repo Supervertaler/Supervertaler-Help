@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## Held – for the Trados release after 216
+
+- **Finding files by name (Trados, after 216).** *Supervertaler MCP Server* (Trados) gains *Finding files by name*: the `find_files` tool, how to switch it on and list folders, what is and is not sent to the AI provider, and that it needs Everything and `es.exe`. Held until that release; the `2XX` in the heading and its links is to be replaced by the release number.
+
 ## 2026-12-17
 
 - **The Set up ChatGPT desktop button is on the Trados MCP page.** *Supervertaler MCP Server* (Trados), step 3, now starts with the button in the **Connect AI assistant…** dialog, which fetches the server and writes the entry in ChatGPT's settings file for you. The steps by hand stay, as the alternative.
