@@ -548,7 +548,9 @@ Version tags like *(from v18.20.111)* show the plugin version a capability first
 
     **b. Get the server.** Exactly as in step 3a – **Download server (.zip)**, unzip it, and put `SupervertalerMcpServer.exe` somewhere permanent.
 
-    **c. Add the server.** Open **Settings → Customizations**, scroll to **Installed MCP Servers**, and click **Add MCP**. Or edit the config file directly – **Open MCP Config** in that same panel takes you to it:
+    > **Where Antigravity keeps this.** Skills and MCP servers are under **Plugins** in the left sidebar (below **Automations**), on its **Installed** tab – not in **Settings**. Earlier 2.x versions called that page **Customizations**. In the **Knowledge Work** layout the Installed tab lists plugins only: skills and MCP servers keep working, but you cannot see or add them there. To see them, choose **Settings → General → Interface Layout → Software Engineering**. That only changes which controls are shown (it adds Git, terminal and code-review controls); you can switch back at any time.
+
+    **c. Add the server.** Open **Plugins → Installed**, go to **MCP Servers**, and click **Add MCP Server** (**+**). Or edit the config file directly – **Copy Config File Path** in the MCP Servers header gives you its location:
 
     ```
     %UserProfile%\.gemini\config\mcp_config.json
@@ -567,7 +569,9 @@ Version tags like *(from v18.20.111)* show the plugin version a capability first
 
     JSON requires every backslash to be doubled, as shown – or write the path with forward slashes, which Windows also accepts. Quit Antigravity completely afterwards and start it again; the file is read at startup.
 
-    **d. Check it.** **Settings → Customizations → Installed MCP Servers** should list `supervertaler` with a green dot and a tool count – *"51 tools enabled"* at the time of writing, more as the plugin gains tools. Expand it to see the tool names. Then, with Trados Studio running, ask: *"What Trados project is open?"*
+    A freshly installed Antigravity creates this file empty; paste the whole block above into it.
+
+    **d. Check it.** **Plugins → Installed → MCP Servers** (Software Engineering layout) should list `supervertaler` with a green dot and a tool count – *"51 tools enabled"* at the time of writing, more as the plugin gains tools. Expand it to see the tool names. Then, with Trados Studio running, ask: *"What Trados project is open?"*
 
     > **Don't test it by asking the AI to list its MCP tools.** It will tell you, confidently, that it has none – even with every tool connected and working. Models are unreliable about their own toolset. Trust the Settings panel and a real question instead.
 
@@ -579,7 +583,7 @@ Version tags like *(from v18.20.111)* show the plugin version a capability first
     %UserProfile%\.gemini\config\skills\supervertaler-trados\SKILL.md
     ```
 
-    Then restart Antigravity and check **Settings → Customizations** – it appears as `supervertaler-trados`, tagged `Global`. Start a **new conversation**; one already running keeps the instructions it began with. The Gemini CLI reads the same folder, so it is covered by the same click.
+    The button installs the skill only – it does not add the server, so step c is still needed. Then restart Antigravity and check **Plugins → Installed → Skills & Rules** (Software Engineering layout; the dialogue in Trados still calls this *Settings → Customizations*, its old name) – it appears as `supervertaler-trados`. Start a **new conversation**; one already running keeps the instructions it began with. The Gemini CLI reads the same folder, so it is covered by the same click.
 
     The skill tells the agent to load your recorded decisions first, then run the `check_*` tools, then read the bilingual text – and not to write scripts to do any of it. Because it ships with the plugin it stays current: it names specific tools and rules, and a copy pasted by hand would slowly start describing a toolset that no longer matches. If you have edited your own copy, the button backs it up before replacing it.
 
