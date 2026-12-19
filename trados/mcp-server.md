@@ -550,7 +550,7 @@ Version tags like *(from v18.20.111)* show the plugin version a capability first
 
     > **Where Antigravity keeps this.** Skills and MCP servers are under **Plugins** in the left sidebar (below **Automations**), on its **Installed** tab – not in **Settings**. Earlier 2.x versions called that page **Customizations**. In the **Knowledge Work** layout the Installed tab lists plugins only: skills and MCP servers keep working, but you cannot see or add them there. To see them, choose **Settings → General → Interface Layout → Software Engineering**. That only changes which controls are shown (it adds Git, terminal and code-review controls); you can switch back at any time.
 
-    **c. Add the server.** Open **Plugins → Installed**, go to **MCP Servers**, and click **Add MCP Server** (**+**). Or edit the config file directly – **Copy Config File Path** in the MCP Servers header gives you its location:
+    **c. Add the server.** Open **Plugins → Installed** and click **MCP Servers** to expand it (each section there is collapsed until you click it). Click the **+** icon at the right of that heading. Or edit the config file directly – the copy icon next to the **+** gives you its location:
 
     ```
     %UserProfile%\.gemini\config\mcp_config.json
@@ -583,7 +583,7 @@ Version tags like *(from v18.20.111)* show the plugin version a capability first
     %UserProfile%\.gemini\config\skills\supervertaler-trados\SKILL.md
     ```
 
-    The button installs the skill only – it does not add the server, so step c is still needed. Then restart Antigravity and check **Plugins → Installed → Skills & Rules** (Software Engineering layout; the dialogue in Trados still calls this *Settings → Customizations*, its old name) – it appears as `supervertaler-trados`. Start a **new conversation**; one already running keeps the instructions it began with. The Gemini CLI reads the same folder, so it is covered by the same click.
+    The button installs the skill only – it does not add the server, so step c is still needed. Then restart Antigravity and check **Plugins → Installed → Skills & Rules** (Software Engineering layout; the dialogue in Trados still calls this *Settings → Customizations*, its old name) – it appears as `/supervertaler-trados` with a `Global` badge, among Antigravity's own `Built In` skills. Start a **new conversation**; one already running keeps the instructions it began with. The Gemini CLI reads the same folder, so it is covered by the same click.
 
     The skill tells the agent to load your recorded decisions first, then run the `check_*` tools, then read the bilingual text – and not to write scripts to do any of it. Because it ships with the plugin it stays current: it names specific tools and rules, and a copy pasted by hand would slowly start describing a toolset that no longer matches. If you have edited your own copy, the button backs it up before replacing it.
 
