@@ -4,7 +4,7 @@ title: "Import/Export"
 
 The **Import/Export** tab in the Supervertaler Assistant panel exports the active Trados document's segments to a proofreader-friendly file (Word DOCX, Bilingual Text, or HTML), then re-imports the proofreader's edits back into Trados with a confirmation diff.
 
-![The Import/Export tab in the Supervertaler Assistant panel, showing the format picker, the multi-file file list with per-file segment counts, output mode radios, and the Recent exports list.](/.gitbook/assets/Supervertaler-for-Trados-Import-Export.png)
+<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-Import-Export.png" alt="The Import/Export tab: the format list, tick boxes for tags, locked segments and comments, the statuses to include, the Export and Re-import buttons and the Recent exports list"><figcaption>The Import/Export tab</figcaption></figure>
 
 This is the workflow you'd use for:
 
