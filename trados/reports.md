@@ -4,7 +4,7 @@ title: "Reports"
 
 The **Reports** tab in the Supervertaler Assistant panel is where the assistant collects structured output from its AI operations. Two kinds of thing land here: **proofreading results** and an optional **log of AI calls**. When both are there, the proofreading results come first and the AI calls follow below them *(from v18/19.20.208)*.
 
-<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-Reports.png" alt="The Reports tab: the AI cost of this session and today at the top, and below it two chat requests with their model, tokens, cost and time, and links to the prompt and the response"><figcaption>The Reports tab with two chat requests</figcaption></figure>
+<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-Reports.png" alt="The Reports tab: the AI cost of this session and today at the top, and below it four chat requests to three different models, each with its model, tokens, cost and time, and links to the prompt and the response"><figcaption>The Reports tab with four chat requests</figcaption></figure>
 
 ## Running cost
 
