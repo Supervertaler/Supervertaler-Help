@@ -97,6 +97,8 @@ That asymmetry is deliberate, and it comes from a real failure. A technical term
 
 Matching respects word boundaries, so `wire` does not match inside `wireless`. Where two entries could both match, the longer wins and the shorter one inside it is suppressed: `electric module` beats a bare `module`. Matching ignores case unless the termbase is ticked CS. A termbase stored the other way round from your project – English → Dutch on a Dutch → English job – is read backwards, so its terms are found all the same.
 
+Spacing between the words of a term does not matter: a soft return (Shift+Enter), a tab or several spaces in the segment count as one space, so `electric module` is found where the segment breaks the line after `electric`. A blank line does count, so a term is never matched across two paragraphs. Terms are stored the same way: a line break, tab or double space in a term you add is saved as one space.
+
 Very short entries are worth avoiding in a termbase you tick Read: a two-letter term fires on almost every segment and crowds out the terms that matter. A termbase of 12,000 terms loads in well under a second and adds under a millisecond to each lookup.
 
 ### Formats
