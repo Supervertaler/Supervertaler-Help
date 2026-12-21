@@ -92,6 +92,10 @@ const sidebar = [
             "link": "/trados/ai-assistant/"
           },
           {
+            "label": "Matches tab",
+            "link": "/trados/matches-tab/"
+          },
+          {
             "label": "Context layers",
             "link": "/trados/context-layers/"
           },
