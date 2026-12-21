@@ -28,7 +28,7 @@ The panel docks at the bottom of the editor by default, but you can drag it anyw
 **Quick search from the editor:** Select a word or phrase in the source or target segment, then press **Alt+S** (or right-click > **SuperSearch**). The selected text is automatically entered in the search box and the search runs immediately.
 :::
 
-<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-SuperSearch.png" alt="SuperSearch as a tab of the Supervertaler Assistant: a search for the Dutch word toestel, with results from the project file and the translation memory listed below, the word highlighted in yellow"><figcaption>SuperSearch as a tab of the Supervertaler Assistant</figcaption></figure>
+<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-SuperSearch.png" alt="SuperSearch as a tab of the Supervertaler Assistant: a search for the Dutch word toestel, with results from the project file and the translation memory listed below, the word highlighted in yellow, and the full text of the selected result at the bottom"><figcaption>SuperSearch as a tab of the Supervertaler Assistant</figcaption></figure>
 
 ## Searching
 
