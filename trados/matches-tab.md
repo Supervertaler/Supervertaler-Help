@@ -6,7 +6,7 @@ The **Matches** tab puts [TermLens](/trados/termlens/), [EverTM Matches](/trados
 
 <figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-Matches.png" alt="Trados Studio with the Supervertaler Assistant pane beside the editor, open on its Matches tab: TermLens at the top, EverTM Matches with one 100% match below it, and a thin Comments bar at the bottom"><figcaption>The Matches tab beside the editor: TermLens, EverTM Matches and, as a thin bar, Comments</figcaption></figure>
 
-The other tabs have pages of their own, each with a picture: [Chat](/trados/ai-assistant/), [Batch Operations](/trados/batch-operations/), [Import/Export](/trados/import-export/), [Reports](/trados/reports/) and, if you switch it on, [SuperSearch](/trados/supersearch/).
+The pane's other tabs are [shown further down](#the-other-tabs).
 
 It is on in a new installation (from version 217). If you had Supervertaler for Trados before that, it stays off until you switch it on: Trados Studio offers it to you once, at start-up, with a **Turn it on** button. With it off, TermLens and EverTM Matches are panes of their own, as before.
 
@@ -36,6 +36,40 @@ Everything works as it does in the separate panes: **Alt+1** to **Alt+9** insert
 * **Reorder:** click the small arrow (**▾**) at the right of a box's title bar, or right-click the title bar, and choose **Move up** or **Move down**. A box takes its height along. TermLens has no separate title bar: its own header, with the bold **TermLens**, is the bar, and the arrow is at its right-hand end, after the settings and help buttons.
 
 The order and the heights are remembered, also after a restart.
+
+## The other tabs
+
+Each tab has a page of its own with the details.
+
+### Chat
+
+Ask the AI about your translation. It knows the segment you are in, your terms and your TM matches. See [Chat](/trados/ai-assistant/).
+
+<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-Chat.png" alt="The Chat tab of the Supervertaler Assistant: the question Is the current segment well translated? and an answer that goes through terminology, phrasing and style"><figcaption>The Chat tab, answering a question about the current segment</figcaption></figure>
+
+### Batch Operations
+
+Translate, proofread or revise many segments in one go. See [Batch Operations](/trados/batch-operations/).
+
+<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-Batch-Operations.png" alt="The Batch Operations tab in Translate mode, with tick boxes for what the AI is sent, the scope, the prompt, the provider and the Translate button"><figcaption>The Batch Operations tab in Translate mode</figcaption></figure>
+
+### Import/Export
+
+Export the project to a file for review or for work elsewhere, and bring the changes back in. See [Import/Export](/trados/import-export/).
+
+<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-Import-Export.png" alt="The Import/Export tab: the format list, tick boxes for tags, locked segments and comments, the statuses to include, the Export and Re-import buttons and the Recent exports list"><figcaption>The Import/Export tab</figcaption></figure>
+
+### Reports
+
+See what each AI request sent, what came back, and what it cost. See [Reports](/trados/reports/).
+
+<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-Reports.png" alt="The Reports tab: the AI cost of this session and today at the top, and below it four chat requests to three different models, each with its model, tokens, cost and time, and links to the prompt and the response"><figcaption>The Reports tab with four chat requests</figcaption></figure>
+
+### SuperSearch
+
+Search your files, TMs, termbases and web resources at once. This tab is there if you switch on **SuperSearch, as a tab** in the same setting. See [SuperSearch](/trados/supersearch/).
+
+<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-SuperSearch.png" alt="SuperSearch as a tab of the Supervertaler Assistant: a search for the Dutch word toestel, with results from the project file and the translation memory listed below, the word highlighted in yellow"><figcaption>SuperSearch as a tab of the Supervertaler Assistant</figcaption></figure>
 
 ## Which tab opens
 
