@@ -4,7 +4,7 @@ title: "Supervertaler Assistant"
 
 The Supervertaler Assistant is a conversational chat panel that runs inside Trados Studio as a separate dockable panel. It is context-aware: it automatically includes your current source and target text, matched terminology, and TM matches in every request, so the AI can give you informed answers about the segment you are working on.
 
-<figure><img src="/.gitbook/assets/Sv_Supervertaler-Assistant.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-Chat.png" alt="The Chat tab of the Supervertaler Assistant: the question Is the current segment well translated? and an answer that goes through terminology, phrasing and style"><figcaption>The Chat tab, answering a question about the current segment</figcaption></figure>
 
 ## Opening the Panel
 

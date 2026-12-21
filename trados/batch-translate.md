@@ -8,7 +8,7 @@ Batch Translate lets you translate multiple segments at once using AI. It is loc
 The Batch Operations tab also supports **Proofread** mode for AI-powered quality checking. See [AI Proofreader](/trados/ai-proofreader/) for details.
 :::
 
-<figure><img src="/.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-Batch-Operations.png" alt="The Batch Operations tab in Translate mode, with tick boxes for what the AI is sent, the scope, the prompt, the provider and the Translate button"><figcaption>The Batch Operations tab in Translate mode</figcaption></figure>
 
 ### Starting a Batch Translation
 

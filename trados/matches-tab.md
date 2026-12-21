@@ -4,6 +4,10 @@ title: "Matches tab"
 
 The **Matches** tab puts [TermLens](/trados/termlens/), [EverTM Matches](/trados/evertm-matches/) and the segment's comments together in the [Supervertaler Assistant](/trados/ai-assistant/) pane, as its first tab. One pane then shows the terms, the TM matches and the comments for the segment you are in, instead of two or three panes that each need a place on your screen.
 
+<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-Matches.png" alt="Trados Studio with the Supervertaler Assistant pane beside the editor, open on its Matches tab: TermLens at the top, EverTM Matches with one 100% match below it, and a thin Comments bar at the bottom"><figcaption>The Matches tab beside the editor: TermLens, EverTM Matches and, as a thin bar, Comments</figcaption></figure>
+
+The other tabs have pages of their own, each with a picture: [Chat](/trados/ai-assistant/), [Batch Operations](/trados/batch-operations/), [Import/Export](/trados/import-export/), [Reports](/trados/reports/) and, if you switch it on, [SuperSearch](/trados/supersearch/).
+
 It is on in a new installation (from version 217). If you had Supervertaler for Trados before that, it stays off until you switch it on: Trados Studio offers it to you once, at start-up, with a **Turn it on** button. With it off, TermLens and EverTM Matches are panes of their own, as before.
 
 ## Switching it on or off
