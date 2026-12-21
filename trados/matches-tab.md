@@ -4,9 +4,9 @@ title: "Matches tab"
 
 The **Matches** tab puts [TermLens](/trados/termlens/), [EverTM Matches](/trados/evertm-matches/) and the segment's comments together in the [Supervertaler Assistant](/trados/ai-assistant/) pane, as its first tab. One pane then shows the terms, the TM matches and the comments for the segment you are in, instead of two or three panes that each need a place on your screen.
 
-It is off until you switch it on. With it off, TermLens and EverTM Matches are panes of their own, as before.
+It is on in a new installation (from version 217). If you had Supervertaler for Trados before that, it stays off until you switch it on: Trados Studio offers it to you once, at start-up, with a **Turn it on** button. With it off, TermLens and EverTM Matches are panes of their own, as before.
 
-## Switching it on
+## Switching it on or off
 
 1. Open **Settings > General** and find **Supervertaler Assistant pane**.
 2. Under **Show in the Supervertaler Assistant pane**, tick **TermLens and EverTM Matches, on a Matches tab**.
@@ -14,7 +14,7 @@ It is off until you switch it on. With it off, TermLens and EverTM Matches are p
 
 This needs a Supervertaler licence (or the trial). Without one, TermLens and EverTM Matches stay in their own panes.
 
-After the restart, the old **TermLens** and **EverTM Matches** panes show one line saying where their contents went. You can close both: **View > TermLens** and **View > EverTM Matches** bring them back. To have TermLens and EverTM Matches in their own panes again, untick the setting and restart Trados Studio.
+After the restart, the old **TermLens** and **EverTM Matches** panes show one line saying where their contents went. You can close both: **View > TermLens** and **View > EverTM Matches** bring them back. To have TermLens and EverTM Matches in their own panes again, untick the setting and restart Trados Studio. Your layout of the Matches tab is kept, in case you switch it on again.
 
 ## What is on the tab
 
