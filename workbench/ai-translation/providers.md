@@ -14,9 +14,9 @@ Get an API key at [platform.openai.com/api-keys](https://platform.openai.com/api
 
 ### Anthropic (Claude)
 
-Models: **Claude Sonnet 5.5**, **Claude Opus 5.5**, **Claude Fable 5.2**
+Models: **Claude Sonnet 5.6**, **Claude Opus 5.6**, **Claude Fable 5.2**
 
-Get an API key at [console.anthropic.com](https://console.anthropic.com). Claude Sonnet 5.5 is the recommended default. Opus 5.5 gives the highest quality for hard legal and technical work; Fable 5.2 is Anthropic's most capable model overall, at twice Opus's price.
+Get an API key at [console.anthropic.com](https://console.anthropic.com). Claude Sonnet 5.6 is the recommended default. Opus 5.6 gives the highest quality for hard legal and technical work; Fable 5.2 is Anthropic's most capable model overall, at twice Opus's price.
 
 ### Google (Gemini)
 
@@ -44,7 +44,7 @@ Get an API key at [platform.deepseek.com](https://platform.deepseek.com). DeepSe
 
 The model dropdown includes a curated selection for translation, and you can also type any OpenRouter model ID directly. Browse all models at [openrouter.ai/models](https://openrouter.ai/models).
 
-From v1.10.375 the dropdown offers the same models as Supervertaler for Trados and for memoQ, with Claude Sonnet 5.5 as the default. If the model you chose has left the list, Settings shows it as "your current model" and keeps it. Providers of free models, such as Qwen 3.8 27B (Free), may keep what you send, so don't use them for confidential work.
+From v1.10.375 the dropdown offers the same models as Supervertaler for Trados and for memoQ, with Claude Sonnet 5.6 as the default. If the model you chose has left the list, Settings shows it as "your current model" and keeps it. Providers of free models, such as Qwen 3.8 27B (Free), may keep what you send, so don't use them for confidential work.
 
 Get an API key at [openrouter.ai/keys](https://openrouter.ai/keys).
 

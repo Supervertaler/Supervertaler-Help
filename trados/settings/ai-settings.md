@@ -15,7 +15,7 @@ Choose one of the supported AI providers:
 | Provider | Models | Where to get a key |
 |----------|--------|--------------------|
 | **OpenAI** | GPT-6.3 Astra, GPT-6.2 Sol (the default), GPT-6 Luna | [platform.openai.com/api-keys](https://platform.openai.com/api-keys) |
-| **Claude (Anthropic)** | Claude Haiku 5.5, Claude Sonnet 5.5 (the default), Claude Opus 5.5, Claude Fable 5.2 | [console.anthropic.com](https://console.anthropic.com) |
+| **Claude (Anthropic)** | Claude Haiku 5.5, Claude Sonnet 5.6 (the default), Claude Opus 5.6, Claude Fable 5.2 | [console.anthropic.com](https://console.anthropic.com) |
 | **Gemini (Google)** | Gemini 3.8 Flash (the default), Gemini 3.5 Flash-Lite, Gemini 4 Carbon | [aistudio.google.com/apikey](https://aistudio.google.com/apikey) |
 | **Grok (xAI)** | Grok 4.3 | [console.x.ai](https://console.x.ai) |
 | **Mistral AI** | Mistral Large, Mistral Small | [console.mistral.ai](https://console.mistral.ai) |
@@ -32,7 +32,7 @@ You only need one provider to get started. If you would rather not manage severa
 
 **The Gemini models** (from v18/19.20.213) are Gemini 3.8 Flash, Gemini 3.5 Flash-Lite ($0.30 / $2.50 per million tokens) and Gemini 4 Carbon, Google's strongest reasoning model ($4 / $20), all with a 1M-token context. Gemini 3.8 Flash is the default. It costs $0.75 / $3.75 until 31 December 2026 and $1.50 / $7.50 from 1 January 2027; Supervertaler already counts it at the January price, so until then the cost it shows is twice what Google charges. Gemini 4 Argon, listed from v18/19.20.203 to 212, is retired: from 15 December 2026 Google sends its requests to Carbon at the same price, and Supervertaler moves a saved Argon to Carbon. Gemini 2.5 Pro and 2.5 Flash, which Google shut down on 1 December 2026, move to Gemini 3.8 Flash and 3.5 Flash-Lite. Gemini 3.1 Pro (Preview), listed before v18/19.20.203, keeps working and is still costed.
 
-**The Claude models** (from v18/19.20.209) are Anthropic's four current models, cheapest first: Claude Haiku 5.5 ($0.10 / $0.50 per million tokens), Claude Sonnet 5.5 ($2 / $10), Claude Opus 5.5 ($4 / $20) and Claude Fable 5.2 ($8 / $40). Sonnet 5.5 is the default for a new installation. Haiku 5.5 is new in this list: it is meant for the **Light tasks** list below, not for translating whole documents. On a request whose prompt is over 100,000 tokens, Haiku 5.5 costs five times as much, and Supervertaler's cost figures do not yet take that into account: for such a request they show too little. A light task never comes near that size. Earlier versions list Sonnet, Opus and Fable only.
+**The Claude models** (from v18/19.20.209) are Anthropic's four current models, cheapest first: Claude Haiku 5.5 ($0.10 / $0.50 per million tokens), Claude Sonnet 5.6 ($2 / $10), Claude Opus 5.6 ($4 / $20) and Claude Fable 5.2 ($8 / $40). Sonnet 5.6 is the default for a new installation. Up to v18/19.20.216 the list has Sonnet 5.5 and Opus 5.5, at the same prices; if you chose one of those, it stays chosen and keeps working. Anthropic keeps what you send to Opus 5.6 and Fable 5.2 for 30 days, unless your organisation has an arrangement with Anthropic that says otherwise. Haiku 5.5 is new in this list: it is meant for the **Light tasks** list below, not for translating whole documents. On a request whose prompt is over 100,000 tokens, Haiku 5.5 costs five times as much, and Supervertaler's cost figures do not yet take that into account: for such a request they show too little. A light task never comes near that size. Earlier versions list Sonnet, Opus and Fable only.
 
 ## A model per kind of task (from v18/19.20.209)
 
@@ -189,8 +189,8 @@ The model dropdown includes a curated selection of the best models for translati
 
 | Model | Description |
 |-------|-------------|
-| **Claude Sonnet 5.5** | Recommended – newest Sonnet, near-Opus quality at Sonnet cost, 1M context |
-| **Claude Opus 5.5** | Premium – Anthropic's newest Opus, 1M context. Top choice for hard legal/technical work |
+| **Claude Sonnet 5.6** | Recommended – newest Sonnet, near-Opus quality at Sonnet cost, 1M context |
+| **Claude Opus 5.6** | Premium – Anthropic's newest Opus, 1M context. Top choice for hard legal/technical work |
 | **Claude Fable 5.2** | Maximum capability – Anthropic's most capable model, at double Opus pricing |
 | **GPT-6.3 Astra** | OpenAI's most capable model, 1M context. For the hardest work when cost is secondary |
 | **GPT-6.2 Sol** | OpenAI's balance of quality and cost, 1M context |
@@ -216,7 +216,7 @@ Browse all available models at [openrouter.ai/models](https://openrouter.ai/mode
 
 ### Pricing
 
-OpenRouter adds a **5.5% platform fee** on top of the underlying provider's token price. For example, if Claude Sonnet 5.5 costs $2/$10 per million tokens at Anthropic, it costs approximately $2.11/$10.55 through OpenRouter. For a typical 5,000-word translation costing $0.50, the OpenRouter fee adds less than 3 cents.
+OpenRouter adds a **5.5% platform fee** on top of the underlying provider's token price. For example, if Claude Sonnet 5.6 costs $2/$10 per million tokens at Anthropic, it costs approximately $2.11/$10.55 through OpenRouter. For a typical 5,000-word translation costing $0.50, the OpenRouter fee adds less than 3 cents.
 
 :::note
 OpenRouter also offers some **free models** (marked with "Free" in the dropdown). These have no API cost at all – they are rate-limited but perfectly usable for testing or light workloads.
@@ -408,7 +408,7 @@ Applies to Batch Translate, Translate active segment (Alt+T) and Paste from Clip
 
 With **Also add issues as Trados comments** ticked on Batch Operations, each issue the [AI Proofreader](/trados/ai-proofreader/#adding-issues-as-trados-comments-from-v181920201) finds is added to its segment as a Trados comment.
 
-- **Ticked (the default):** the comment starts with "AI proofreader" and the model that found the issue, for example `AI proofreader (Claude Opus 5.5):`, so whoever gets the file can tell it from a colleague's comment.
+- **Ticked (the default):** the comment starts with "AI proofreader" and the model that found the issue, for example `AI proofreader (Claude Opus 5.6):`, so whoever gets the file can tell it from a colleague's comment.
 - **Unticked:** the comment holds only the issue and the suggestion. Supervertaler then cannot tell its own comments from anyone else's, so a later proofreading run can add a second comment to a segment if it words the issue differently.
 
 ## Machine translation (SuperBench) (from v18/19.20.204)
