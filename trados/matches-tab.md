@@ -8,7 +8,7 @@ The **Matches** tab puts [TermLens](/trados/termlens/), [EverTM Matches](/trados
 
 The pane's other tabs are [shown further down](#the-other-tabs).
 
-It is on in a new installation (from version 217). If you had Supervertaler for Trados before that, it stays off until you switch it on: Trados Studio offers it to you once, at start-up, with a **Turn it on** button. With it off, TermLens and EverTM Matches are panes of their own, as before.
+It is on in a new installation (from version 217). If you had Supervertaler for Trados before that, it stays off until you switch it on: Trados Studio offers it to you once, at start-up. The same notice offers [SuperSearch as a tab](/trados/supersearch/) if you do not have that yet, with a tick box for each, so you can take either without the other. Click **Turn on** (or **Turn it on**, when only one is offered), then close and reopen Trados Studio: nothing changes until the restart. With it off, TermLens and EverTM Matches are panes of their own, as before.
 
 ## Switching it on or off
 

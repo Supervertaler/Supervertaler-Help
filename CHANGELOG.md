@@ -10,6 +10,7 @@ guesswork.
 
 ## 2026-12-23
 
+- **One start-up notice offers both Assistant tabs (Trados 217).** *Matches tab*, *SuperSearch* and *General settings* say that an installation from before 217 is offered the Matches tab and SuperSearch as a tab once, in one notice, that either can be taken without the other, and that the change applies after Trados Studio is closed and reopened.
 - **New defaults in Trados 217: SuperSearch as a tab, and the Studio TMs in EverTM Matches.** *SuperSearch*, *General settings* and *Matches tab* say that SuperSearch is a tab of the Supervertaler Assistant pane in a new installation, and that an installation from before 217 keeps it where it was. *EverTM Matches* says that **Also show matches from the project's Studio TMs** is on to start with, and stays off for anyone who switched it off.
 
 ## 2026-12-18
