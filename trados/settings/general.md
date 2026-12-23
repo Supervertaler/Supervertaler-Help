@@ -20,8 +20,8 @@ From v18/19.20.216, each section heading in the Settings dialogue has a **? Help
 
 Two tick boxes under **Show in the Supervertaler Assistant pane (restart required):** decide what else that pane shows. Each takes effect after you restart Trados Studio, and each needs a Supervertaler licence; without one, nothing moves.
 
-* **SuperSearch, as a tab** – [SuperSearch](/trados/supersearch/) becomes a tab in the Supervertaler Assistant pane instead of a pane of its own. On in a new installation; if you had the plugin before version 217, your choice is kept.
-* **TermLens and EverTM Matches, on a Matches tab** – TermLens, EverTM Matches and the segment's comments are together on the first tab of that pane, the [Matches tab](/trados/matches-tab/), instead of in panes of their own. On in a new installation; if you had the plugin before version 217, it is off until you tick it.
+* **SuperSearch, as a tab** – [SuperSearch](/trados/supersearch/) becomes a tab in the Supervertaler Assistant pane instead of a pane of its own. On in a new installation; if you had the plugin before version 217, your choice is kept, and Trados Studio offers you the tab once at start-up.
+* **TermLens and EverTM Matches, on a Matches tab** – TermLens, EverTM Matches and the segment's comments are together on the first tab of that pane, the [Matches tab](/trados/matches-tab/), instead of in panes of their own. On in a new installation; if you had the plugin before version 217, it is off until you tick it, and Trados Studio offers it to you once at start-up.
 
 Until version 217 this section was headed **Panels**, and the SuperSearch tick box was called **Show SuperSearch as a tab in the Supervertaler Assistant panel**.
 

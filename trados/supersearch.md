@@ -21,7 +21,7 @@ There are three ways to open SuperSearch:
 The panel docks at the bottom of the editor by default, but you can drag it anywhere – left, right, floating, or even to a second monitor. Trados remembers the position between sessions.
 
 :::note
-**SuperSearch as a tab.** In a new installation (from version 217), SuperSearch is a tab of the Supervertaler Assistant pane instead of a pane of its own. An installation from before 217 keeps SuperSearch where it was. To change it, tick or untick **SuperSearch, as a tab** under **Settings > General > Supervertaler Assistant pane**, then restart Trados Studio. The tab needs a Supervertaler licence; without one, SuperSearch stays in its own pane.
+**SuperSearch as a tab.** In a new installation (from version 217), SuperSearch is a tab of the Supervertaler Assistant pane instead of a pane of its own. An installation from before 217 keeps SuperSearch where it was, and Trados Studio offers you the tab once, at start-up, in the same notice as the [Matches tab](/trados/matches-tab/); you can take either without the other. To change it later, tick or untick **SuperSearch, as a tab** under **Settings > General > Supervertaler Assistant pane**, then restart Trados Studio. The tab needs a Supervertaler licence; without one, SuperSearch stays in its own pane.
 :::
 
 :::note
