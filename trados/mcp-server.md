@@ -546,11 +546,19 @@ Version tags like *(from v18.20.111)* show the plugin version a capability first
 
     **a. Get Antigravity.** Download it from [antigravity.google/download](https://antigravity.google/download) and sign in with a **personal Google account**. A paid Google **Workspace** account – your own domain – is refused: Google restricts the free tier to consumer accounts, and a Workspace sign-in fails with a licence error. (During onboarding you're offered "Build with Google" plugins for Firebase, Flutter, Maps and so on. None are relevant to translation work; leave them all unticked, as each adds its own tools alongside Supervertaler's.)
 
-    **b. Get the server.** Exactly as in step 3a – **Download server (.zip)**, unzip it, and put `SupervertalerMcpServer.exe` somewhere permanent.
+    **b. Set it up.** In Trados, open **Supervertaler Settings → AI Settings → Connect AI assistant…**, scroll to **Google Antigravity**, and click **Set up Antigravity**. (From v18/19.20.217. Earlier versions have **Install Antigravity skill** there, which does the last of these three things only – follow *By hand* below for the rest.) It:
+
+    - downloads the server and keeps it in your Supervertaler data folder;
+    - registers it in Antigravity's configuration file, `%UserProfile%\.gemini\config\mcp_config.json`, under the name `supervertaler`. Other servers in that file are kept, and the file is backed up beside itself first. A file that is not valid JSON is left alone, and the message says so;
+    - installs the skill that tells Antigravity to use the Supervertaler tools (see *e* below for why that matters).
+
+    Then quit Antigravity and start it again, start a **new conversation**, and with Trados Studio running ask: *"What Trados project is open?"* That is all; the rest of this step is for checking, and for doing it by hand.
+
+    **By hand: get the server.** Exactly as in step 3a – **Download server (.zip)**, unzip it, and put `SupervertalerMcpServer.exe` somewhere permanent.
 
     > **Where Antigravity keeps this.** Skills and MCP servers are under **Plugins** in the left sidebar (below **Automations**), on its **Installed** tab – not in **Settings**. Earlier 2.x versions called that page **Customizations**. In the **Knowledge Work** layout the Installed tab lists plugins only: skills and MCP servers keep working, but you cannot see or add them there. To see them, choose **Settings → General → Interface Layout → Software Engineering**. That only changes which controls are shown (it adds Git, terminal and code-review controls); you can switch back at any time.
 
-    **c. Add the server.** Open **Plugins → Installed** and click **MCP Servers** to expand it (each section there is collapsed until you click it). Click the **+** icon at the right of that heading. Or edit the config file directly – the copy icon next to the **+** gives you its location:
+    **c. By hand: add the server.** Open **Plugins → Installed** and click **MCP Servers** to expand it (each section there is collapsed until you click it). Click the **+** icon at the right of that heading. Or edit the config file directly – the copy icon next to the **+** gives you its location:
 
     ```
     %UserProfile%\.gemini\config\mcp_config.json
@@ -577,13 +585,13 @@ Version tags like *(from v18.20.111)* show the plugin version a capability first
 
     **e. Teach it to use the tools.** This step matters more here than with any other client. Antigravity's agent has a shell and a file browser, and left to itself it will try to answer Trados questions by digging through `projects.xml` and your project folder – slowly, and from stale data, because neither reflects what Studio currently has open. On one 675-segment project that meant eight minutes, thirteen shell commands and no answer; the same question with the tools named took fourteen seconds.
 
-    Supervertaler ships the instruction file that fixes this. In Trados, open **Supervertaler Settings → AI Settings → Connect AI assistant…**, scroll to **Google Antigravity**, and click **Install Antigravity skill**. It writes:
+    Supervertaler ships the instruction file that fixes this, and **Set up Antigravity** (step b) installs it. It writes:
 
     ```
     %UserProfile%\.gemini\config\skills\supervertaler-trados\SKILL.md
     ```
 
-    The button installs the skill only – it does not add the server, so step c is still needed. Then restart Antigravity and check **Plugins → Installed → Skills & Rules** (Software Engineering layout; the dialogue in Trados still calls this *Settings → Customizations*, its old name) – it appears as `/supervertaler-trados` with a `Global` badge, among Antigravity's own `Built In` skills. Start a **new conversation**; one already running keeps the instructions it began with. The Gemini CLI reads the same folder, so it is covered by the same click.
+    After restarting Antigravity, check **Plugins → Installed → Skills & Rules** (Software Engineering layout) – it appears as `/supervertaler-trados` with a `Global` badge, among Antigravity's own `Built In` skills. Start a **new conversation**; one already running keeps the instructions it began with. The Gemini CLI reads the same folder, so it is covered by the same click.
 
     The skill tells the agent to load your recorded decisions first, then run the `check_*` tools, then read the bilingual text – and not to write scripts to do any of it. Because it ships with the plugin it stays current: it names specific tools and rules, and a copy pasted by hand would slowly start describing a toolset that no longer matches. If you have edited your own copy, the button backs it up before replacing it.
 
