@@ -15,6 +15,8 @@ When you select a segment in the Trados editor, TermLens analyses the source tex
 
 This gives you an at-a-glance overview of every term in the segment that has a termbase entry – without hovering or clicking anything.
 
+You can also have TermLens on the [Matches tab](/trados/matches-tab/) of the Supervertaler Assistant pane, together with EverTM Matches and the segment's comments, instead of in a pane of its own.
+
 #### Selection tracking
 
 Selecting text in the editor's **source segment** highlights the corresponding words in TermLens with a soft yellow band – matched and unmatched words alike. On a long segment this anchors your eye to the part you are actually working on, with the relevant term chips right there. The highlight follows your selection live and clears when you deselect. When the same phrase occurs more than once in a segment, the occurrence nearest your cursor is highlighted.
@@ -136,6 +138,8 @@ Quick-add shortcuts use the currently selected source text and the corresponding
 ### Segment comments
 
 When the active segment has Studio comments, TermLens shows them below the terms, one card per comment, side by side. There is no need to open Studio's Comments pane or its Edit Comment window to read one. A segment without comments looks exactly as before: no empty box, no extra space.
+
+On the [Matches tab](/trados/matches-tab/) the comments have a box of their own, below or between TermLens and EverTM Matches, and are not shown inside TermLens.
 
 Each card shows:
 

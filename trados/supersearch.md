@@ -21,14 +21,14 @@ There are three ways to open SuperSearch:
 The panel docks at the bottom of the editor by default, but you can drag it anywhere – left, right, floating, or even to a second monitor. Trados remembers the position between sessions.
 
 :::note
-**Prefer fewer panels?** You can host SuperSearch as a tab inside the Supervertaler Assistant panel instead of its own dockable panel. Go to **Settings > General > Panels** and tick **Show SuperSearch as a tab in the Supervertaler Assistant panel**, then restart Trados Studio. This requires a Supervertaler licence; without one, SuperSearch stays in its own panel.
+**SuperSearch as a tab.** In a new installation (from version 217), SuperSearch is a tab of the Supervertaler Assistant pane instead of a pane of its own. An installation from before 217 keeps SuperSearch where it was. To change it, tick or untick **SuperSearch, as a tab** under **Settings > General > Supervertaler Assistant pane**, then restart Trados Studio. The tab needs a Supervertaler licence; without one, SuperSearch stays in its own pane.
 :::
 
 :::note
 **Quick search from the editor:** Select a word or phrase in the source or target segment, then press **Alt+S** (or right-click > **SuperSearch**). The selected text is automatically entered in the search box and the search runs immediately.
 :::
 
-<figure><img src="/.gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-SuperSearch.png" alt="SuperSearch as a tab of the Supervertaler Assistant: a search for the Dutch word toestel, with results from the project file and the translation memory listed below, the word highlighted in yellow, and the full text of the selected result at the bottom"><figcaption>SuperSearch as a tab of the Supervertaler Assistant</figcaption></figure>
 
 ## Searching
 
@@ -180,6 +180,18 @@ Termbases are listed as *name (kind)* – for example `BEIJER (Supervertaler)` �
 :::note
 These selections persist for the current session. When you switch to a different project, all files, TMs and termbases are included again by default.
 :::
+
+## Searching GroupShare translation memories
+
+SuperSearch searches a project's server-based GroupShare TMs as well as its file TMs. For that it needs your GroupShare login, which you enter once, in **Settings → GroupShare**:
+
+| Field | What to enter |
+| --- | --- |
+| **Server URL** | The address of your GroupShare server, for example `https://groupshare.example.com/` |
+| **Login provider** | **GroupShare Authentication** for a GroupShare account, or **Windows Authentication** for a Windows (Active Directory) account |
+| **Username** and **Password** | The account's own. For Windows Authentication, your Active Directory user name and password |
+
+The password is stored encrypted (Windows DPAPI), and only on this computer. To remove the stored login, leave all the fields empty.
 
 ## Navigating to a Segment
 

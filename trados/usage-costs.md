@@ -37,7 +37,9 @@ A few things worth knowing:
 * **`source`** is `actual` when the figures are the real token counts reported by the provider's API, or `estimated` when they fall back to the chars/4 heuristic (see [Estimates vs actual cost](/trados/ai-cost-guide/#estimates-vs-actual-cost)). Cache reads/writes are broken out (`in_cache_read` / `in_cache_write`).
 * **One-hour cache writes are kept apart** *(from v18/19.20.208)*. With Claude, Translate active segment and Chat store the shared part of a request for an hour, which costs twice the input price where a five-minute write costs 1.25 times (see [Prompt caching](/trados/ai-cost-guide/#prompt-caching)). The log keeps those tokens in a field of their own, `in_cache_write_1h`. They are part of `in_cache_write`, not added to it. Costs already in the log are not changed.
 * **`cost_known`** is `false` when the model isn't in the price list – the **tokens are still logged**, with `cost_usd` at 0 until you add a rate (see [Custom and self-hosted models](#custom-and-self-hosted-models)). The Reports tab shows such a call as **"up to $X"** from v18/19.20.198 (and as "unknown" before).
+* **Who, where and which memory bank** *(from v18/19.20.216)*: each line also has `user` and `computer` (your Windows user name and computer name) and `memory_bank` (the project's memory bank chosen at the time; left out when none was). The CSV and Excel exports have them as their last three columns. Earlier entries do not have them.
 * It's **on by default**. Turn it off any time in **Settings → AI Settings → "Keep a persistent token-usage log"**.
+* **A team can collect its usage in one place** *(from v18/19.20.216)*: each person can have their lines also written to the team folder, without the project, file and client names. See [Collecting AI usage and costs in the team folder](/trados/data-folder/#collecting-ai-usage-and-costs-in-the-team-folder).
 
 ### The Usage & Costs report
 

@@ -117,6 +117,10 @@ When you make a selection, Supervertaler scans the full segment text for every o
 Press **F2** to manually expand your current selection to word boundaries without adding a term. This lets you preview exactly what Supervertaler would capture before pressing a quick-add shortcut.
 :::
 
+### Selections across a line break
+
+A selection can run across a soft return, for example a patent title split over two lines. From v18.20.217 the line break is saved as an ordinary space, and so are tabs and double spaces, so the term is stored on one line. TermLens treats a soft return in a segment as a space as well, so the term shows in the segment it came from and wherever the same words are split over two lines.
+
 ## Merge prompt
 
 When you add a term and the **source** or **target** already exists in the termbase (but with a different translation), Supervertaler shows a prompt asking what you want to do:

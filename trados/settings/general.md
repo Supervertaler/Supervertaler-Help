@@ -4,6 +4,8 @@ title: "General settings"
 
 The **General** tab is the first tab of Supervertaler's settings. To open it, click the gear icon in the Supervertaler Assistant panel.
 
+From v18/19.20.216, each section heading in the Settings dialogue has a **? Help** link at its right-hand end. It opens the part of this documentation that explains that section.
+
 ## Appearance
 
 **UI scale** is here. A change takes effect after you restart Trados Studio.
@@ -12,9 +14,16 @@ The **General** tab is the first tab of Supervertaler's settings. To open it, cl
 
 **Share anonymous usage statistics (no personal data)** switches the anonymous ping at startup on or off. The change takes effect the next time you start Trados Studio. See [Usage Statistics](/trados/settings/usage-statistics/) for exactly what is sent and what is not.
 
-## Panels
+<a id="panels"></a>
 
-Tick **Show SuperSearch as a tab in the Supervertaler Assistant panel** to have [SuperSearch](/trados/supersearch/) as a tab in that panel instead of in a panel of its own, then restart Trados Studio. This needs a Supervertaler licence; without one, SuperSearch stays in its own panel.
+## Supervertaler Assistant pane
+
+Two tick boxes under **Show in the Supervertaler Assistant pane (restart required):** decide what else that pane shows. Each takes effect after you restart Trados Studio, and each needs a Supervertaler licence; without one, nothing moves.
+
+* **SuperSearch, as a tab** – [SuperSearch](/trados/supersearch/) becomes a tab in the Supervertaler Assistant pane instead of a pane of its own. On in a new installation; if you had the plugin before version 217, your choice is kept.
+* **TermLens and EverTM Matches, on a Matches tab** – TermLens, EverTM Matches and the segment's comments are together on the first tab of that pane, the [Matches tab](/trados/matches-tab/), instead of in panes of their own. On in a new installation; if you had the plugin before version 217, it is off until you tick it.
+
+Until version 217 this section was headed **Panels**, and the SuperSearch tick box was called **Show SuperSearch as a tab in the Supervertaler Assistant panel**.
 
 ## Studio translation memories
 
@@ -96,6 +105,24 @@ Shows where your data folder is. Click **Open** to open it in File Explorer, or 
 ## Team folder
 
 Optional. A team folder lets a team share its memory banks and prompt library from a folder on a file server, while everything personal stays in each person's own data folder. Click **Browse…** to choose the folder, or **Clear** to stop using it; either takes effect the next time you start Trados Studio. See [Sharing memory banks and prompts with a team folder](/trados/data-folder/#sharing-memory-banks-and-prompts-with-a-team-folder).
+
+**Also write my AI usage and costs to the team folder** *(from v18/19.20.216)* is each person's own choice, and unticked until you tick it. See [Collecting AI usage and costs in the team folder](/trados/data-folder/#collecting-ai-usage-and-costs-in-the-team-folder) for what colleagues can then see, where the files are and what the tick box needs.
+
+## Diagnostics
+
+**Enable diagnostic logging** makes Supervertaler write a detailed record of what it does to a log file. It is there for finding the cause of a problem: tick it, do again what went wrong, and send the log file with your report. Leave it unticked for normal use.
+
+The section shows where the log file is: `diagnostic.log`, in the `trados\logs` folder of your [data folder](/trados/data-folder/).
+
+- **Open log folder** opens that folder in File Explorer.
+- **Open log file** opens the log, if there is one yet.
+- **Clear log** empties it, which is useful just before you repeat a problem, so the file holds only that.
+
+When the file reaches 8 MB it is kept once as `diagnostic.previous.log` and a new one is started, so the two together never grow much beyond 16 MB.
+
+:::note
+Read through the log before you send it to anyone. It can contain the names of your projects and files.
+:::
 
 ---
 

@@ -16,6 +16,8 @@ In **File > Options > Keyboard Shortcuts > Editor**, select **1. Insert symbol**
 
 **View > EverTM Matches** in the Editor. It opens at the bottom of the Editor; drag it wherever you like and Studio remembers where.
 
+You can also have EverTM Matches on the [Matches tab](/trados/matches-tab/) of the Supervertaler Assistant pane, together with TermLens and the segment's comments, instead of in a pane of its own.
+
 ### Translation Results keeps coming to the front
 
 Studio brings its **Translation Results** pane to the front on every segment, and reopens it if you closed it. There is no setting for this in Studio. Two ways round it:
@@ -69,7 +71,7 @@ The pane remembers whether the details are folded the next time you start Trados
 - **Lowest match shown**: 50% to 100% (70% to start with).
 - **Most matches shown**: 1 to 20 (10 to start with). EverTM's and the Studio TMs' matches count together.
 - **Details shown**: a tick for each item of the details area. Untick what you don't need; **Show all** brings them back.
-- **Also show matches from the project's Studio TMs** (off to start with): see below.
+- **Also show matches from the project's Studio TMs** (on to start with, from version 217; if you switched it off, it stays off): see below.
 - **Keep Translation Results behind Supervertaler's panes** (off to start with): see [above](#translation-results-keeps-coming-to-the-front).
 - **Best match first** or **Newest first**.
 - **EverTM Settings (import, export, rebuild)...** opens [EverTM Settings](/trados/evertm/#evertm-settings), as Studio's TM settings > EverTM > **Settings...** does.

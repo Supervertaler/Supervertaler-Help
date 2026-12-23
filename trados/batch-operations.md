@@ -12,6 +12,8 @@ The **Batch Operations** tab in the Supervertaler Assistant panel provides three
 
 Switch between modes with the **Translate**, **Proofread** and **Revise** buttons at the top of the Batch Operations tab.
 
+<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-Batch-Operations.png" alt="The Batch Operations tab in Translate mode, with tick boxes for what the AI is sent, the scope, the prompt, the provider and the Translate button"><figcaption>The Batch Operations tab in Translate mode</figcaption></figure>
+
 Both modes share the same prompt selector, provider/model configuration, and scope options. Prompts are filtered by mode – Translate prompts appear in Translate mode, Proofread prompts in Proofread mode and Revise prompts in Revise mode. From v18/19.20.200 each mode starts on its shipped default prompt – the **Default Translation Prompt** or the **Default Proofreading Prompt** – until you choose another; the first item in the list sends Supervertaler's own instructions without a prompt from your Library: **(System Prompt only)** in Translate, **(Built-in checks only)** in Proofread *(both called **(Built-in instructions only)** before v18/19.20.209)*. You can click the **provider/model label** to quickly switch AI models via a flyout menu – the same menu available in the Chat tab.
 
 ### Clipboard Mode

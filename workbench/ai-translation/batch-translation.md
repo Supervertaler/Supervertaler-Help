@@ -70,8 +70,8 @@ During translation:
 
 ### Quality vs Speed
 
-- Claude Sonnet 5.5 / GPT-6.1 Sol: Good all-round balance of speed and quality
-- Claude Opus 5.5 / GPT-6 Astra / Gemini 4 Argon: Highest quality, slower and more expensive
+- Claude Sonnet 5.6 / GPT-6.1 Sol: Good all-round balance of speed and quality
+- Claude Opus 5.6 / GPT-6 Astra / Gemini 4 Argon: Highest quality, slower and more expensive
 - GPT-6 Luna / Gemini 3.1 Flash-Lite: Fastest, lower cost
 
 ### Post-Edit Strategy

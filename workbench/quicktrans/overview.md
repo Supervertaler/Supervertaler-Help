@@ -81,7 +81,7 @@ Each provider is independently enabled / disabled in **Workbench Settings → �
 
 | Provider | Notes |
 | --- | --- |
-| Claude | Pick the model in Settings → ⚡ QuickTrans (e.g. Claude Sonnet 5.5 or Claude Opus 5.5) |
+| Claude | Pick the model in Settings → ⚡ QuickTrans (e.g. Claude Sonnet 5.6 or Claude Opus 5.6) |
 | OpenAI | Pick the model (e.g. GPT-5.5 or GPT-5.4 Mini) |
 | Gemini (Google AI) | Pick the model |
 | Mistral AI | Pick the model |

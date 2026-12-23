@@ -43,7 +43,7 @@ The server exposes these tools to the AI app:
 | `session_report` | How many bytes of tool results this session has sent the AI, per tool, biggest first – so you can see which tools are filling (and re-billing) the conversation *(v18.20.158)* |
 | `list_trados_instances` | Which Trados Studios are running, the project open in each, and which one the AI is talking to – for when you have more than one open *(v18.20.184)* |
 | `select_trados_instance` | Tell the AI which of several running Studios to work with, by Studio version or project name *(v18.20.184)*. From v18/19.20.208, choosing another Studio also works when the one chosen before has been closed; this is in the MCP server itself, so it needs the assistant extension from that release |
-| `find_files` | Find files and folders by name on your computer, inside the folders you have allowed – names, sizes and dates only, never what is in a file. Off until you switch it on; needs the program Everything. See [Finding files by name](#finding-files-by-name-from-v1819202xx) *(v18/19.20.2XX)* |
+| `find_files` | Find files and folders by name on your computer, inside the folders you have allowed – names, sizes and dates only, never what is in a file. Off until you switch it on; needs the program Everything. See [Finding files by name](#finding-files-by-name-from-v181920217) *(v18/19.20.217)* |
 | `get_active_project` | Project name, language pair, active file, segment counts per confirmation status – and warnings about problems that quietly cost quality, such as source text outside any segment *(that warning from v18/19.20.205)* – and the active translation and proofreading prompts *(v18/19.20.210)*, and the active [Revise](/trados/revise/) prompt *(v18/19.20.213)* |
 | `get_segments` | List segments, with filters (status, contains-text, file) and paging; to search for a non-breaking space, the AI writes it as `&nbsp;` with `decodeEntities` *(from v18/19.20.214)* – or fetch exact segments by the grid number(s) you see in Studio (`fromNumber`/`toNumber`) *(grid numbers v18.20.114)*. Segments that hold only tags – email links, a field, an image – are listed and marked as such; a segment whose source is completely empty is not listed, but the reply names it *(from v18/19.20.205; before, segments of tags only were silently left out)* |
 | `get_files` | The files of a merged multi-file document, with per-file segment counts *(v18.20.95)* |
@@ -304,7 +304,7 @@ Some setups drive Studio from a script or an AI agent with nobody watching – f
 
 A typical run: `list_open_documents` → `close_document` (with save) → `open_project` with the new project's file (adding it to the list) → translate and check → `close_project` (with save) → `export_target` with the new project → `activate_document` to go back to the previous job.
 
-### Finding files by name *(from v18/19.20.2XX)*
+### Finding files by name *(from v18/19.20.217)*
 
 Earlier work is usually found by its name: a job code, a client code, a file type. With file search switched on, your assistant can look up files and folders by name – *"Have I had a job with PROJ-001 in its name before?"*, *"Find the TMX files for Acme"*, *"Where is the termbase I used for the pump manuals?"* – and use what it finds, for example to attach the right translation memory when it creates a project. It works without Trados Studio running.
 
@@ -324,11 +324,12 @@ Be clear about what this does:
 **It needs the program Everything.** The search is done by [Everything](https://www.voidtools.com), a free program by voidtools that keeps an index of the file names on your disks and searches it instantly. Supervertaler does not install it. You need:
 
 * **Everything**, installed and running (it normally starts with Windows and sits in the notification area).
+* **The assistant extension from release 217 or later.** This tool is in the MCP server itself, so if you set your assistant up with an earlier version, set it up again as described in [Setting it up](#setting-it-up).
 * **`es.exe`**, Everything's command line tool. It is a separate download on the [same site](https://www.voidtools.com/downloads/) (*Download Everything Command-line Interface*); put `es.exe` in the same folder as `Everything.exe`, normally `C:\Program Files\Everything`.
 
 If either is missing, or Everything is not running, the assistant tells you so instead of searching. Supervertaler never falls back to walking through your folders itself: on a large disk that would take minutes.
 
-**How to ask.** Every word you give must be in the name, in any order. Put an exact phrase in double quotes. Everything's own search syntax works too: `*.tmx` or `ext:sdltm` for a file type, `a|b` for either of two words, `!draft` to leave out names containing *draft*. A search returns 50 results unless you ask for more (500 at most) and always says how many matches there are in all, so the assistant knows when to narrow it down. You can ask for files only or folders only, and for the newest first.
+**How to ask.** Every word you give must be in the name, in any order. Put an exact phrase in double quotes. Part of Everything's own search syntax works too: `*.tmx` or `ext:sdltm` for a file type, `a|b` for either of two words, `!draft` to leave out names containing *draft*, `size:` for the size, and `dm:` and `dc:` for the date a file was changed or created. Everything's other search functions are refused, including the ones that look inside files. A search returns 50 results unless you ask for more (500 at most) and always says how many matches there are in all, so the assistant knows when to narrow it down. You can ask for files only or folders only, and for the newest first.
 
 Things to know:
 
@@ -580,9 +581,19 @@ Version tags like *(from v18.20.111)* show the plugin version a capability first
 
     **a. Get Antigravity.** Download it from [antigravity.google/download](https://antigravity.google/download) and sign in with a **personal Google account**. A paid Google **Workspace** account – your own domain – is refused: Google restricts the free tier to consumer accounts, and a Workspace sign-in fails with a licence error. (During onboarding you're offered "Build with Google" plugins for Firebase, Flutter, Maps and so on. None are relevant to translation work; leave them all unticked, as each adds its own tools alongside Supervertaler's.)
 
-    **b. Get the server.** Exactly as in step 3a – **Download server (.zip)**, unzip it, and put `SupervertalerMcpServer.exe` somewhere permanent.
+    **b. Set it up.** In Trados, open **Supervertaler Settings → AI Settings → Connect AI assistant…**, scroll to **Google Antigravity**, and click **Set up Antigravity**. (From v18/19.20.217. Earlier versions have **Install Antigravity skill** there, which does the last of these three things only – follow *By hand* below for the rest.) It:
 
-    **c. Add the server.** Open **Settings → Customizations**, scroll to **Installed MCP Servers**, and click **Add MCP**. Or edit the config file directly – **Open MCP Config** in that same panel takes you to it:
+    - downloads the server and keeps it in your Supervertaler data folder;
+    - registers it in Antigravity's configuration file, `%UserProfile%\.gemini\config\mcp_config.json`, under the name `supervertaler`. Other servers in that file are kept, and the file is backed up beside itself first. A file that is not valid JSON is left alone, and the message says so;
+    - installs the skill that tells Antigravity to use the Supervertaler tools (see *e* below for why that matters).
+
+    Then quit Antigravity and start it again, start a **new conversation**, and with Trados Studio running ask: *"What Trados project is open?"* That is all; the rest of this step is for checking, and for doing it by hand.
+
+    **By hand: get the server.** Exactly as in step 3a – **Download server (.zip)**, unzip it, and put `SupervertalerMcpServer.exe` somewhere permanent.
+
+    > **Where Antigravity keeps this.** Skills and MCP servers are under **Plugins** in the left sidebar (below **Automations**), on its **Installed** tab – not in **Settings**. Earlier 2.x versions called that page **Customizations**. In the **Knowledge Work** layout the Installed tab lists plugins only: skills and MCP servers keep working, but you cannot see or add them there. To see them, choose **Settings → General → Interface Layout → Software Engineering**. That only changes which controls are shown (it adds Git, terminal and code-review controls); you can switch back at any time.
+
+    **c. By hand: add the server.** Open **Plugins → Installed** and click **MCP Servers** to expand it (each section there is collapsed until you click it). Click the **+** icon at the right of that heading. Or edit the config file directly – the copy icon next to the **+** gives you its location:
 
     ```
     %UserProfile%\.gemini\config\mcp_config.json
@@ -601,19 +612,21 @@ Version tags like *(from v18.20.111)* show the plugin version a capability first
 
     JSON requires every backslash to be doubled, as shown – or write the path with forward slashes, which Windows also accepts. Quit Antigravity completely afterwards and start it again; the file is read at startup.
 
-    **d. Check it.** **Settings → Customizations → Installed MCP Servers** should list `supervertaler` with a green dot and a tool count – *"51 tools enabled"* at the time of writing, more as the plugin gains tools. Expand it to see the tool names. Then, with Trados Studio running, ask: *"What Trados project is open?"*
+    A freshly installed Antigravity creates this file empty; paste the whole block above into it.
+
+    **d. Check it.** **Plugins → Installed → MCP Servers** (Software Engineering layout) should list `supervertaler` with a green dot and a tool count – *"51 tools enabled"* at the time of writing, more as the plugin gains tools. Expand it to see the tool names. Then, with Trados Studio running, ask: *"What Trados project is open?"*
 
     > **Don't test it by asking the AI to list its MCP tools.** It will tell you, confidently, that it has none – even with every tool connected and working. Models are unreliable about their own toolset. Trust the Settings panel and a real question instead.
 
     **e. Teach it to use the tools.** This step matters more here than with any other client. Antigravity's agent has a shell and a file browser, and left to itself it will try to answer Trados questions by digging through `projects.xml` and your project folder – slowly, and from stale data, because neither reflects what Studio currently has open. On one 675-segment project that meant eight minutes, thirteen shell commands and no answer; the same question with the tools named took fourteen seconds.
 
-    Supervertaler ships the instruction file that fixes this. In Trados, open **Supervertaler Settings → AI Settings → Connect AI assistant…**, scroll to **Google Antigravity**, and click **Install Antigravity skill**. It writes:
+    Supervertaler ships the instruction file that fixes this, and **Set up Antigravity** (step b) installs it. It writes:
 
     ```
     %UserProfile%\.gemini\config\skills\supervertaler-trados\SKILL.md
     ```
 
-    Then restart Antigravity and check **Settings → Customizations** – it appears as `supervertaler-trados`, tagged `Global`. Start a **new conversation**; one already running keeps the instructions it began with. The Gemini CLI reads the same folder, so it is covered by the same click.
+    After restarting Antigravity, check **Plugins → Installed → Skills & Rules** (Software Engineering layout) – it appears as `/supervertaler-trados` with a `Global` badge, among Antigravity's own `Built In` skills. Start a **new conversation**; one already running keeps the instructions it began with. The Gemini CLI reads the same folder, so it is covered by the same click.
 
     The skill tells the agent to load your recorded decisions first, then run the `check_*` tools, then read the bilingual text – and not to write scripts to do any of it. Because it ships with the plugin it stays current: it names specific tools and rules, and a copy pasted by hand would slowly start describing a toolset that no longer matches. If you have edited your own copy, the button backs it up before replacing it.
 
@@ -634,7 +647,7 @@ Everything stays on your computer:
 * The connection between the AI app and Trados runs over **localhost only** – nothing is exposed to your network or the internet.
 * Every Trados session uses a **fresh access token**; only programs on your own machine that hold the token can connect.
 * Your project data goes to an AI model only when *you* ask the AI a question about it, through the AI app you chose – exactly as if you had pasted the text yourself. The MCP server itself sends nothing anywhere.
-* File search is off unless you switch it on. When it is on, the names of files and folders in the folders you listed go to the AI model in the same way; what is in the files does not. See [Finding files by name](#finding-files-by-name-from-v1819202xx).
+* File search is off unless you switch it on. When it is on, the names of files and folders in the folders you listed go to the AI model in the same way; what is in the files does not. See [Finding files by name](#finding-files-by-name-from-v181920217).
 
 ## Requirements
 
@@ -662,7 +675,7 @@ Good news first: **the list of tools is not baked into it.** The server asks Stu
 * **Tools appear twice in Claude Desktop** – you have both the extension and a manual config entry; remove one (see above).
 * **Mistral Vibe CLI shows a permanent "cannot connect" message, but `/mcp` lists the server as enabled** – `/mcp` reports what is *configured*, not what is *connected*, so the two are not in conflict: the banner is right and the server really did fail to start. On Windows the usual cause is the path in `command` being written as a plain string, which Vibe splits with POSIX rules and strips the backslashes from. Put the path in square brackets, or use forward slashes – see step 4 of [Setting it up](#setting-it-up). A second, milder cause is Vibe's 10-second start-up limit expiring while Studio is still busy; raise `startup_timeout_sec`.
 * **The AI refuses to change segments and mentions two instances** – you have both Studio 2024 and Studio 2026 open, and it will not guess which one you mean. Tell it (*"use the 2026 one"*), or close the Studio you are not working in. Reading still works throughout. See [Two Studios open at once](#two-studios-open-at-once-from-v1820184).
-* **The AI says file search is off, or that Everything is missing or not running** – see [Finding files by name](#finding-files-by-name-from-v1819202xx): tick **Allow file search** and list at least one folder, install Everything and `es.exe`, and make sure Everything is running.
+* **The AI says file search is off, or that Everything is missing or not running** – see [Finding files by name](#finding-files-by-name-from-v181920217): tick **Allow file search** and list at least one folder, install Everything and `es.exe`, and make sure Everything is running.
 * **Term lookups return nothing** – check that your termbase/database path is set correctly in the Supervertaler settings (the same path TermLens uses).
 * The bridge writes a diagnostic log to `<your data folder>\trados\runtime\bridge.log`.
 

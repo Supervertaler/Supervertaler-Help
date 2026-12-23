@@ -8,12 +8,18 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
-## Held – for the Trados release after 216
+## 2026-12-23
 
-- **Finding files by name (Trados, after 216).** *Supervertaler MCP Server* (Trados) gains *Finding files by name*: the `find_files` tool, how to switch it on and list folders, what is and is not sent to the AI provider, and that it needs Everything and `es.exe`. Held until that release; the `2XX` in the heading and its links is to be replaced by the release number.
+- **New defaults in Trados 217: SuperSearch as a tab, and the Studio TMs in EverTM Matches.** *SuperSearch*, *General settings* and *Matches tab* say that SuperSearch is a tab of the Supervertaler Assistant pane in a new installation, and that an installation from before 217 keeps it where it was. *EverTM Matches* says that **Also show matches from the project's Studio TMs** is on to start with, and stays off for anyone who switched it off.
+- **Finding files by name (Trados 217).** *Supervertaler MCP Server* (Trados) gains *Finding files by name*: the `find_files` tool, how to switch it on and list folders, what is and is not sent to the AI provider, that it needs Everything, `es.exe` and the assistant extension from 217, and which parts of Everything's search syntax it accepts.
+
+## 2026-12-18
+
+- **Sections for the Settings dialogue's new Help links to open (Trados 216).** From 216 each section heading in the Settings dialogue has a **? Help** link that opens the heading here that explains it. Two sections had no text yet: *General settings* gains **Diagnostics** (the diagnostic log, where it is and what the three buttons do), and *SuperSearch* gains **Searching GroupShare translation memories** (the login on the GroupShare tab). *General settings*, under *Team folder*, now mentions the usage tick box. Renaming a heading that a link opens breaks the link: the plugin's `tools\settings_help_links_test.ps1` shows which.
 
 ## 2026-12-17
 
+- **Bank names with an underscore at the start or end (Trados 216).** *SuperMemory*, under *Creating*, says that **+ New memory bank…** and **Rename** keep such an underscore from 216, that these names sort to the end of the list, and what to do on an earlier version.
 - **The Set up ChatGPT desktop button is on the Trados MCP page.** *Supervertaler MCP Server* (Trados), step 3, now starts with the button in the **Connect AI assistant…** dialog, which fetches the server and writes the entry in ChatGPT's settings file for you. The steps by hand stay, as the alternative.
 - **Banks with a folder name of your own, and a missing bank (Trados 215).** *SuperMemory*, under *Creating*, says that a bank made outside Supervertaler is read under its folder's own name, why earlier versions could leave such a bank out without a word (and the rename that works round it), and that a missing active bank now gives a line in the Batch Translate log, the warning in Preview prompt and a notice in the chat. Under *Seeing, renaming and deleting*, renaming works for such banks and for a change of capitals only. Publish with Trados 215.
 - **Keeping tools away from ChatGPT, and a tidier config block.** *Supervertaler MCP Server* (Trados) gains a step on `disabled_tools`: a line in the server's block in `config.toml` that stops ChatGPT and Codex using the tools it lists, with an example that keeps the assistant with the open project (`open_project`, `list_projects`, `list_tms`), and a note that **Set up ChatGPT desktop** keeps the line (and an `enabled_tools` line) from Trados 215 on. The memoQ and Workbench MCP pages cover it briefly; the memoQ page says its button still drops the line for now. The `type = "stdio"` line is gone from the ChatGPT config blocks on the Trados and Workbench pages: Codex does not use it and warns about it. Publish with Trados 215.

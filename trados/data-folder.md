@@ -97,7 +97,9 @@ When several translators work together – in an agency, or as a team on a share
 | Memory banks, including `_shared` | Licence |
 | Prompt library | Settings and API keys |
 | | Termbases and translation memories |
-| | AI Assistant chat history, usage records and logs |
+| | AI Assistant chat history, usage records and logs\* |
+
+\* From v18/19.20.216 each person can choose to have a copy of their usage records written to the team folder: see [Collecting AI usage and costs in the team folder](#collecting-ai-usage-and-costs-in-the-team-folder).
 
 :::note
 Share the team folder, not the data folder. Pointing everyone at one shared data folder does not work: the licence and settings in it belong to one person, and the termbase database is not made for several people writing to it over a network. The team folder shares only what is meant to be shared.
@@ -131,6 +133,53 @@ Memory banks and prompts are ordinary files in the team folder, so a change one 
 Supervertaler Workbench does not use the team folder yet: it keeps using the memory banks and prompts in your own data folder.
 
 In a team folder, too, Supervertaler for Trados uses `prompt_library_Trados` *(from v18/19.20.210)*. The first colleague to start Trados Studio with v18/19.20.210 copies the team's prompts into it, [as above](#each-products-own-prompts); if several start at once, each prompt is still copied only once.
+
+### Collecting AI usage and costs in the team folder
+
+*(From v18/19.20.216.)* A team that wants one report of its AI usage and costs can have each person's [usage log](/trados/usage-costs/) written to the team folder as well.
+
+Each person switches it on for themselves: **Settings → General → Team folder → Also write my AI usage and costs to the team folder**, then **OK**. It is off unless you tick it, and it needs a team folder and the token-usage log in **AI Settings** (on by default).
+
+:::caution
+Everyone who can open the team folder can read these files. For each of your AI requests they show your Windows user name and computer name, the date and time, the mode, the provider and model, the memory bank, the tokens and the estimated cost – so they show when you were working and how much you use AI. If you manage a team, tell your colleagues what is collected before asking them to tick the box.
+:::
+
+Never written to the team folder: prompts, source or target text, chat, API keys, the error message of a failed request, and the names of projects, files and clients.
+
+**Where the files are.** In the `usage-logs` folder inside the team folder, one file per person, per computer, per month, for example `usage_2026-12_jdoe_PC-014.csv`. Nobody writes to anyone else's file, so a sync service such as Synology Drive, OneDrive or Dropbox has nothing to conflict on.
+
+**What is in them.** One line per AI request, with these columns:
+
+| Column | What it is |
+|---|---|
+| `id` | A unique code for the request |
+| `timestamp_utc` | Date and time, in UTC |
+| `user`, `computer` | Windows user name and computer name |
+| `product`, `app_version` | `trados` and the plugin version |
+| `task` | The mode: Chat, Translate, BatchTranslate, Proofread, Revise, QuickLauncher and so on |
+| `provider`, `model` | |
+| `memory_bank` | The project's memory bank chosen at the time; empty when none was |
+| `input_tokens` | All tokens sent, cached ones included |
+| `input_cache_read`, `input_cache_write` | The cached part of the input |
+| `output_tokens` | |
+| `chars` | Characters, for a machine-translation engine |
+| `cost_usd` | Estimated cost in US dollars |
+| `cost_known` | `false` when the model is not in the price list, so 0 does not mean free |
+| `source` | `actual` when the provider reported the tokens, `estimated` otherwise |
+| `duration_s` | How long the request took, in seconds |
+| `ok` | `false` when the request failed |
+
+Later versions may add columns at the end. Costs are estimates from each person's own price list, so for a team report the token columns are the firmer figures. Clipboard Mode and assistants connected through the MCP server make no API request from the plugin, so they do not appear.
+
+**From when.** When you tick the box, your requests of the current month so far are included. Earlier months are not. Untick it and nothing more is written; files already in the team folder stay there.
+
+**Opening the files in Excel.** Use **Data → Get Data → From File → From Folder** to combine all the files, or **From Text/CSV** for one. Double-clicking a file can put everything in one column on a computer whose regional settings use a comma as the decimal sign. Do not leave a file open in Excel: while it is open, that person's new lines cannot be added.
+
+**When the team folder cannot be reached**, or a file is open in another program, nothing is lost and your work is not held up. Your own usage log is written first, as always, and the missing lines are added to the team folder later: at the next AI request once five minutes have passed, or the next time Trados Studio starts. This reaches back to the previous month. **Settings → General** shows when the team folder was last up to date, or since when it could not be written to.
+
+If a file in the team folder is deleted, the current month is written again in full. If its lines have been edited, only new requests are added from then on. A line that was cut short, for example by a full disk, is followed by the next one on a new line; a report should skip a line it cannot read.
+
+Supervertaler for memoQ and Supervertaler Workbench do not write to this folder.
 
 ## Moving your data folder
 

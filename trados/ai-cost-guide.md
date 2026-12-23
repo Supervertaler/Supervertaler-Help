@@ -14,7 +14,7 @@ The **Reports** tab shows **real billed token counts and cost** as reported by y
 
 The number is cache-aware:
 
-* **Anthropic (Claude) native + OpenRouter → Claude**: real usage from `usage.input_tokens` + `cache_creation_input_tokens` + `cache_read_input_tokens`. Cache reads are billed at 0.1× the input rate (0.05× on Claude Opus 5.5 and Claude Sonnet 5.5, 0.025× on Claude Fable 5.1 and 5.2), cache writes at 1.25×, or 2× for the one-hour cache that Translate active segment (Alt+T) and Chat use from v18/19.20.208. See [Prompt caching](#prompt-caching) below.
+* **Anthropic (Claude) native + OpenRouter → Claude**: real usage from `usage.input_tokens` + `cache_creation_input_tokens` + `cache_read_input_tokens`. Cache reads are billed at 0.1× the input rate (0.05× on Claude Opus and Sonnet 5.5 and 5.6, 0.025× on Claude Fable 5.1 and 5.2), cache writes at 1.25×, or 2× for the one-hour cache that Translate active segment (Alt+T) and Chat use from v18/19.20.208. See [Prompt caching](#prompt-caching) below.
 * **Claude through a custom OpenAI-compatible provider** such as Cortecs *(from v18/19.20.212)*: the cached and written token counts the provider reports. Supervertaler does not know such a provider's prices, so the cost shown is an upper limit; the provider's own dashboard has the exact amount.
 * **OpenAI**: real `prompt_tokens` and `completion_tokens` plus `prompt_tokens_details.cached_tokens` for the auto-cache discount (90–95% off cached input on the current models).
 * **DeepSeek**: real `prompt_tokens` / `completion_tokens` with auto-cache (90% off cached input).
@@ -67,7 +67,7 @@ Most of what Supervertaler sends with each request is the same every time: the i
 **With Claude** (directly, through OpenRouter, or from v18/19.20.212 through a [custom OpenAI-compatible provider](/trados/settings/ai-settings/#claude-through-a-custom-provider-prompt-caching) such as Cortecs), Supervertaler marks the shared part of the prompt for Claude's cache:
 
 * The **first** request pays extra on that part, to store it: 25% extra for the five-minute cache, and twice the normal input price for the one-hour cache.
-* **Every request after that** reads it back for a tenth of the normal input price, or less: a twentieth on Claude Opus 5.5 and Claude Sonnet 5.5, and a fortieth on Claude Fable 5.1 and 5.2.
+* **Every request after that** reads it back for a tenth of the normal input price, or less: a twentieth on Claude Opus and Sonnet 5.5 and 5.6, and a fortieth on Claude Fable 5.1 and 5.2.
 * **How long the cache lasts depends on the feature** *(from v18/19.20.208)*:
 
 | Feature | Kept for | Storing it costs |
@@ -102,17 +102,17 @@ There's a wide spread between models. As a rough mental model:
 
 * **Local models (Ollama)** are **free** – they run on your own computer, with no API charges at all. The trade-off is that quality depends on your hardware, and they're generally less capable than cloud-hosted models. If you have a computer with 8+ GB of RAM, TranslateGemma 12B delivers surprisingly good results for free.
 * **Budget cloud models** – the cheapest tier from each provider (e.g. GPT-6 Luna, Gemini 3.5 Flash-Lite, Mistral Small, DeepSeek Flash) – typically cost a small fraction of a cent per segment. They're excellent for routine, high-volume translation.
-* **Flagship models** – Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon and the like – can run roughly 10–100× the price of the budget tier. Reserve them for specialised content where the quality difference earns its keep.
+* **Flagship models** – Claude Opus 5.6, GPT-6.3 Astra, Gemini 4 Carbon and the like – can run roughly 10–100× the price of the budget tier. Reserve them for specialised content where the quality difference earns its keep.
 
 To see what a model **actually** costs for your work, run one operation and check the **Reports** tab – it shows the real billed cost. For OpenRouter, expect the underlying provider's rate plus a small platform fee.
 
 ### Our recommendation
 
 :::tip
-**If you could only pick one model for everything – translation, proofreading, and chat – we would recommend Claude Sonnet 5.5.** It follows translation instructions precisely, handles terminology constraints well, is fast enough for batch operations, and delivers consistently high quality across legal, technical, and general content – at a cost that works out to a small fraction of a cent per segment.
+**If you could only pick one model for everything – translation, proofreading, and chat – we would recommend Claude Sonnet 5.6.** It follows translation instructions precisely, handles terminology constraints well, is fast enough for batch operations, and delivers consistently high quality across legal, technical, and general content – at a cost that works out to a small fraction of a cent per segment.
 :::
 
-For budget-conscious batch work, **GPT-6 Luna** or **Gemini 3.5 Flash-Lite** offer excellent quality at a fraction of the price. For the absolute highest quality on specialised content, **Claude Opus 5.5** or **GPT-6.3 Astra** are worth the premium.
+For budget-conscious batch work, **GPT-6 Luna** or **Gemini 3.5 Flash-Lite** offer excellent quality at a fraction of the price. For the absolute highest quality on specialised content, **Claude Opus 5.6** or **GPT-6.3 Astra** are worth the premium.
 
 ### Token pricing
 
@@ -123,7 +123,7 @@ Supervertaler's in-app cost figures come from a built-in per-token pricing table
 ### Tips for managing costs
 
 * **Start with a budget model** – GPT-6 Luna, Gemini 3.5 Flash-Lite, or Mistral Small are excellent for routine translation at a fraction of the cost of a flagship.
-* **Use premium models selectively** – reserve GPT-6.3 Astra, Claude Opus 5.5, or Gemini 4 Carbon for specialised content (legal, medical, patents) where the quality difference justifies the cost.
+* **Use premium models selectively** – reserve GPT-6.3 Astra, Claude Opus 5.6, or Gemini 4 Carbon for specialised content (legal, medical, patents) where the quality difference justifies the cost.
 * **Try Ollama for zero cost** – if you have a computer with 8+ GB of RAM, TranslateGemma 12B delivers surprisingly good results for free.
 * **Check your usage** – the **Reports** tab lists every AI call live with its token count and cost; the **[Token Usage & Costs](/trados/usage-costs/)** report totals your spend over time (by project, client, model or month) and exports it to CSV/Excel; and your provider's own console (see the [Estimates vs actual cost](#estimates-vs-actual-cost) table above) shows the authoritative billable figure.
 * **Set a monthly budget** – give Supervertaler a soft monthly limit (Settings → AI Settings) and it will warn you before a batch once you've reached it. See [Token Usage & Costs](/trados/usage-costs/#monthly-budget).
@@ -156,7 +156,7 @@ If a request is estimated to cost more than $0.50 in input tokens, a confirmatio
 
 #### Choosing the right model
 
-For everyday work – chat queries, terminology questions, QuickLauncher prompts – use **GPT-6 Luna** or another budget model. Reserve premium models like **GPT-6.3 Astra** or **Claude Opus 5.5** for AutoPrompt and complex tasks where the quality difference justifies the cost.
+For everyday work – chat queries, terminology questions, QuickLauncher prompts – use **GPT-6 Luna** or another budget model. Reserve premium models like **GPT-6.3 Astra** or **Claude Opus 5.6** for AutoPrompt and complex tasks where the quality difference justifies the cost.
 
 ### See also
 
