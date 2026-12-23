@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-12-23
+
+- **New defaults in Trados 217: SuperSearch as a tab, and the Studio TMs in EverTM Matches.** *SuperSearch*, *General settings* and *Matches tab* say that SuperSearch is a tab of the Supervertaler Assistant pane in a new installation, and that an installation from before 217 keeps it where it was. *EverTM Matches* says that **Also show matches from the project's Studio TMs** is on to start with, and stays off for anyone who switched it off.
+
 ## 2026-12-18
 
 - **Sections for the Settings dialogue's new Help links to open (Trados 216).** From 216 each section heading in the Settings dialogue has a **? Help** link that opens the heading here that explains it. Two sections had no text yet: *General settings* gains **Diagnostics** (the diagnostic log, where it is and what the three buttons do), and *SuperSearch* gains **Searching GroupShare translation memories** (the login on the GroupShare tab). *General settings*, under *Team folder*, now mentions the usage tick box. Renaming a heading that a link opens breaks the link: the plugin's `tools\settings_help_links_test.ps1` shows which.
