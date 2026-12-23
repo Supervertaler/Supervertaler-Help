@@ -10,6 +10,7 @@ guesswork.
 
 ## 2026-12-23
 
+- **One way to install the Claude Desktop extension.** The *MCP Server* pages for Trados, memoQ and Workbench now all say **Settings → Desktop app → Extensions → Manage → Advanced settings → Install extension**, and not to double-click the `.mcpb` file, which does nothing on many computers. They disagreed about double-clicking and dragging.
 - **One start-up notice offers both Assistant tabs (Trados 217).** *Matches tab*, *SuperSearch* and *General settings* say that an installation from before 217 is offered the Matches tab and SuperSearch as a tab once, in one notice, that either can be taken without the other, and that the change applies after Trados Studio is closed and reopened.
 - **New defaults in Trados 217: SuperSearch as a tab, and the Studio TMs in EverTM Matches.** *SuperSearch*, *General settings* and *Matches tab* say that SuperSearch is a tab of the Supervertaler Assistant pane in a new installation, and that an installation from before 217 keeps it where it was. *EverTM Matches* says that **Also show matches from the project's Studio TMs** is on to start with, and stays off for anyone who switched it off.
 - **Finding files by name (Trados 217).** *Supervertaler MCP Server* (Trados) gains *Finding files by name*: the `find_files` tool, how to switch it on and list folders, what is and is not sent to the AI provider, that it needs Everything, `es.exe` and the assistant extension from 217, and which parts of Everything's search syntax it accepts.

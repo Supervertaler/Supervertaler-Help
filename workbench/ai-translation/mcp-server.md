@@ -33,10 +33,10 @@ Say **Workbench** in your request if you also use the Trados or memoQ extension.
 ### Claude Desktop
 
 1. Download [`Supervertaler-Workbench-MCP-Server.mcpb`](https://github.com/Supervertaler/Supervertaler-Workbench/releases/latest/download/Supervertaler-Workbench-MCP-Server.mcpb). It is attached to every Workbench release on [GitHub](https://github.com/Supervertaler/Supervertaler-Workbench/releases/latest).
-2. In Claude Desktop, open **Settings → Desktop app**, scroll down to **Extensions** and click **Manage**. On the Extensions page, click **Advanced settings → Install extension** and pick the file. (Dragging the file onto the Extensions page works too. In Claude Desktop before late 2026 the same page was directly under **Settings → Extensions**.)
+2. In Claude Desktop, open **Settings → Desktop app**, scroll down to **Extensions** and click **Manage**. On the Extensions page, click **Advanced settings → Install extension** and pick the file. (In Claude Desktop before late 2026 the same page was directly under **Settings → Extensions**.)
 3. Confirm the install. It appears as **Supervertaler Workbench – MCP Server**.
 
-Double-clicking the `.mcpb` file works on some computers and not on others; the route above works everywhere.
+Do not double-click the `.mcpb` file: on many computers Windows has no program linked to it, so nothing happens or it asks which app to use.
 
 If you also use the Trados or memoQ extension, they sit side by side as separate servers and do not affect each other.
 
