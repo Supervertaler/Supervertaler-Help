@@ -4,13 +4,13 @@ title: "Adding Terms"
 
 Supervertaler for Trados provides several ways to add, edit, and manage terminology without leaving the Trados editor.
 
-## Quick-add (Alt+Down)
+## Quick-add (Ctrl+Shift+Down)
 
 The fastest way to add a term while translating:
 
 1. Select the **source text** you want to add as a term
 2. Select the **target text** (the translation)
-3. Press **Alt+Down**
+3. Press **Ctrl+Shift+Down**
 
 The term is added instantly to all **write-enabled** termbases. No dialogue, no interruption.
 
@@ -18,13 +18,17 @@ The term is added instantly to all **write-enabled** termbases. No dialogue, no 
 Quick-add writes to every termbase that has **Write** enabled in your [TermLens Settings](/trados/settings/termlens/). If you want to target a specific termbase, use the Add Term Entry dialogue (Ctrl+Alt+T) instead.
 :::
 
-## Quick-add to project termbase (Alt+Up)
+## Quick-add to project termbase (Ctrl+Shift+Up)
 
-Works the same as Alt+Down, but adds the term specifically to the **project termbase** (the termbase marked as "Project" in settings). Use this when you want to keep client-specific terminology separate and prioritised.
+Works the same as Ctrl+Shift+Down, but adds the term specifically to the **project termbase** (the termbase marked as "Project" in settings). Use this when you want to keep client-specific terminology separate and prioritised.
 
 1. Select the **source text**
 2. Select the **target text**
-3. Press **Alt+Up**
+3. Press **Ctrl+Shift+Up**
+
+:::note
+Until v18/19.20.217 these were **Alt+Down** and **Alt+Up**. Trados Studio holds the new keys by default (Select Next Row Content and Select Previous Row Content), and Supervertaler offers once to free them for you. See [Keyboard Shortcuts](/trados/keyboard-shortcuts/#terminology).
+:::
 
 ## Quick-add non-translatable (Ctrl+Alt+N)
 
@@ -50,7 +54,7 @@ Press **Ctrl+Alt+A** (or right-click → **Add term with abbreviation (AI)**) an
 **Your selection decides which term.** Select any part of a term – or a whole phrase containing it – and that is the term you get, completed to its full extent. The AI works out where the term begins and ends and finds its abbreviation; it will not swap in a different term. With nothing selected, it looks at the whole segment.
 
 :::note
-This handles **only** terms that carry an abbreviation. If the segment has none, the ordinary dialogue opens with your selection instead, exactly as Ctrl+Alt+T would. For terms without an abbreviation, use Alt+Down or Ctrl+Alt+T, which add precisely what you selected.
+This handles **only** terms that carry an abbreviation. If the segment has none, the ordinary dialogue opens with your selection instead, exactly as Ctrl+Alt+T would. For terms without an abbreviation, use Ctrl+Shift+Down or Ctrl+Alt+T, which add precisely what you selected.
 :::
 
 :::caution
@@ -91,7 +95,7 @@ The term is added to the **project termbase** if one is configured, or the first
 
 ## Smart selection
 
-You don't need to precisely select entire words when adding terms. All quick-add shortcuts (**Alt+Down**, **Alt+Up**, **Ctrl+Alt+N**, **Ctrl+Alt+T**) automatically expand your selection to the nearest word boundaries.
+You don't need to precisely select entire words when adding terms. All quick-add shortcuts (**Ctrl+Shift+Down**, **Ctrl+Shift+Up**, **Ctrl+Alt+N**, **Ctrl+Alt+T**) automatically expand your selection to the nearest word boundaries.
 
 For example, to add **standalone version** = **zelfstandige versie** to your termbase, it's enough to select **alone ver** in the source and **andige ver** in the target. Supervertaler expands both selections to the full words automatically.
 
@@ -134,7 +138,7 @@ From v18.20.207 each button answers to a key, and the letter is underlined on th
 
 The merge prompt always displays terms in your **project's language direction**, regardless of how the termbase stores them internally. For example, in a Dutch → English project using an English → Dutch termbase, the dialogue shows the Dutch source term first and the English target term second.
 
-**Example:** Your termbase already has **adhesion → hechting**. You select **adhesion → aanhechting** and press Alt+Down. The merge prompt appears because the source term “adhesion” already exists. Clicking “Add as Synonym” adds _aanhechting_ as a target synonym of the existing entry, so both translations are grouped together.
+**Example:** Your termbase already has **adhesion → hechting**. You select **adhesion → aanhechting** and press Ctrl+Shift+Down. The merge prompt appears because the source term “adhesion” already exists. Clicking “Add as Synonym” adds _aanhechting_ as a target synonym of the existing entry, so both translations are grouped together.
 
 :::note
 The merge prompt only appears when the source or target matches exactly (case-insensitive). It does **not** apply to non-translatable quick-add (**Ctrl+Alt+N**).

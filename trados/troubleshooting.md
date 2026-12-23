@@ -158,7 +158,7 @@ Still stuck? Email support@supervertaler.com with your Studio version from **Hel
 
 ## A keyboard shortcut does nothing
 
-**Symptoms:** A Supervertaler shortcut – e.g. `Alt+T` (translate segment), `Ctrl+Alt+T` (add term), `Ctrl+Alt+N` (non-translatable), `Ctrl+Alt+G` (AutoTagger), `Alt+Up` (quick-add to project termbase) or `Alt+Q` (QuickLauncher) – has no effect in the editor.
+**Symptoms:** A Supervertaler shortcut – e.g. `Alt+T` (translate segment), `Ctrl+Alt+T` (add term), `Ctrl+Alt+N` (non-translatable), `Ctrl+Alt+G` (AutoTagger), `Ctrl+Shift+Down` / `Ctrl+Shift+Up` (quick-add) or `Alt+Q` (QuickLauncher) – has no effect in the editor.
 
 **Solutions:**
 

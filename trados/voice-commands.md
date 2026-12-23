@@ -94,8 +94,8 @@ Everything works out of the box – no configuration needed. Most commands also 
 | "match one" … "match nine" | | Apply Translation Results match 1–9 (Ctrl+1–9) |
 | "term picker" | "pick term" | Open [TermPicker](/trados/termlens/termpicker/) |
 | "term popup" | "show terms" | Open the [TermLens popup](/trados/termlens/termlens-popup/) |
-| "add term" | "new term" | Quick-add the selection to your write termbases (Alt+Down) |
-| "add project term" | "project term" | Quick-add the selection to the project termbase (Alt+Up) |
+| "add term" | "new term" | Quick-add the selection to your write termbases (Ctrl+Shift+Down) |
+| "add project term" | "project term" | Quick-add the selection to the project termbase (Ctrl+Shift+Up) |
 | "translate" | "translate segment" | AI-translate the active segment |
 | "concordance" | "search memory" | Concordance search on the selection (F3) |
 | "super search" | | [SuperSearch](/trados/supersearch/) the selection across the project's files (Alt+S). Say it naturally as "SuperSearch"; the voice model hears it as two words *(from v18/19.20.198)* |
@@ -224,7 +224,7 @@ Click ⚙ in the SuperVoice pane, or right-click the 🎤 button in the TermLens
 * Enable/disable individual commands
 * Edit spoken phrases and add aliases
 * Add your own commands, mapped to either:
-  * a **keystroke** chord sent to Studio (e.g. `ctrl+enter`, `alt+up`, `f3`) – any Studio or Supervertaler shortcut works
+  * a **keystroke** chord sent to Studio (e.g. `ctrl+enter`, `alt+shift+t`, `f3`) – any Studio or Supervertaler shortcut works
   * an **internal** plugin action: `insert_term_1`…`insert_term_9`, `term_picker`, `termlens_popup`, `navigate_next`, `navigate_previous`, `stop_listening`, `select_phrase`, `select_source_phrase`, `delete_selection`, `number_words`, `number_source_words`, `dictate_on`, `dictate_off`
 
 A phrase containing `{phrase}` – as in `select {phrase}` – takes the words you say after it as its argument, rather than matching exactly. Only `select_phrase` and `select_source_phrase` use this.

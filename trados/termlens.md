@@ -126,8 +126,8 @@ You can add terms without opening a dialogueue:
 
 | Shortcut       | Action                                                                                   |
 | -------------- | ---------------------------------------------------------------------------------------- |
-| **Alt+Down**   | Quick-add the selected text to all write termbases                                       |
-| **Alt+Up**     | Quick-add the selected text to the project termbase                                      |
+| **Ctrl+Shift+Down** | Quick-add the selected text to all write termbases                                  |
+| **Ctrl+Shift+Up** | Quick-add the selected text to the project termbase                                   |
 | **Ctrl+Alt+T** | Open the Add Term Entry dialogue (full editor: definition, domain, notes, URL, synonyms) |
 | **Ctrl+Alt+N** | Quick-add the selected text as a non-translatable term                                   |
 
