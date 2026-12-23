@@ -67,7 +67,7 @@ See what each AI request sent, what came back, and what it cost. See [Reports](/
 
 ### SuperSearch
 
-Search your files, TMs, termbases and web resources at once. This tab is there if you switch on **SuperSearch, as a tab** in the same setting. See [SuperSearch](/trados/supersearch/).
+Search your files, TMs, termbases and web resources at once. This tab is there in a new installation, or if you switch on **SuperSearch, as a tab** in the same setting. See [SuperSearch](/trados/supersearch/).
 
 <figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-SuperSearch.png" alt="SuperSearch as a tab of the Supervertaler Assistant: a search for the Dutch word toestel, with results from the project file and the translation memory listed below, the word highlighted in yellow, and the full text of the selected result at the bottom"><figcaption>SuperSearch as a tab of the Supervertaler Assistant</figcaption></figure>
 
