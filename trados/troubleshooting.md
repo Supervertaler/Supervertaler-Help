@@ -164,6 +164,7 @@ Still stuck? Email support@supervertaler.com with your Studio version from **Hel
 
 1. **Clear the conflicting Trados default** – Trados Studio ships with its own actions bound to these key combinations, and the Trados binding wins. Go to **File → Options → Keyboard Shortcuts**, search for the conflicting Trados action, and delete its binding. The full table of what to delete is in [Keyboard Shortcuts](/trados/keyboard-shortcuts/#first-time-setup-free-up-trados-shortcuts)
 2. **Repeat after a reinstall** – reinstalling or resetting Trados Studio restores its default bindings, so the shortcuts stop working again until you clear them once more
+3. **`Ctrl+Shift+Down` or `Ctrl+Shift+Up` does nothing** – if you closed the notice that offers to free these keys, see [If you closed the notice](/trados/keyboard-shortcuts/#if-you-closed-the-notice)
 
 ---
 

@@ -43,18 +43,42 @@ The same applies to any other Supervertaler shortcut that appears dead: search *
 | `Alt+P` | `Option+P` | Open **TermPicker** (list-based) – or focus the TermPicker pane when it is docked |
 | `Alt+1` ... `Alt+9` | `Option+1` ... `Option+9` | Insert term 1–9 by badge number |
 
-:::note
-**Quick-add moved from `Alt+Down` / `Alt+Up` to `Ctrl+Shift+Down` / `Ctrl+Shift+Up` in v18/19.20.217.** When you select the source and target terms with `Ctrl` and the arrow keys, your fingers are already on `Ctrl` and the arrows, so adding the term is one small step further; and some keyboards make `Alt` hard to find without looking.
+### New quick-add shortcuts in 217
 
-Trados Studio uses the same two keys for **Select Next Row Content** and **Select Previous Row Content**, and the Trados binding wins. Its Options page does not show the clash in red, because the two actions are in different groups. So the first time each Trados Studio version starts with 217 on a computer, Supervertaler checks once. Shortcuts belong to one Trados Studio version on one computer, so Studio 2024 and Studio 2026, or a second computer sharing your Supervertaler data folder, each get their own check:
+Quick-add puts a term in your termbase without opening a window: select the term in the source and its translation in the target, then press a shortcut. From v18/19.20.217 it has new shortcuts:
 
-- If quick-add is on the new keys and Trados still holds them, a notice offers **Free the keys**. Click it and Supervertaler removes those two Trados shortcuts, nothing else. If Trados refuses part of the change, Supervertaler puts back what it had changed and tells you what quick-add is on.
-- If you are still on `Alt+Down` and `Alt+Up`, a notice suggests the new keys. **Switch to the new keys** moves both quick-add shortcuts and frees the two Trados ones; **Keep my keys** leaves everything as it is.
+- `Ctrl+Shift+Down` (was `Alt+Down`) adds the term to your write termbases.
+- `Ctrl+Shift+Up` (was `Alt+Up`) adds it to the project termbase.
 
-The two Trados actions only extend a text selection into the next or previous row; `Alt+Shift+Down` and `Alt+Shift+Up` still select whole rows. To do any of this yourself, or to undo it, use **File → Options → Keyboard Shortcuts**.
+If you select terms with `Ctrl` and the arrow keys, your fingers are already on the right keys. On some keyboards, `Alt` is also hard to find without looking.
 
-Who gets the new keys: everyone who never changed the quick-add shortcuts, existing users included, because Trados Studio stores only the shortcuts you have changed. If you set them yourself, yours stay. To go back to `Alt+Down` and `Alt+Up`, assign them in **File → Options → Keyboard Shortcuts** and clear Trados's **Focus Next Row** and **Focus Previous Row**, which use those keys by default. The voice commands *add term* and *add project term* follow whatever keys you use.
-:::
+**You get the new keys** if you never changed the quick-add shortcuts, also when you update from an earlier version. If you set them yourself, yours stay.
+
+#### Freeing the keys
+
+Trados Studio already uses both keys, for **Select Next Row Content** and **Select Previous Row Content**, and the Trados shortcut wins. Until those two are removed, the new keys do nothing for Supervertaler. The first time you start Trados Studio with 217, a notice headed **New shortcuts for adding terms** offers to do it for you:
+
+- **Free the keys** removes those two Trados shortcuts, and nothing else. They only extend a text selection into the next or previous row; `Alt+Shift+Down` and `Alt+Shift+Up` still select whole rows.
+- **Switch to the new keys** appears instead if you are still on `Alt+Down` and `Alt+Up`. It moves both quick-add shortcuts and removes the two Trados ones. **Keep my keys** leaves everything as it is.
+
+A message then tells you which keys quick-add is on. If Trados refuses part of the change, Supervertaler puts back what it had changed and says so.
+
+You see no notice if the keys are already free. Otherwise it appears once in each Trados Studio version on each computer, because each has its own shortcuts.
+
+#### If you closed the notice
+
+The notice does not come back, but you can free the keys yourself:
+
+1. In Trados Studio, go to **File → Options → Keyboard Shortcuts**.
+2. Search for **Select Next Row Content** and delete its shortcut.
+3. Do the same for **Select Previous Row Content**.
+4. Click **OK**. `Ctrl+Shift+Down` and `Ctrl+Shift+Up` now add terms.
+
+#### Going back to Alt+Down and Alt+Up
+
+In **File → Options → Keyboard Shortcuts**, give the two quick-add actions `Alt+Down` and `Alt+Up` again, and delete the shortcuts of Trados's **Focus Next Row** and **Focus Previous Row**, which use those keys by default.
+
+The voice commands *add term* and *add project term* work whichever keys you use.
 
 ## AI Translation
 
