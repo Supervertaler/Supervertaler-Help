@@ -46,9 +46,9 @@ The same applies to any other Supervertaler shortcut that appears dead: search *
 :::note
 **Quick-add moved from `Alt+Down` / `Alt+Up` to `Ctrl+Shift+Down` / `Ctrl+Shift+Up` in v18/19.20.217.** When you select the source and target terms with `Ctrl` and the arrow keys, your fingers are already on `Ctrl` and the arrows, so adding the term is one small step further; and some keyboards make `Alt` hard to find without looking.
 
-Trados Studio uses the same two keys for **Select Next Row Content** and **Select Previous Row Content**, and the Trados binding wins. Its Options page does not show the clash in red, because the two actions are in different groups. So the first time Trados Studio starts with 217, Supervertaler checks once:
+Trados Studio uses the same two keys for **Select Next Row Content** and **Select Previous Row Content**, and the Trados binding wins. Its Options page does not show the clash in red, because the two actions are in different groups. So the first time each Trados Studio version starts with 217 on a computer, Supervertaler checks once. Shortcuts belong to one Trados Studio version on one computer, so Studio 2024 and Studio 2026, or a second computer sharing your Supervertaler data folder, each get their own check:
 
-- If quick-add is on the new keys and Trados still holds them, a notice offers **Free the keys**. Click it and Supervertaler removes those two Trados shortcuts, nothing else.
+- If quick-add is on the new keys and Trados still holds them, a notice offers **Free the keys**. Click it and Supervertaler removes those two Trados shortcuts, nothing else. If Trados refuses part of the change, Supervertaler puts back what it had changed and tells you what quick-add is on.
 - If you are still on `Alt+Down` and `Alt+Up`, a notice suggests the new keys. **Switch to the new keys** moves both quick-add shortcuts and frees the two Trados ones; **Keep my keys** leaves everything as it is.
 
 The two Trados actions only extend a text selection into the next or previous row; `Alt+Shift+Down` and `Alt+Shift+Up` still select whole rows. To do any of this yourself, or to undo it, use **File → Options → Keyboard Shortcuts**.

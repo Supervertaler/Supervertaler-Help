@@ -27,7 +27,7 @@ Works the same as Ctrl+Shift+Down, but adds the term specifically to the **proje
 3. Press **Ctrl+Shift+Up**
 
 :::note
-Until v18/19.20.217 these were **Alt+Down** and **Alt+Up**. Trados Studio holds the new keys by default (Select Next Row Content and Select Previous Row Content), and Supervertaler offers once to free them for you. See [Keyboard Shortcuts](/trados/keyboard-shortcuts/#terminology).
+Until v18/19.20.217 these were **Alt+Down** and **Alt+Up**. Trados Studio holds the new keys by default (Select Next Row Content and Select Previous Row Content), and Supervertaler offers once in each Trados Studio version to free them for you. See [Keyboard Shortcuts](/trados/keyboard-shortcuts/#terminology).
 :::
 
 ## Quick-add non-translatable (Ctrl+Alt+N)
