@@ -14,7 +14,7 @@ Instructions can also be typed straight into memoQ's settings dialog instead of 
 
 ## Choosing a prompt
 
-In **Resource console → MT settings → Supervertaler → Configure plugin**, the **Prompt** dropdown lists every translation prompt in the library, grouped by folder. Pick one and its text appears (read-only) in the **Instructions** box below.
+In memoQ, click the gear icon beside Supervertaler in your [MT profile](/memoq/installation/#switching-it-on-in-memoq). The **Prompt** dropdown lists every translation prompt in the library, grouped by folder. Pick one and its text appears (read-only) in the **Instructions** box below.
 
 Choose **(instructions below)** instead to type your own; the box becomes editable.
 
@@ -187,7 +187,7 @@ The box stays typeable throughout, so a gateway, a private deployment or a model
 
 Changing the provider changes three things together: the model list, the model itself – to that provider’s first recommendation, since a model belonging to another provider can only fail – and the API key, which is re-read for the provider you have just chosen. A key you type here is remembered per provider while the window is open.
 
-memoQ’s own **Configure plugin** dialog has the same three controls, reading and writing the same settings, so it does not matter which one you use.
+Supervertaler’s dialogue in memoQ’s MT settings has the same three controls, reading and writing the same settings, so it does not matter which one you use.
 
 **Segments per batch** can only lower what memoQ does, not raise it – memoQ hands a plugin about ten segments at a time during Pre-translate, however high this is set. Lowering it is still worth doing if a model keeps returning fewer translations than it was sent.
 

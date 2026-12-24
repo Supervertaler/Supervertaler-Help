@@ -6,7 +6,7 @@ This walks through a first translation, assuming Supervertaler is [installed and
 
 ### 1. Choose a provider and model
 
-Open **Supervertaler for memoQ** from the Start menu and choose **Settings → Translation settings…**. memoQ's own dialog holds the same settings – **Configure plugin** on Supervertaler in an MT settings resource – and either place can change them; both read and write the same file.
+Open **Supervertaler for memoQ** from the Start menu and choose **Settings → Translation settings…**. memoQ's own dialog holds the same settings – the gear icon beside Supervertaler in your [MT profile](/memoq/installation/#switching-it-on-in-memoq) – and either place can change them; both read and write the same file.
 
 Fill in:
 
@@ -25,7 +25,7 @@ In memoQ's dialog, **Test connection** translates a short sentence for real, so 
 
 ### 2. Turn on learning
 
-In memoQ, open the MT settings resource Supervertaler is ticked in – **Options → Default resources → MT settings**, or **Project home → Settings → MT settings** for a project you already have – and on its **Settings** tab set **Self-learning MT** to **Supervertaler**.
+In memoQ, edit the [MT profile](/memoq/installation/#switching-it-on-in-memoq) Supervertaler is ticked in – **Options → Default resources → MT settings**, or **Project home → Settings → MT settings** for a project you already have – and on its **Settings** tab set **Self-learning MT** to **Supervertaler**.
 
 This is what makes memoQ hand Supervertaler each segment as you confirm it. Without it the engine still translates, but it will not learn from your work. See [Self-learning translation](/memoq/self-learning/).
 

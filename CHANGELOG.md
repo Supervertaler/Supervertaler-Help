@@ -8,6 +8,11 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-12-24
+
+- **Switching on translation in memoQ, step by step.** *Installation* (memoQ) said to tick Supervertaler under **Options → Default resources → MT settings**, but that list holds memoQ's MT profiles. It now explains how to select or create a profile, tick Supervertaler on its **Services** tab and open its settings with the gear icon, and gives the recommended **Settings** tab choices. *Getting started*, *The Supervertaler editor* and *AI assistants* describe the same route.
+- **When Supervertaler is missing from memoQ.** *Troubleshooting* (memoQ) covers a memoQ folder with a longer name, such as `memoQ-12-7-22`, which the installer of 0.1.34 and earlier skips, and an MT list that shows only profiles.
+
 ## 2026-12-23
 
 - **Quick-add on Ctrl+Shift+Down and Ctrl+Shift+Up (Trados 217).** *Keyboard Shortcuts* replaces Focus Previous Row with Select Next Row Content and Select Previous Row Content in the table of Trados defaults to clear, and explains the move from Alt+Down and Alt+Up, who gets the new keys, the one-time notice that frees them, and how to free them yourself if you closed it. *Adding Terms*, *TermLens*, *Voice Commands*, *Installation* and *Troubleshooting* give the new keys.

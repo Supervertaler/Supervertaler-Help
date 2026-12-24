@@ -8,6 +8,10 @@ Installing is not enough on its own: memoQ uses a new add-in only once it is swi
 
 If memoQ was recently upgraded to a new major version, it installed into a new program folder without the add-ins. Run the Supervertaler installer again; it installs into every memoQ it finds, from memoQ 11 up. See [Installation](/memoq/installation/#after-a-memoq-upgrade).
 
+**If memoQ's folder has a longer name**, such as `C:\Program Files\memoQ\memoQ-12-7-22`: the installer of version 0.1.34 and earlier skips it without saying so, and installs only into folders named like `memoQ-12`. Until you have a later version, close memoQ and copy everything whose name starts with *Supervertaler* from the `Addins` folder it did use, for example `C:\Program Files\memoQ\memoQ-12\Addins`, into the `Addins` folder of the memoQ you use. Copy them again after each update made with one of those installers.
+
+**If only the terminology plugin appears**, look inside an MT profile: **Options → Default resources → MT settings** lists profiles, not plugins. Select a profile, or create one, and click **Edit**; Supervertaler is on the **Services** tab. See [Switching it on in memoQ](/memoq/installation/#switching-it-on-in-memoq).
+
 ### A row was left empty with "Supervertaler left this segment for you"
 
 The model's reply for that row contained something other than the translation – a note, an explanation, markdown – and did again when asked a second time, so it was not written into your document. The message under the row quotes what the model sent; if the translation part is sound, copy it in and delete the rest. See [What the model may send back](/memoq/prompt-editor/#what-the-model-may-send-back).

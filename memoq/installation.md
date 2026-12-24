@@ -31,7 +31,25 @@ What it puts where:
 memoQ does not use a new add-in until you tell it to. The installer's last page lists the same two steps; after that, restart memoQ once.
 
 1. **Terminology.** **Options → Terminology plugins**: tick **Perform terminology plugin lookups while working in the translation grid**, find **Supervertaler terms** in the list and tick **Enable plugin**.
-2. **Translation.** **Options → Default resources → MT settings**: tick **Supervertaler** and answer **Yes** to all languages. Every new project then uses it. For a project you already have, choose it in **Project home → Settings → MT settings** instead.
+2. **Translation.** memoQ keeps its machine translation settings in *profiles*, and Supervertaler is switched on inside one:
+   1. Go to **Options → Default resources** and click the **MT settings** icon, the chip marked "MT".
+   2. Select the profile you already use, for Google Translate for example. If the list is empty, or you want a separate profile, click **Create new** and give it a name, such as *Supervertaler*.
+   3. With the profile selected, click **Edit**.
+   4. On the **Services** tab, tick the box in front of **Supervertaler**, then click the gear icon at the right of its row. Choose a provider and model and enter your API key – see [Getting started](/memoq/getting-started/).
+   5. On the **Settings** tab, choose where memoQ uses it. We recommend the settings below.
+   6. Click **OK**, then tick the profile in the list. If memoQ asks whether to use it for all languages, answer **Yes**.
+
+   Every new project then uses the profile. For a project you already have, tick it in **Project home → Settings → MT settings** instead.
+
+The recommended choices on the **Settings** tab, which you can change to suit the way you work:
+
+| | |
+|---|---|
+| **Pre-translation** | Supervertaler |
+| **Translation results** | Always |
+| **MatchPatch** | Supervertaler |
+| **Send best fuzzy TM match to** | Supervertaler |
+| **Self-learning MT** | Supervertaler |
 
 Then [Getting started](/memoq/getting-started/) takes you through choosing a provider and a first translation.
 
