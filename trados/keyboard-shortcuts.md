@@ -85,6 +85,7 @@ The voice commands *add term* and *add project term* work whichever keys you use
 | Shortcut (Windows) | Shortcut (Mac) | Action |
 |---------------------|----------------|--------|
 | `Alt+Q` | `Option+Q` | Open QuickLauncher prompt menu |
+| `Alt+A` | `Option+A` | Bring the [Supervertaler Assistant](/trados/ai-assistant/) pane to the front, also when it is behind another tab such as Translation Results. Press it again to go back to the segment (from v18/19.20.218) |
 | `Alt+T` | `Option+T` | Translate the active segment (uses Batch Translate settings, incl. document + SuperMemory context from v18/19.20.149) |
 | `Ctrl+Alt+F` | `Control+Option+F` | [FuzzyFixer](/trados/fuzzyfixer/): repair the best fuzzy match for the active segment with AI (from v18/19.20.208) |
 | `Ctrl+Alt+P` | `Control+Option+P` | [Proofread active segment](/trados/ai-proofreader/#proofreading-one-segment-from-v181920209): have the AI check the segment you are in (from v18/19.20.209) |
