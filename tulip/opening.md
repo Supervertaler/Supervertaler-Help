@@ -3,7 +3,7 @@ title: "Opening a translation memory"
 description: "Which files Supervertaler Tulip opens, what the window shows, and what happens with very large, damaged or locked files."
 ---
 
-Tulip opens two kinds of translation memory and two kinds of bilingual file:
+Tulip opens two kinds of translation memory and three kinds of bilingual file:
 
 | File | What you can do |
 | --- | --- |
@@ -11,8 +11,9 @@ Tulip opens two kinds of translation memory and two kinds of bilingual file:
 | Trados Studio translation memory (`.sdltm`) | Look and filter. It is opened read-only and is never changed |
 | Trados Studio bilingual file (`.sdlxliff`) | Look and filter. It is opened read-only and is never changed |
 | Phrase bilingual file (`.mxliff`) | Look and filter. It is opened read-only and is never changed |
+| memoQ bilingual file (`.mqxlz`, `.mqxliff`) | Look and filter. It is opened read-only and is never changed |
 
-Trados Studio does not need to be installed to open a `.sdltm` or `.sdlxliff` file.
+Trados Studio does not need to be installed to open a `.sdltm` or `.sdlxliff` file, and memoQ does not need to be installed to open a memoQ file.
 
 ### Trados bilingual files
 
@@ -33,7 +34,17 @@ A Phrase file (`.mxliff`, from Phrase TMS, formerly Memsource) is shown one segm
 - Tags are shown the way Phrase's own editor writes them, such as `{1}` and `{b>bold<b}`, not as Tulip's small markers.
 - The suggestions stored with a segment (matches from a memory or from machine translation) are not shown.
 - Each segment's status is shown in a column of its own – see *The Status column* below.
-- Other bilingual files, such as those of memoQ, cannot be opened yet. Tulip says so if you try.
+
+### memoQ files
+
+A memoQ bilingual file (`.mqxlz`, or the `.mqxliff` inside one) is shown one segment to a row, so a row's number is the segment's number in memoQ, with the date and user of the last change. memoQ does not record who created a segment. It can be filtered like a translation memory.
+
+- Tags are shown as small markers, as for a Trados file.
+- Text deleted by a tracked change is left out, so a row reads as the text now stands.
+- Comments, the stored match and the older versions of a segment are not shown.
+- Each segment's status is shown in a column of its own – see *The Status column* below.
+
+Other kinds of XLIFF file (not from Trados, Phrase or memoQ) cannot be opened yet. Tulip says so if you try.
 
 ### The Status column
 
@@ -51,15 +62,18 @@ For a Trados file the status is in the words Studio's own editor uses:
 
 For a Phrase file the status is **Confirmed** or **Not confirmed**.
 
+For a memoQ file the status is in the words of memoQ's own editor: **Not started**, **Edited**, **Pre-translated**, **Machine translated**, **Confirmed**, **Reviewer 1 confirmed**, **Reviewer 2 confirmed** or **Rejected**.
+
 The second line is there only when the file records something for the segment:
 
 | Shown | Meaning |
 | --- | --- |
 | `TM 85%` | from a translation memory, with the match percentage |
+| `94%`, `101%` | the match rate memoQ stored; `101%` is a context match (memoQ) |
 | `CM` | a context match (Trados) |
 | `PM` | a perfect match (Trados) |
 | `MT` | machine translation |
-| `AP` | auto-propagated from another segment (Trados) |
+| `AP` | auto-propagated from another segment (Trados, memoQ) |
 | `NT` | non-translatable (Phrase) |
 | `locked` | the segment is locked |
 

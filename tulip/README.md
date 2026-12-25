@@ -3,7 +3,7 @@ title: "Supervertaler Tulip"
 description: "A small Windows program for looking around in translation memories: double-click a TMX file or a Trados translation memory and see it at once."
 ---
 
-Supervertaler Tulip is a small Windows program with one job: double-click a translation memory and look around in it at once. It opens TMX files, Trados Studio translation memories (`.sdltm`), and the bilingual files of Trados Studio (`.sdlxliff`) and Phrase (`.mxliff`), filters them on text, users and dates, and lets you correct a TMX in place.
+Supervertaler Tulip is a small Windows program with one job: double-click a translation memory and look around in it at once. It opens TMX files, Trados Studio translation memories (`.sdltm`), and the bilingual files of Trados Studio (`.sdlxliff`), Phrase (`.mxliff`) and memoQ (`.mqxlz`, `.mqxliff`), filters them on text, users and dates, and lets you correct a TMX in place.
 
 ![Tulip with a translation memory of 162,047 units open: English source and Dutch target side by side, a filter box above each column, and the lists and date boxes at the top](/.gitbook/assets/Supervertaler-Tulip.png)
 
@@ -17,7 +17,7 @@ Tulip cannot be downloaded yet. It is being built and tested now, and these page
 
 **Opens at once, whatever the size.** The first rows are on screen straight away, and the rest of the file loads behind them while you scroll. A file of a million units loads in 5 to 20 seconds and uses about 80 MB of memory. See [Opening a translation memory](/tulip/opening/).
 
-**Shows what is in a Trados package.** Right-click a package and see its exact languages, its translation memories, its termbases and its files on one screen, without opening it in Trados. See [Looking inside a Trados package](/tulip/packages/).
+**Shows what is in a Trados package.** Right-click a package and see its exact languages, its translation memories, its termbases and its files on one screen, without opening it in Trados. Double-click a file to see its source and target text, or the document itself as it looks in Word. See [Looking inside a Trados package](/tulip/packages/).
 
 **Filters without typing.** Lists and date boxes under the filter box narrow the rows down: text in the source, the target or both, who changed or created a unit, and when. The same can be typed as short keywords. See [Filtering](/tulip/filtering/).
 
