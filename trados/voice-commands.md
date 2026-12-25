@@ -98,6 +98,7 @@ Everything works out of the box – no configuration needed. Most commands also 
 | "add project term" | "project term" | Quick-add the selection to the project termbase (Ctrl+Shift+Up) |
 | "translate" | "translate segment" | AI-translate the active segment |
 | "concordance" | "search memory" | Concordance search on the selection (F3) |
+| "assistant" | "show assistant" | Bring the [Supervertaler Assistant](/trados/ai-assistant/) to the front; say it again to go back to the segment (Alt+A) *(from v18/19.20.218)* |
 | "super search" | | [SuperSearch](/trados/supersearch/) the selection across the project's files (Alt+S). Say it naturally as "SuperSearch"; the voice model hears it as two words *(from v18/19.20.198)* |
 | "web search" | "search the web" | Open the selection in your enabled SuperSearch web resources (Alt+W) *(from v18/19.20.198)* |
 | "zoom in" | "bigger font" | Increase the editor font size (see setup below) |
