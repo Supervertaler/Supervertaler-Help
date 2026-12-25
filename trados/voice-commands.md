@@ -226,7 +226,7 @@ Click ⚙ in the SuperVoice pane, or right-click the 🎤 button in the TermLens
 * Edit spoken phrases and add aliases
 * Add your own commands, mapped to either:
   * a **keystroke** chord sent to Studio (e.g. `ctrl+enter`, `alt+shift+t`, `f3`) – any Studio or Supervertaler shortcut works
-  * an **internal** plugin action: `insert_term_1`…`insert_term_9`, `term_picker`, `termlens_popup`, `navigate_next`, `navigate_previous`, `stop_listening`, `select_phrase`, `select_source_phrase`, `delete_selection`, `number_words`, `number_source_words`, `dictate_on`, `dictate_off`
+  * an **internal** plugin action: `insert_term_1`…`insert_term_9`, `term_picker`, `termlens_popup`, `quick_add_term`, `quick_add_project_term`, `show_assistant`, `navigate_next`, `navigate_previous`, `stop_listening`, `select_phrase`, `select_source_phrase`, `delete_selection`, `number_words`, `number_source_words`, `dictate_on`, `dictate_off`
 
 A phrase containing `{phrase}` – as in `select {phrase}` – takes the words you say after it as its argument, rather than matching exactly. Only `select_phrase` and `select_source_phrase` use this.
 

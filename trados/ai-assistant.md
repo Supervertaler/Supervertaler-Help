@@ -12,6 +12,16 @@ The Supervertaler Assistant lives in its own dockable panel. To open it, go to *
 
 You can dock the panel on the right side, bottom, or as a floating window. Trados remembers the panel position between sessions.
 
+### Going there and back with Alt+A (from v18/19.20.218)
+
+Press **Alt+A** in the Editor to bring the panel to the front, also when it is behind another tab, such as Translation Results, or tucked away at the side. It opens on the tab you used last; on the **Chat** tab the cursor goes straight to the message box.
+
+Press **Alt+A** again to go back to the segment. If the Assistant had covered another panel, that one comes back too.
+
+With [voice commands](/trados/voice-commands/) on, say **"assistant"** to do the same. To use another key, go to **File → Options → Keyboard Shortcuts** and look for **Show Supervertaler Assistant**.
+
+Trados Studio itself brings Translation Results to the front when it looks up a segment, so the Assistant may be covered again when you move to the next one.
+
 ## Chat
 
 Type a message in the input field at the bottom and press **Enter** to send. The AI will consider your current source text, target text, matched terminology from your termbases, and TM fuzzy matches when responding.
