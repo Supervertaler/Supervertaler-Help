@@ -27,6 +27,8 @@ The right-click entries are added by the installer – see [Installation](/tulip
 
 At the top: the project's name, what kind of package it is (*Project package* or *Return package*) and where the package is, with **Unpack to a folder** and **Help** at the right. Under that, four boxes, always the same four in the same order, in the order the questions usually come. Each box has its title, how many things are in it, and a hint such as *Double-click one to look inside*. A box with nothing in it stays and says so, for example *There are no termbases in this package.*
 
+![The overview of an invented Trados package: the project's name and path at the top, then four outlined boxes for the languages, the translation memories, the termbases and the files](/.gitbook/assets/Tulip-package-overview.png)
+
 **The languages**, in large text, each with its name and its exact code: *English (United Kingdom) – en-GB*, *Dutch (Netherlands) – nl-NL*. A package for several target languages lists them all, with their number. With more than eight, they are written one after the other in normal text, so that the rest of the overview still fits on the screen.
 
 **The translation memories**, by file name. Beside each one:
