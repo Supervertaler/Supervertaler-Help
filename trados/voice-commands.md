@@ -71,6 +71,8 @@ If neither the SuperVoice pane nor the TermLens panel is open, a small floating 
 Say **"what can I say"** and one large window shows every command you have switched on, in two columns, in your own words where you renamed them. The cursor stays in the segment, so you can read a command and say it straight away: the window then closes by itself. "Escape", the Escape key or a click closes it too. The **?** button in the SuperVoice pane opens the same window, also when SuperVoice is off *(from v18/19.20.218)*.
 :::
 
+<figure><img src="/.gitbook/assets/Supervertaler-for-Trados_SuperVoice-what-can-i-say.jpg" alt="The What can I say? window over the Trados Studio editor: voice commands in two columns, each phrase beside what it does"><figcaption>"What can I say?" – your voice commands at a glance</figcaption></figure>
+
 Everything works out of the box – no configuration needed. Most commands also respond to an alias, so you can use whichever phrasing comes naturally:
 
 | Say | Or | Action |
