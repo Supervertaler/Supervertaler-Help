@@ -97,6 +97,7 @@ Everything works out of the box – no configuration needed. Most commands also 
 | "add term" | "new term" | Quick-add the selection to your write termbases (Ctrl+Shift+Down) |
 | "add project term" | "project term" | Quick-add the selection to the project termbase (Ctrl+Shift+Up) |
 | "translate" | "translate segment" | AI-translate the active segment |
+| "repair match" | "fix match" | [FuzzyFixer](/trados/fuzzyfixer/): repair the best fuzzy TM match for the active segment with AI (Ctrl+Alt+F) *(from v18/19.20.208)* |
 | "concordance" | "search memory" | Concordance search on the selection (F3) |
 | "super search" | | [SuperSearch](/trados/supersearch/) the selection across the project's files (Alt+S). Say it naturally as "SuperSearch"; the voice model hears it as two words *(from v18/19.20.198)* |
 | "web search" | "search the web" | Open the selection in your enabled SuperSearch web resources (Alt+W) *(from v18/19.20.198)* |
