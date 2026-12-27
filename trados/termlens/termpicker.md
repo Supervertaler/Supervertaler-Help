@@ -62,7 +62,7 @@ TermPicker is designed for fast keyboard use, and the keys are identical in the 
 | **I**         | Show the term's details – definition, domain, notes, URL, synonyms |
 | **E**         | Open the term editor for the selected term                      |
 | **Enter**     | Insert the selected term                                        |
-| **Escape**    | Close the popup without inserting; in the pane, go back to the segment |
+| **Escape**    | Close the popup without inserting; in the pane, go back to the segment (from v18/19.20.218) |
 
 Navigation wraps around: pressing **Down** on the last row jumps to the first, and **Up** on the first jumps to the last.
 

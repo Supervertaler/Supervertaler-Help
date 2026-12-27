@@ -41,7 +41,7 @@ The same applies to any other Supervertaler shortcut that appears dead: search *
 | `Ctrl+Alt+N` | `Control+Option+N` | Quick-add non-translatable term |
 | `Alt+L` | `Option+L` | Toggle the floating **TermLens popup** (open / close). *From v18/19.20.211* a Ctrl tap can do this too: see [TermLens popup key](/trados/settings/termlens/#termlens-popup-key) |
 | `Alt+P` | `Option+P` | Open **TermPicker** (list-based) – or focus the TermPicker pane when it is docked |
-| `Esc` | `Esc` | In the TermPicker pane: go back to the segment |
+| `Esc` | `Esc` | In the TermPicker pane: go back to the segment (from v18/19.20.218) |
 | `Alt+1` ... `Alt+9` | `Option+1` ... `Option+9` | Insert term 1–9 by badge number |
 
 ### New quick-add shortcuts in 217

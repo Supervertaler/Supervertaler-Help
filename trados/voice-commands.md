@@ -67,8 +67,8 @@ If neither the SuperVoice pane nor the TermLens panel is open, a small floating 
 
 ### Commands
 
-:::tip[What can I say?]
-Say **"what can I say"** and one large window shows every command you have switched on, in two columns, in your own words where you renamed them. The cursor stays in the segment, so you can read a command and say it straight away: the window then closes by itself. "Escape", the Escape key or a click closes it too. The **?** button in the SuperVoice pane opens the same window, also when SuperVoice is off *(from v18/19.20.218)*.
+:::tip[What can I say? (from v18/19.20.218)]
+Say **"what can I say"** and one large window shows every command you have switched on, in two columns, in your own words where you renamed them. The cursor stays in the segment, so you can read a command and say it straight away: the window then closes by itself. "Escape", the Escape key or a click closes it too. The **?** button in the SuperVoice pane opens the same window, also when SuperVoice is off.
 :::
 
 <figure><img src="/.gitbook/assets/Supervertaler-for-Trados_SuperVoice-what-can-i-say.jpg" alt="The What can I say? window over the Trados Studio editor: voice commands in two columns, each phrase beside what it does"><figcaption>"What can I say?" – your voice commands at a glance</figcaption></figure>
@@ -234,7 +234,7 @@ Click ⚙ in the SuperVoice pane, or right-click the 🎤 button in the TermLens
 * Edit spoken phrases and add aliases
 * Add your own commands, mapped to either:
   * a **keystroke** chord sent to Studio (e.g. `ctrl+enter`, `alt+shift+t`, `f3`) – any Studio or Supervertaler shortcut works
-  * an **internal** plugin action: `insert_term_1`…`insert_term_9`, `term_picker`, `termlens_popup`, `quick_add_term`, `quick_add_project_term`, `show_assistant`, `show_commands`, `navigate_next`, `navigate_previous`, `stop_listening`, `select_phrase`, `select_source_phrase`, `delete_selection`, `number_words`, `number_source_words`, `dictate_on`, `dictate_off`
+  * an **internal** plugin action: `insert_term_1`…`insert_term_9`, `term_picker`, `termlens_popup`, `quick_add_term`, `quick_add_project_term`, `show_assistant`, `show_commands`, `navigate_next`, `navigate_previous`, `stop_listening`, `select_phrase`, `select_source_phrase`, `delete_selection`, `number_words`, `number_source_words`, `dictate_on`, `dictate_off` (`show_assistant` and `show_commands` from v18/19.20.218)
 
 A phrase containing `{phrase}` – as in `select {phrase}` – takes the words you say after it as its argument, rather than matching exactly. Only `select_phrase` and `select_source_phrase` use this.
 
@@ -268,7 +268,7 @@ Default commands added in plugin updates are **merged into your saved set automa
 ### Troubleshooting
 
 * **"Voice commands could not start"** – check that a microphone is available in Windows sound settings, and that the first-run download completed (an interrupted download can be retried by simply starting SuperVoice again).
-* **You forgot a command** – say **"what can I say"**.
+* **You forgot a command** – say **"what can I say"** *(from v18/19.20.218)*.
 * **A command isn't recognised** – speak the phrase on its own, at normal pace. If a phrase never triggers, give it a more distinctive alias in SuperVoice settings.
 * **A word won't select** – look at the pane: it says why. If it says the word cannot be heard, say **"numbers"** and its number.
 * **Corrupt model** – delete the `trados/voice/models` folder in your Supervertaler data folder; the next activation re-downloads it.
