@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-12-27
+
+- **Dictate, pause, done (Trados 218).** *SuperVoice* now opens its dictation part with the simplest way: say "dictate", say your text and pause. Setting that up with Wispr Flow takes one tick. Ending a dictation with "stop now" and the ZZEND marker moved to a section of its own, for other dictation tools. The page also covers "delete" on its own and choosing an internal action from the menu.
+
 ## 2026-12-24
 
 - **Switching on translation in memoQ, step by step.** *Installation* (memoQ) said to tick Supervertaler under **Options → Default resources → MT settings**, but that list holds memoQ's MT profiles. It now explains how to select or create a profile, tick Supervertaler on its **Services** tab and open its settings with the gear icon, and gives the recommended **Settings** tab choices. *Getting started*, *The Supervertaler editor* and *AI assistants* describe the same route.

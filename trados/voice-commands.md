@@ -2,11 +2,11 @@
 title: "SuperVoice"
 ---
 
-**SuperVoice** is voice control for Trados Studio. It does three things, and they are one feature:
+**SuperVoice** lets you translate in Trados Studio by voice, without touching the keyboard. You choose words by saying them or their number, dictate over them, pause, and confirm. It does three things, and they are one feature:
 
 * **Commands** – "confirm", "next segment", "term three", "add term": drive Studio without touching the keyboard.
 * **Selecting words** in the target or the source – by saying them, or by saying their **number** – so you can delete, replace, look up or add to a termbase whatever you just chose.
-* **Handing the microphone to your dictation tool and back** – "dictate" … "stop now".
+* **Handing the microphone to your dictation tool and back** – say "dictate", say your text, and pause. See [Dictating](#dictating).
 
 What SuperVoice does *not* do is write your translation. That is what a dictation tool is for – [Wispr Flow](https://wisprflow.ai/), Dragon, Windows Voice Access – and SuperVoice is built to work alongside one: it selects, deletes, undoes, hands over, takes back, and gets out of the way.
 
@@ -92,10 +92,10 @@ Everything works out of the box – no configuration needed. Most commands also 
 | "select source …" | "source select …" | **Beta, off by default.** Select those words in the **source** segment |
 | "numbers" | "show numbers", "number words" | Number the words of the target, then say **"select 12"** or **"select 12 to 14"** – see [Select by number](#select-by-number) |
 | "source numbers" | "number source words" | The same for the **source** segment |
-| "delete that" | "delete this", "remove that" | Delete whatever is selected in the target |
+| "delete that" | "delete", "delete this", "remove that" | Delete whatever is selected in the target. "Delete" on its own works *(from v18/19.20.218)*, but only when it is all you say |
 | "undo that" | "scratch that", "undo" | Undo the last change (Ctrl+Z) |
-| "dictate" | "start dictating" | Hand over to your dictation tool (**off by default** – see [Handing over](#handing-over-to-your-dictation-tool)) |
-| "stop now" | "stop dictating" | Take dictation back (**off by default**) |
+| "dictate" | "start dictating" | Start your dictation tool. With Wispr Flow, just pause when you are done (**off by default** – see [Dictating](#dictating)) |
+| "stop now" | "stop dictating" | End the dictation yourself, for other dictation tools (**off by default**) |
 | "term one" … "term nine" | | Insert TermLens match 1–9 (with [capitalisation adaptation](/trados/termlens/#automatic-capitalisation)) |
 | "match one" … "match nine" | | Apply Translation Results match 1–9 (Ctrl+1–9) |
 | "term picker" | "pick term" | Open [TermPicker](/trados/termlens/termpicker/) |
@@ -179,43 +179,45 @@ The popup also opens **by itself** when a selection fails because the word is no
 
 Two layouts, switched from the link in the popup's own corner and remembered: **sentence** (the segment as continuous text, numbers as footnotes – the default) and **chips** (number then word, on a grid). The popup never takes focus, so the caret stays in the editor. The number words are only in the recogniser's vocabulary while it is open. Words are numbered past 99, but only 1–99 can be said.
 
-### Handing over to your dictation tool
+### Dictating
 
-Two commands: **"dictate"** starts your dictation tool and stands aside while you talk; **"stop now"** takes it back. They are separate on purpose – saying either one twice is harmless, whereas a single toggle would silently start dictation when you meant to stop it. Both ship **switched off**, because they drive a tool most installations do not have – switch them on in SuperVoice settings once you have done the setup below.
+Say **"dictate"**, say your text, and **pause**. About three seconds after you stop talking, the dictation ends by itself, your text appears in the segment, and SuperVoice listens for commands again. There is nothing to press and nothing else to say.
 
-While dictation is running, SuperVoice ignores every command except the way back out (and "stop listening", which always works). This is the part a general-purpose macro tool cannot do: because it was *your command* that started the dictation, SuperVoice knows you are in it, and a translation containing the word "confirm" cannot fire a command into your document mid-sentence.
+This works with [Wispr Flow](https://wisprflow.ai/) *(from v18/19.20.218)*. With other dictation tools, you end the dictation by saying **"stop now"**: see [Ending a dictation with "stop now"](#ending-a-dictation-with-stop-now).
 
-:::tip
-Dictating into Studio *without* saying "dictate" first works too – but then every command is live while you talk, and prose containing "select" or "confirm" will do exactly that. If you are about to dictate at length, say "dictate" first.
-:::
+A correction from start to finish:
 
-#### Setup, with Wispr Flow as the example
+1. **"select the duty cycle"** – the words are highlighted in the target. Or say **"numbers"** and then **"select 7 to 8"**.
+2. **"dictate"** – Wispr Flow starts listening.
+3. *"the duty factor"* – say the new text, then pause. It replaces the selected words.
+4. **"confirm"** – the segment is confirmed, and you move on to the next.
 
-Everything here works with any dictation tool. [Wispr Flow](https://wisprflow.ai/) is the one the feature was built and tested against, so it is used for the worked example, but Dragon, Windows Voice Access and the rest follow the same three steps.
+If the text comes out wrong, **"undo that"** puts the old words back.
 
-**1. Give the dictation tool a hands-free shortcut.** The "dictate" command is shipped expecting **Ctrl+Win+Space**, which is one of Wispr Flow's own hands-free defaults, so there is usually nothing to change. Push-to-talk will not do – it needs a key held down, and the point here is not to touch the keyboard.
+#### Setting it up with Wispr Flow
 
-**2. Teach it to write a marker for your stop phrase.** When you say "stop now", the dictation tool is still listening, so the word lands in your text. Rather than trying to guess and delete it, have the tool write a fixed marker instead:
+1. In Wispr Flow, check that the hands-free shortcut is **Ctrl+Win+Space**. That is one of its defaults, so there is usually nothing to change. A push-to-talk shortcut will not do, because it has to be held down.
+2. Click ⚙ in the SuperVoice pane, tick **dictate**, and click **Save**.
 
-* In Wispr Flow, open **Dictionary** and add an entry mapping **stop now** to **ZZEND**.
+If you use a different shortcut in Wispr Flow, change it in the **Keys or internal action** column too: the shortcut is the part after `dictate_on:`.
 
-SuperVoice waits for `ZZEND` to appear and removes it, along with the space before it. A marker is used rather than an empty replacement for two reasons: most tools will not map a phrase to nothing, and a marker is far more reliable – spoken, your stop word arrives formatted, capitalised and punctuated (`. Stop now.`), and every one of those variants collapses into one fixed string.
+#### Good to know
 
-**3. Switch both commands on.** Click ⚙ in the SuperVoice pane → tick **dictate** and **stop now**.
+* **You can think for a moment.** A short pause between sentences does not end the dictation, only about three seconds of silence.
+* **If you say nothing at all**, the dictation ends after about 20 seconds.
+* **Commands wait while you dictate.** A translation with the word "confirm" in it cannot confirm the segment. Only "stop now" and "stop listening" still work.
+* **If Wispr Flow stops by itself**, or you stop it with its own shortcut, SuperVoice notices and listens for commands again.
+* **For a long dictation, say "dictate" first** rather than starting your dictation tool yourself. Otherwise SuperVoice does not know that you are dictating, and a "select" or "confirm" in your text is carried out as a command.
 
-If your tool uses a different shortcut, or a different marker, edit the command's action rather than any settings screen: it reads `dictate_on:ctrl+win+space:ZZEND` on the start command and `dictate_off:ctrl+win+space:ZZEND` on the stop command – trigger first, marker second. `middleclick` is accepted as a trigger for a tool that listens for a middle click.
+#### Ending a dictation with "stop now"
 
-### Putting it together
+You need this with Dragon, Windows Voice Access and other dictation tools, where SuperVoice cannot tell that you have paused. With Wispr Flow it is optional, for when you do not want to wait for the pause.
 
-A correction, hands-free, start to finish:
+Your dictation tool is still listening when you say "stop now", so it would type those words into your text. To prevent that, have it write a marker instead, which SuperVoice then removes:
 
-1. **"select the duty cycle"** – the words highlight in the target (or **"numbers"** … **"select 7 to 8"** if the model cannot hear them)
-2. **"dictate"** – your dictation tool starts listening
-3. *"the duty factor"* – it types over the selection
-4. **"stop now"** – it stops, the marker is cleaned up
-5. **"confirm"** – segment confirmed, on to the next
-
-If step 3 comes out wrong, **"undo that"** puts it back.
+1. In your dictation tool, set the words **stop now** to be written as **ZZEND**. In Wispr Flow you do this under **Dictionary**.
+2. In the SuperVoice settings, tick **stop now** as well as **dictate**.
+3. If your tool uses another shortcut than Ctrl+Win+Space, change it in both commands. They read `dictate_on:ctrl+win+space:ZZEND` and `dictate_off:ctrl+win+space:ZZEND`: first the shortcut, then the marker. For a tool that listens for a middle click, use `middleclick` as the shortcut.
 
 ### Safety and privacy
 
@@ -234,7 +236,7 @@ Click ⚙ in the SuperVoice pane, or right-click the 🎤 button in the TermLens
 * Edit spoken phrases and add aliases
 * Add your own commands, mapped to either:
   * a **keystroke** chord sent to Studio (e.g. `ctrl+enter`, `alt+shift+t`, `f3`) – any Studio or Supervertaler shortcut works
-  * an **internal** plugin action: `insert_term_1`…`insert_term_9`, `term_picker`, `termlens_popup`, `quick_add_term`, `quick_add_project_term`, `show_assistant`, `show_commands`, `navigate_next`, `navigate_previous`, `stop_listening`, `select_phrase`, `select_source_phrase`, `delete_selection`, `number_words`, `number_source_words`, `dictate_on`, `dictate_off` (`show_assistant` and `show_commands` from v18/19.20.218)
+  * an **internal** Supervertaler action. Click **Choose one for the selected row…** at the top of the window and pick it from the menu *(from v18/19.20.218)*. In earlier versions, type its name: `insert_term_1` … `insert_term_9`, `term_picker`, `termlens_popup`, `quick_add_term`, `quick_add_project_term`, `navigate_next`, `navigate_previous`, `stop_listening`, `select_phrase`, `select_source_phrase`, `delete_selection`, `number_words`, `number_source_words`, `dictate_on` or `dictate_off`.
 
 A phrase containing `{phrase}` – as in `select {phrase}` – takes the words you say after it as its argument, rather than matching exactly. Only `select_phrase` and `select_source_phrase` use this.
 
@@ -260,7 +262,7 @@ Default commands added in plugin updates are **merged into your saved set automa
 
 ### Limitations
 
-* **The stop phrase must be distinct from your prose.** It is a word your dictation tool is listening for, so choosing a word you dictate often will bite you.
+* **If you use "stop now", keep it distinct from your prose.** Your dictation tool is listening for those words, so do not replace them with something you dictate often.
 * **A word buried in an earlier word, at the very end of a segment, cannot be selected by saying it.** There is nothing after it to tell the two apart. Say two words, or its number.
 * **Selection follows the active segment.** Move to another segment and the vocabulary – and the number popup – change with it.
 * **A word the recogniser has never seen cannot be selected by saying it.** Say its number.
