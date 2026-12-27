@@ -67,6 +67,10 @@ If neither the SuperVoice pane nor the TermLens panel is open, a small floating 
 
 ### Commands
 
+:::tip[What can I say?]
+Say **"what can I say"** and one large window shows every command you have switched on, in two columns, in your own words where you renamed them. The cursor stays in the segment, so you can read a command and say it straight away: the window then closes by itself. "Escape", the Escape key or a click closes it too. The **?** button in the SuperVoice pane opens the same window, also when SuperVoice is off *(from v18/19.20.218)*.
+:::
+
 Everything works out of the box – no configuration needed. Most commands also respond to an alias, so you can use whichever phrasing comes naturally:
 
 | Say | Or | Action |
@@ -105,6 +109,7 @@ Everything works out of the box – no configuration needed. Most commands also 
 | "zoom in" | "bigger font" | Increase the editor font size (see setup below) |
 | "zoom out" | "smaller font" | Decrease the editor font size (see setup below) |
 | "escape" | "close window" | Close the focused popup or dialog (and the number popup) |
+| "what can I say" | "show commands" | Show everything you can say, on one large window *(from v18/19.20.218)* |
 | "stop listening" | "voice off" | Turn SuperVoice off |
 
 #### One-time setup for "zoom in" / "zoom out"
@@ -219,7 +224,7 @@ If step 3 comes out wrong, **"undo that"** puts it back.
 
 ### Customising commands
 
-Click ⚙ in the SuperVoice pane, or right-click the 🎤 button in the TermLens header, to open the **SuperVoice settings** dialog (also reachable via the **?** in its title bar and **F1** for this help page):
+Click ⚙ in the SuperVoice pane, or right-click the 🎤 button in the TermLens header, to open the **SuperVoice settings** dialog (its own **?** in the title bar and **F1** open this help page):
 
 <figure><img src="/.gitbook/assets/Supervertaler-for-Trados_Voice-command-settings.png" alt="The SuperVoice settings dialog with the full command grid"><figcaption>SuperVoice settings – every phrase, alias and action is editable</figcaption></figure>
 
@@ -227,7 +232,7 @@ Click ⚙ in the SuperVoice pane, or right-click the 🎤 button in the TermLens
 * Edit spoken phrases and add aliases
 * Add your own commands, mapped to either:
   * a **keystroke** chord sent to Studio (e.g. `ctrl+enter`, `alt+shift+t`, `f3`) – any Studio or Supervertaler shortcut works
-  * an **internal** plugin action: `insert_term_1`…`insert_term_9`, `term_picker`, `termlens_popup`, `quick_add_term`, `quick_add_project_term`, `show_assistant`, `navigate_next`, `navigate_previous`, `stop_listening`, `select_phrase`, `select_source_phrase`, `delete_selection`, `number_words`, `number_source_words`, `dictate_on`, `dictate_off`
+  * an **internal** plugin action: `insert_term_1`…`insert_term_9`, `term_picker`, `termlens_popup`, `quick_add_term`, `quick_add_project_term`, `show_assistant`, `show_commands`, `navigate_next`, `navigate_previous`, `stop_listening`, `select_phrase`, `select_source_phrase`, `delete_selection`, `number_words`, `number_source_words`, `dictate_on`, `dictate_off`
 
 A phrase containing `{phrase}` – as in `select {phrase}` – takes the words you say after it as its argument, rather than matching exactly. Only `select_phrase` and `select_source_phrase` use this.
 
@@ -261,6 +266,7 @@ Default commands added in plugin updates are **merged into your saved set automa
 ### Troubleshooting
 
 * **"Voice commands could not start"** – check that a microphone is available in Windows sound settings, and that the first-run download completed (an interrupted download can be retried by simply starting SuperVoice again).
+* **You forgot a command** – say **"what can I say"**.
 * **A command isn't recognised** – speak the phrase on its own, at normal pace. If a phrase never triggers, give it a more distinctive alias in SuperVoice settings.
 * **A word won't select** – look at the pane: it says why. If it says the word cannot be heard, say **"numbers"** and its number.
 * **Corrupt model** – delete the `trados/voice/models` folder in your Supervertaler data folder; the next activation re-downloads it.
