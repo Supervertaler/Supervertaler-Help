@@ -34,7 +34,7 @@ A 99% match that differs from your segment only in its numbers counts as a fuzzy
 - The same as **Translate active segment** (Alt+T): your translation prompt, the termbase terms that occur in the segment, and your [memory bank](/trados/ai-assistant/super-memory/).
 - The **three segments before and the three after** your segment, each with its current translation if it has one, so that the repaired words agree with the sentences beside them.
 
-FuzzyFixer **never sends the whole document**, whatever **Include full document content in AI context** says on the Batch Operations tab. That keeps a repair small and cheap.
+FuzzyFixer **never sends the whole document**, whatever **Include full document content in AI context** says on the Batch tab. That keeps a repair small and cheap.
 
 ### With Track Changes on
 

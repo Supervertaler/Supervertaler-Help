@@ -2,18 +2,18 @@
 title: "Batch Translate"
 ---
 
-Batch Translate lets you translate multiple segments at once using AI. It is located in the **Supervertaler Assistant** panel, on the **Batch Operations** tab.
+Batch Translate lets you translate multiple segments at once using AI. It is located in the **Supervertaler Assistant** panel, on the **Batch** tab.
 
 :::note
-The Batch Operations tab also supports **Proofread** mode for AI-powered quality checking. See [AI Proofreader](/trados/ai-proofreader/) for details.
+The Batch tab also supports **Proofread** mode for AI-powered quality checking. See [AI Proofreader](/trados/ai-proofreader/) for details.
 :::
 
-<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-Batch-Operations.png" alt="The Batch Operations tab in Translate mode, with tick boxes for what the AI is sent, the scope, the prompt, the provider and the Translate button"><figcaption>The Batch Operations tab in Translate mode</figcaption></figure>
+<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-Batch-Operations.png" alt="The Batch tab in Translate mode, with tick boxes for what the AI is sent, the scope, the prompt, the provider and the Translate button"><figcaption>The Batch tab in Translate mode</figcaption></figure>
 
 ### Starting a Batch Translation
 
 1. Open the **Supervertaler Assistant** panel (View > Supervertaler Assistant)
-2. Switch to the **Batch Translate** tab
+2. Switch to the **Batch** tab
 3. Choose a **scope** from the dropdown
 4. Choose a **prompt** from the prompt selector
 5. Click **Translate**
@@ -83,7 +83,7 @@ Nothing is changed for you: the list is there so you can look at those segments 
 * On a 105-segment test document, translated by Claude Opus 5.5 in batches of 10, the repeated passages that came out the same went from 12 of 22 without short-term memory to 20 of 22 with it, with every number correct.
 * It keeps **passages** consistent, not single **terms**. If one word can be translated two ways, the AI may still pick one in one batch and the other in the next. A [termbase](/trados/termlens/) entry is the way to fix a term.
 * Identical segments are a separate matter and are handled by [Repetitions get one translation](#repetitions-get-one-translation-from-v181920201) above.
-* A **larger batch size** helps as well, because segments in the same request see each other. Use the **Batch size** box on the Batch Operations tab, as far as your Trados Studio and your AI model allow; Trados Studio 2024 and 2022 take at most 10. Short-term memory is what keeps a document consistent when it does not fit in one request.
+* A **larger batch size** helps as well, because segments in the same request see each other. Use the **Batch size** box on the Batch tab, as far as your Trados Studio and your AI model allow; Trados Studio 2024 and 2022 take at most 10. Short-term memory is what keeps a document consistent when it does not fit in one request.
 * The earlier translations are extra text in the request, so a run with many repeated passages costs a little more. In the test above it was about 6,600 tokens over the whole run.
 
 ### Prompt Selection
@@ -129,7 +129,7 @@ While a run writes its translations, Trados Studio brings its own **Translation 
 * **Supervertaler leaves it alone during the run.** Before v18/19.20.208 it pulled its own pane back after every batch, so the two panes kept trading places for the whole run.
 * **The Supervertaler Assistant pane comes back once**, when the run has finished. The Batch Operations log keeps updating throughout.
 * **A run has a small progress window of its own**, titled **Supervertaler – Batch Translate**, at the bottom right of Studio's window. It shows the batch being translated and a progress bar, so you can follow the run while the pane is behind Translation Results.
-* **Its Stop button** does the same as **Stop** on the Batch Operations tab: the run stops at once. The batch being translated at that moment is dropped, and the segments already written to the document are kept.
+* **Its Stop button** does the same as **Stop** on the Batch tab: the run stops at once. The batch being translated at that moment is dropped, and the segments already written to the document are kept.
 * **The window closes by itself** when the run ends.
 * **The project is saved once**, at the end of the run.
 
@@ -154,7 +154,7 @@ Older installs may still have this on `Ctrl+T` – the default moved to `Alt+T` 
 #### How it works
 
 1. The active segment's source text is sent to the AI provider configured in AI Settings
-2. The selected prompt (from the Batch Translate tab) is applied, along with termbase terms
+2. The selected prompt (from the Batch tab) is applied, along with termbase terms
 3. The same document context and SuperMemory context as a batch run is included *(from v18/19.20.149 – earlier versions sent the segment on its own, which is why single segments used to translate noticeably worse than a batch)*
 4. The translation is written directly into the target cell
 5. Inline tags (bold, italic, field codes, etc.) are preserved in the translation
@@ -177,11 +177,11 @@ In short: a single segment now gets everything a batch run gets, minus the other
 
 Batch Translate uses several context sources from your [AI Settings](/trados/settings/ai-settings/) to improve translation quality:
 
-* **Document content** – when **Include full document content in AI context** is ticked on the [Batch Operations tab](/trados/batch-operations/#include-full-document-content-in-ai-context-from-v181920208) *(from v18/19.20.208; before, this was a tick box in AI Settings)*, all source segments are included in the system prompt so the AI can determine the document type (legal, medical, technical, etc.) and adapt its style accordingly. This is shared across all batches.
+* **Document content** – when **Include full document content in AI context** is ticked on the [Batch tab](/trados/batch-operations/#include-full-document-content-in-ai-context-from-v181920208) *(from v18/19.20.208; before, this was a tick box in AI Settings)*, all source segments are included in the system prompt so the AI can determine the document type (legal, medical, technical, etc.) and adapt its style accordingly. This is shared across all batches.
 * **Termbase terms** – terminology from enabled termbases is injected into the prompt, including term definitions and domains when that option is enabled.
 * **Custom prompts** – the selected prompt provides domain-specific translation instructions.
 * **SuperMemory** – when enabled, the active memory bank and `_shared`. From v18/19.20.208, `_shared` is also sent when the project has no bank of its own. From v18/19.20.198 a large bank is narrowed to the part the document needs, the first time you translate it, and the log says what was sent and names a file listing what was left out. See [SuperMemory – AI Integration](/trados/ai-assistant/super-memory/ai-integration/#a-large-bank-sends-only-what-each-document-needs).
-* **Translation memory matches** – Batch Translate searches the project's translation memories for each segment and sends the closest match, together with the source sentence it was made for, so the AI can see which words differ instead of assuming the wording fits. From v18/19.20.198 a match is offered as a reference to check, not as wording to follow: a memory can hold translations made for other documents, products or clients, and they can be wrong, even at 100%. The AI reuses a match only where it is correct for the segment, lets the termbase and the document take precedence, and translates from the source when in doubt. Matches at or above **Lowest TM match to send** in [AI Settings](/trados/settings/ai-settings/#lowest-tm-match-to-send) are sent, 70% by default. This works on empty segments too, not only ones Trados has pre-translated. **Send TM matches to the AI** on the Batch Operations tab turns it off for a job whose memory you do not trust, and **👁 Preview prompt** shows the matches – it shows the whole prompt exactly as it is sent, with its line breaks. *(From v18/19.20.190; in [Clipboard Mode](/trados/clipboard-mode/#translation-memory-matches) from v18/19.20.198.)* From v18/19.20.206, the matches also come from [EverTM](/trados/evertm/#ai-batch-translate), when it is in the project's TMs with **Lookup** ticked. A project TM's match of the same score wins. From v18/19.20.208 only memories that are switched on in the project are searched; see [Which translation memories are searched](#which-translation-memories-are-searched-from-v181920208) below. From v18/19.20.214 the same box also sends the matches in [Revise](/trados/revise/#adapting-fuzzy-matches-from-v181920214) and the [AI Proofreader](/trados/ai-proofreader/).
+* **Translation memory matches** – Batch Translate searches the project's translation memories for each segment and sends the closest match, together with the source sentence it was made for, so the AI can see which words differ instead of assuming the wording fits. From v18/19.20.198 a match is offered as a reference to check, not as wording to follow: a memory can hold translations made for other documents, products or clients, and they can be wrong, even at 100%. The AI reuses a match only where it is correct for the segment, lets the termbase and the document take precedence, and translates from the source when in doubt. Matches at or above **Lowest TM match to send** in [AI Settings](/trados/settings/ai-settings/#lowest-tm-match-to-send) are sent, 70% by default. This works on empty segments too, not only ones Trados has pre-translated. **Send TM matches to the AI** on the Batch tab turns it off for a job whose memory you do not trust, and **👁 Preview prompt** shows the matches – it shows the whole prompt exactly as it is sent, with its line breaks. *(From v18/19.20.190; in [Clipboard Mode](/trados/clipboard-mode/#translation-memory-matches) from v18/19.20.198.)* From v18/19.20.206, the matches also come from [EverTM](/trados/evertm/#ai-batch-translate), when it is in the project's TMs with **Lookup** ticked. A project TM's match of the same score wins. From v18/19.20.208 only memories that are switched on in the project are searched; see [Which translation memories are searched](#which-translation-memories-are-searched-from-v181920208) below. From v18/19.20.214 the same box also sends the matches in [Revise](/trados/revise/#adapting-fuzzy-matches-from-v181920214) and the [AI Proofreader](/trados/ai-proofreader/).
 * **Same sentence, different numbers** *(from v18/19.20.206)* – a match is called 100% only when the sentence stored in the memory is identical to your segment. Studio also scores a sentence as 100% when it differs only in its numbers – "claim 3" in the memory, "claim 7" in your segment – because it replaces the numbers itself. Such a match is now labelled **same sentence, different numbers** instead of 100%. Your segment's text is shown above the memory's, so the AI can compare them, and the AI is told to use your segment's numbers. Supervertaler does not change any number in the memory's translation itself; where [EverTM](/trados/evertm/#when-only-a-number-differs) has already put your segment's number into its translation, the match says so. An identical sentence in another TM wins over one with other numbers. With **Lowest TM match to send** at 100, these matches are not sent. The same goes for Translate active segment (Alt+T), and **👁 Preview prompt** shows it all.
 
 Surrounding segments are **not** included in Batch Translate – that is a Chat & QuickLauncher feature. See the [AI Settings](/trados/settings/ai-settings/) page for a full comparison table.

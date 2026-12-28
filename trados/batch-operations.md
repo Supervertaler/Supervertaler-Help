@@ -2,7 +2,9 @@
 title: "Batch Operations"
 ---
 
-The **Batch Operations** tab in the Supervertaler Assistant panel provides three AI-powered modes for processing multiple segments at once:
+The **Batch** tab in the Supervertaler Assistant panel provides three AI-powered modes for processing multiple segments at once. (Before v18/19.20.218, the tab was labelled **Batch Operations**.)
+
+The three modes are:
 
 | Mode | Description |
 |------|-------------|
@@ -10,9 +12,9 @@ The **Batch Operations** tab in the Supervertaler Assistant panel provides three
 | **[AI Proofreader](/trados/ai-proofreader/)** | Check translations for errors, inconsistencies, and style issues |
 | **[Revise](/trados/revise/)** *(from v18/19.20.213)* | Make a change you describe to existing translations, such as *vous* to *tu*, as proposals you apply |
 
-Switch between modes with the **Translate**, **Proofread** and **Revise** buttons at the top of the Batch Operations tab.
+Switch between modes with the **Translate**, **Proofread** and **Revise** buttons at the top of the Batch tab.
 
-<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-Batch-Operations.png" alt="The Batch Operations tab in Translate mode, with tick boxes for what the AI is sent, the scope, the prompt, the provider and the Translate button"><figcaption>The Batch Operations tab in Translate mode</figcaption></figure>
+<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-Batch-Operations.png" alt="The Batch tab in Translate mode, with tick boxes for what the AI is sent, the scope, the prompt, the provider and the Translate button"><figcaption>The Batch tab in Translate mode</figcaption></figure>
 
 Both modes share the same prompt selector, provider/model configuration, and scope options. Prompts are filtered by mode – Translate prompts appear in Translate mode, Proofread prompts in Proofread mode and Revise prompts in Revise mode. From v18/19.20.200 each mode starts on its shipped default prompt – the **Default Translation Prompt** or the **Default Proofreading Prompt** – until you choose another; the first item in the list sends Supervertaler's own instructions without a prompt from your Library: **(System Prompt only)** in Translate, **(Built-in checks only)** in Proofread *(both called **(Built-in instructions only)** before v18/19.20.209)*. You can click the **provider/model label** to quickly switch AI models via a flyout menu – the same menu available in the Chat tab.
 
@@ -59,7 +61,7 @@ Technical documents – patents, manuals, specifications – point at parts of a
 
 The AI sees the text of your documents, not the pictures in them. **FigureLens** fixes that in two steps, and it tells you at each step what will happen and what it costs. The **FigureLens…** link opens it.
 
-<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-FigureLens-1.jpg" alt="The Batch Operations tab of the Supervertaler Assistant, with the FigureLens link near the bottom marked 1"><figcaption>Click 1: the <strong>FigureLens…</strong> link, under Batch Operations.</figcaption></figure>
+<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-FigureLens-1.jpg" alt="The Batch tab of the Supervertaler Assistant, with the FigureLens link near the bottom marked 1"><figcaption>Click 1: the <strong>FigureLens…</strong> link, on the Batch tab.</figcaption></figure>
 
 <figure><img src="/.gitbook/assets/Supervertaler-for-Trados-FigureLens-2-3.jpg" alt="The FigureLens panel listing one document with one image, Step 1 Extract images to a folder marked 2, and Step 2 Describe images with AI marked 3"><figcaption>Clicks 2 and 3, in the panel that opens: <strong>Extract images to a folder</strong> (free, no AI), then <strong>Describe images with AI</strong> – one AI request per image. <strong>Describe from the text only</strong> is the free alternative to that second button, not a third step.</figcaption></figure>
 
@@ -139,7 +141,7 @@ The drawings of a patent are often sent as image files beside the text, not as p
 
 ### AutoPrompt
 
-The Batch Operations tab also includes an **[AutoPrompt](/trados/generate-prompt/)** link that uses AI to create a comprehensive, domain-specific translation prompt based on your project's content, terminology, and TM data.
+The Batch tab also includes an **[AutoPrompt](/trados/generate-prompt/)** link that uses AI to create a comprehensive, domain-specific translation prompt based on your project's content, terminology, and TM data.
 
 ## See Also
 

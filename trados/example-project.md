@@ -64,7 +64,7 @@ In any segment, the [TermLens](/trados/termlens/) panel shows the example termba
 ### 4. Translate with AI
 
 * **Alt+T** translates the segment you are in, using the termbase and the memory bank.
-* **Batch Translate**, in the Supervertaler Assistant's **Batch Operations** tab, translates the whole document. See [Batch Translate](/trados/batch-translate/).
+* **Batch Translate**, in the Supervertaler Assistant's **Batch** tab, translates the whole document. See [Batch Translate](/trados/batch-translate/).
 
 ### 5. Proofread
 
@@ -84,7 +84,7 @@ Open the bank's folder (in the Supervertaler Assistant, **Open folder** next to 
 
 The **Supervertaler Assistant** pane is where most of Supervertaler lives. If you can't see it, open it from Studio's **View** tab. Its tabs are worth a look one by one:
 
-* **Batch Operations**
+* **Batch**
   * **Translate** and **Proofread** at the top switch the whole tab between translating the document and checking a translation. The prompt list follows the mode you are in.
   * **AutoPrompt…** asks the AI to write a translation prompt for this project, from the document, the termbase and the memory bank. When it is done, right-click the AI's message, choose **Save as Prompt…** and give it a name. The saved prompt goes straight into the **Prompt** list, selected: from then on Batch Translate uses it. See [AutoPrompt](/trados/generate-prompt/).
   * **Preview prompt** shows exactly what would be sent to the AI, prompt, termbase, memory bank and all, without sending anything.

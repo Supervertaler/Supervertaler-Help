@@ -9,7 +9,7 @@ Which model should you use for this project? SuperBench answers that with eviden
 
 1. You pick **three models**, one per slot – any provider each. The defaults are Claude Opus 5.6 (Opus 5.5 before v18/19.20.217), GPT-6.2 Sol and Gemini 4 Carbon (both from v18/19.20.213; before that GPT-6.1 Sol and Gemini 4 Argon, with Gemini 3.1 Pro before v18/19.20.203).
 2. You pick a **judge** – Claude Fable 5.2 by default – and how many segments of the open document to use. Twenty is a good start.
-3. Each model translates those segments through the batch pipeline itself. The selected prompt, the termbase terms that occur in the text, the document context, SuperMemory and the batch size are exactly what a real Batch Translate would send; only the model changes. **Nothing is written to the document.** From v18/19.20.208 the document context follows the tick box **Include full document content in AI context** on the [Batch Operations tab](/trados/batch-operations/#include-full-document-content-in-ai-context-from-v181920208), as a real run does.
+3. Each model translates those segments through the batch pipeline itself. The selected prompt, the termbase terms that occur in the text, the document context, SuperMemory and the batch size are exactly what a real Batch Translate would send; only the model changes. **Nothing is written to the document.** From v18/19.20.208 the document context follows the tick box **Include full document content in AI context** on the [Batch tab](/trados/batch-operations/#include-full-document-content-in-ai-context-from-v181920208), as a real run does.
 4. The judge reads the source and the three translations **blind** – labelled A, B and C in a shuffled order, so no brand name colours the verdict – together with the same approved terms and instructions, and writes a short report: a ranked verdict, the significant errors per candidate with segment numbers, how each handled terminology and tags, and a recommendation for this project.
 5. The translations appear side by side above the report, with each model's cost and time. The whole thing is saved as Markdown in `trados\reports` inside your data folder, and **Save report…** writes a copy wherever you like.
 
@@ -17,7 +17,7 @@ Which model should you use for this project? SuperBench answers that with eviden
 
 ## Running it
 
-1. Open the document and set up the Batch Operations tab as you would for a real run: the prompt, and the termbases ticked for AI on the Termbases tab.
+1. Open the document and set up the Batch tab as you would for a real run: the prompt, and the termbases ticked for AI on the Termbases tab.
 2. Click **⚖ SuperBench…** next to **Preview prompt**.
 3. Choose the three models, the judge and the number of segments. The line under the segment count shows the estimated cost of the three runs and the judge's call.
 4. Click **Run SuperBench**. The status line follows the runs; **Cancel** stops after the current call.
@@ -49,7 +49,7 @@ A judge is a model too. Treat the report as a well-informed second opinion: read
 
 Any slot can hold a machine-translation engine instead of an AI model: **DeepL** or **Google Translate**. Pick it in the slot's first dropdown. This answers a question the AI models alone cannot: does an AI model with your prompt really beat DeepL on your own text?
 
-- **What the engine is given.** The source text only. No prompt, no termbase, no SuperMemory, no TM matches. The one exception is DeepL: when **Include full document content in AI context** is ticked on the [Batch Operations tab](/trados/batch-operations/#include-full-document-content-in-ai-context-from-v181920208) *(from v18/19.20.208; before, the tick box in AI Settings)*, it also reads the neighbouring segments, which DeepL does not charge for. A line under the slots says what each engine gets.
+- **What the engine is given.** The source text only. No prompt, no termbase, no SuperMemory, no TM matches. The one exception is DeepL: when **Include full document content in AI context** is ticked on the [Batch tab](/trados/batch-operations/#include-full-document-content-in-ai-context-from-v181920208) *(from v18/19.20.208; before, the tick box in AI Settings)*, it also reads the neighbouring segments, which DeepL does not charge for. A line under the slots says what each engine gets.
 - **How it is judged.** Blind, like the AI models – the judge does not know which candidate is the engine. It marks every candidate against your prompt and your termbase, because that is what the job needs, so an engine can lose points on terminology it was never given. The report says so plainly.
 - **Tags.** The engines keep the inline tags in their own way, and Supervertaler turns them back into the same form as the AI models' before the judge reads them. If an engine drops a tag, the judge sees that, as it would for a model.
 - **Errors.** Each engine fails on its own: a missing key, a key the engine refuses, an allowance used up, or a language pair it does not offer is shown in that column and in the report, and the other candidates and the judge carry on. A missing or unreadable key sends nothing.

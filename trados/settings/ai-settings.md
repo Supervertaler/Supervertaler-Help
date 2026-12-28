@@ -49,7 +49,7 @@ So you can translate with a strong model, repair fuzzy matches with a cheap one,
 * **Nothing changes until you choose.** Light tasks and AutoPrompt start on their first entry, **Follow Translation**, with your Translation model in brackets. While a list stands on that entry, it uses whatever Translation is set to: change Translation and it changes with it. To keep a list on one model whatever Translation does, pick that model from the entries below it.
 * **The lists offer the models of the provider you have selected.** One API key, and your text goes to one company.
 * **Each provider remembers its own three choices.** Switch from Claude to Gemini and back, and Claude's choices are as you left them.
-* **The model menus on the Batch Operations tab and under the chat change Translation only.**
+* **The model menus on the Batch tab and under the chat change Translation only.**
 * **Fetch list**, **Show all models** and **Model ID** belong to Translation, as before. A model you fetched also appears in the other two lists when Show all models is ticked.
 * **With Ollama or a custom OpenAI-compatible endpoint** the Light tasks and AutoPrompt lists are greyed out: one server, one model.
 * **If a model you chose is later withdrawn by the provider**, those requests use your Translation model, and the list shows Follow Translation again.
@@ -231,7 +231,7 @@ These options control what additional context is included in AI prompts. The set
 | Setting | Chat & QuickLauncher | Batch Operations |
 |---------|:--------------------:|:----------------:|
 | Termbases in AI prompts | Yes | Yes |
-| Include full document content *(from v18/19.20.208 a tick box on each tab, not in AI Settings; see below)* | Chat tab | Batch Operations tab |
+| Include full document content *(from v18/19.20.208 a tick box on each tab, not in AI Settings; see below)* | Chat tab | Batch tab |
 | Max segments | Yes | Yes |
 | Include term definitions and domains | Yes | Yes |
 | Log prompts to Reports | Yes | Yes |
@@ -249,7 +249,7 @@ These settings apply to **all** AI features – Chat, QuickLauncher, Batch Trans
 | Where the tick box is | What follows it |
 |-----------------------|-----------------|
 | On the **Chat** tab of the Supervertaler Assistant, in a strip just above the box you type in ([Chat](/trados/ai-assistant/chat/#include-full-document-content-in-ai-context-from-v181920208)) | Chat and QuickLauncher |
-| On the **Batch Operations** tab, directly under **Send TM matches to the AI** ([Batch Operations](/trados/batch-operations/#include-full-document-content-in-ai-context-from-v181920208)) | Batch Translate, Batch Proofread, Translate active segment (`Alt+T`), Clipboard Mode, **👁 Preview prompt** and SuperBench |
+| On the **Batch** tab, directly under **Send TM matches to the AI** ([Batch Operations](/trados/batch-operations/#include-full-document-content-in-ai-context-from-v181920208)) | Batch Translate, Batch Proofread, Translate active segment (`Alt+T`), Clipboard Mode, **👁 Preview prompt** and SuperBench |
 
 Both start with the value your one setting had, so nothing changes until you untick one of them. After that, each keeps its own value. AI Settings shows a note saying that the tick box is now on the two tabs. [AutoPrompt](/trados/generate-prompt/) follows neither tick box: it always reads the whole source text to write its prompt.
 
@@ -270,7 +270,7 @@ The maximum number of source segments to include in the AI prompt when document 
 Increase this for very large documents where you want the AI to see more content. Decrease it if you want to reduce token usage.
 
 :::note
-From v18/19.20.208 this setting is always available, and it applies to both **Include full document content in AI context** tick boxes: the one on the Chat tab and the one on the Batch Operations tab. One exception, as before: [Batch Proofread](/trados/ai-proofreader/) sends the whole document, source and translation, without this limit, because checking consistency needs all of it. Before v18/19.20.208 it was greyed out while the tick box in AI Settings was unticked.
+From v18/19.20.208 this setting is always available, and it applies to both **Include full document content in AI context** tick boxes: the one on the Chat tab and the one on the Batch tab. One exception, as before: [Batch Proofread](/trados/ai-proofreader/) sends the whole document, source and translation, without this limit, because checking consistency needs all of it. Before v18/19.20.208 it was greyed out while the tick box in AI Settings was unticked.
 :::
 
 #### List numbering as structure context (from v18.20.188; always on from v18.20.189)
@@ -309,7 +309,7 @@ The behaviour of this checkbox depends on which feature is asking for context:
 
 - **Chat and QuickLauncher (live TM lookups).** When enabled, the AI gets translation memory matches – fuzzy and exact – for the active segment. This gives the AI reference translations from your project TMs to improve consistency.
 - **AutoPrompt (Batch Operations).** When enabled, [AutoPrompt](/trados/generate-prompt/) samples up to 50 already-translated, human-confirmed segment pairs evenly from the active document and includes them in the meta-prompt as in-project reference translations. This includes 100% / exact matches that have been applied and confirmed, fuzzy-and-edited segments, and segments translated from scratch – any segment with a Translated, Approved, or Signed-off confirmation level qualifies. AutoPrompt does **not** do live TM lookups; it samples confirmed segments straight from the document.
-- **Other Batch Operations (Translate, Proofread).** Unaffected by this checkbox. Batch Translate and Clipboard Mode have their own setting, **Send TM matches to the AI** on the Batch Operations tab, with the threshold below under [Lowest TM match to send](#lowest-tm-match-to-send). Batch Proofread works without TM reference pairs.
+- **Other Batch Operations (Translate, Proofread).** Unaffected by this checkbox. Batch Translate and Clipboard Mode have their own setting, **Send TM matches to the AI** on the Batch tab, with the threshold below under [Lowest TM match to send](#lowest-tm-match-to-send). Batch Proofread works without TM reference pairs.
 
 :::tip
 **Tip for AutoPrompt users:** confirm a handful of segments you are happy with before clicking AutoPrompt. Even 10–20 confirmed segments give the AI meaningful style anchors to work from. Without any confirmed segments to sample, the generated prompt won't have in-project reference translations.
@@ -380,11 +380,11 @@ Configure the **batch size** for the [Batch Translate](/trados/batch-translate/)
 - A larger batch size is faster but uses more tokens per request
 - A smaller batch size is more granular and easier to review
 
-From v18.20.207 the same setting is also on the **Batch Operations** tab, as the **Batch size** box beside **Limit**, so you can choose it for a run without opening Settings. Changing it in one place changes it in the other. In Trados Studio 2024 and 2022 the box stops at 10, the most those versions take. The same goes for the box in Settings there. The setting is shared by all your Trados Studio versions: Studio 2024 or 2022 showing 10 does not lower a larger number you use in Studio 2026, unless you change the box yourself. A run's first log line gives the batch size it really uses.
+From v18.20.207 the same setting is also on the **Batch** tab, as the **Batch size** box beside **Limit**, so you can choose it for a run without opening Settings. Changing it in one place changes it in the other. In Trados Studio 2024 and 2022 the box stops at 10, the most those versions take. The same goes for the box in Settings there. The setting is shared by all your Trados Studio versions: Studio 2024 or 2022 showing 10 does not lower a larger number you use in Studio 2026, unless you change the box yourself. A run's first log line gives the batch size it really uses.
 
 ### Lowest TM match to send
 
-Batch Translate searches the project's translation memories and sends each segment's closest match to the AI as a reference to check, always together with the source sentence it was made for (see [Batch Translate](/trados/batch-translate/#ai-context-in-batch-translate)). This is the lowest match percentage worth sending. Default: **70%**, where Studio's own fuzzy band starts; below that a "match" agrees with the segment largely by accident and competes with your termbase for the AI's attention. Set it to 100 for exact matches only: a match for the same sentence with different numbers is then not sent either *(from v18/19.20.206)*. Clipboard Mode uses the same threshold from v18/19.20.198. **Send TM matches to the AI** on the Batch Operations tab turns the search off altogether. From v18/19.20.208 only memories that are **Enabled** and have **Lookup** ticked in Project Settings are searched; see [Which translation memories are searched](/trados/batch-translate/#which-translation-memories-are-searched-from-v181920208).
+Batch Translate searches the project's translation memories and sends each segment's closest match to the AI as a reference to check, always together with the source sentence it was made for (see [Batch Translate](/trados/batch-translate/#ai-context-in-batch-translate)). This is the lowest match percentage worth sending. Default: **70%**, where Studio's own fuzzy band starts; below that a "match" agrees with the segment largely by accident and competes with your termbase for the AI's attention. Set it to 100 for exact matches only: a match for the same sentence with different numbers is then not sent either *(from v18/19.20.206)*. Clipboard Mode uses the same threshold from v18/19.20.198. **Send TM matches to the AI** on the Batch tab turns the search off altogether. From v18/19.20.208 only memories that are **Enabled** and have **Lookup** ticked in Project Settings are searched; see [Which translation memories are searched](/trados/batch-translate/#which-translation-memories-are-searched-from-v181920208).
 
 ### Keep repetitions consistent in Batch Translate (from v18/19.20.201)
 
@@ -406,7 +406,7 @@ Applies to Batch Translate, Translate active segment (Alt+T) and Paste from Clip
 
 ### Start Proofread comments with "AI proofreader (model):" (from v18/19.20.201)
 
-With **Also add issues as Trados comments** ticked on Batch Operations, each issue the [AI Proofreader](/trados/ai-proofreader/#adding-issues-as-trados-comments-from-v181920201) finds is added to its segment as a Trados comment.
+With **Also add issues as Trados comments** ticked on the Batch tab, each issue the [AI Proofreader](/trados/ai-proofreader/#adding-issues-as-trados-comments-from-v181920201) finds is added to its segment as a Trados comment.
 
 - **Ticked (the default):** the comment starts with "AI proofreader" and the model that found the issue, for example `AI proofreader (Claude Opus 5.6):`, so whoever gets the file can tell it from a colleague's comment.
 - **Unticked:** the comment holds only the issue and the suggestion. Supervertaler then cannot tell its own comments from anyone else's, so a later proofreading run can add a second comment to a segment if it words the issue differently.

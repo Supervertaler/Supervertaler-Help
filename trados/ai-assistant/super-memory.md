@@ -204,7 +204,7 @@ From v18/19.20.214 the report ends with a paragraph on the open project's [proje
 
 It reads the files directly, so it is instant and costs nothing.
 
-The report is written into the chat. From v18/19.20.208 the pane switches to the Chat tab and scrolls to the report, whichever tab you clicked the button from; before, the pane stayed on the tab you were on, so from the Batch Operations, Import/Export or Reports tab the button seemed to do nothing. **Harvest changes** and **(match by project name)** in the dropdown show their answer the same way. From the same version the report is not sent to the AI with your later chat messages: see [Chat](/trados/ai-assistant/chat/#supervertalers-own-notices-are-not-sent-to-the-ai-from-v181920208).
+The report is written into the chat. From v18/19.20.208 the pane switches to the Chat tab and scrolls to the report, whichever tab you clicked the button from; before, the pane stayed on the tab you were on, so from the Batch, Import/Export or Reports tab the button seemed to do nothing. **Harvest changes** and **(match by project name)** in the dropdown show their answer the same way. From the same version the report is not sent to the AI with your later chat messages: see [Chat](/trados/ai-assistant/chat/#supervertalers-own-notices-are-not-sent-to-the-ai-from-v181920208).
 
 ## Converting a bank from the old layout
 

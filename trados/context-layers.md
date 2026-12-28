@@ -44,7 +44,7 @@ All source segments in the current document, so the assistant can judge what kin
 
 Very long documents are truncated to a configured maximum (default 500 segments), keeping the first 80 % and the last 20 % so the beginning and the end both survive.
 
-**Toggle** *(from v18/19.20.208)*: two tick boxes, both labelled **Include full document content in AI context**. The one on the **Chat** tab, just above the box you type in, is followed by Chat and QuickLauncher. The one on the **Batch Operations** tab, under **Send TM matches to the AI**, is followed by Batch Translate, Batch Proofread, Translate active segment (Alt+T), Clipboard Mode, Preview prompt and SuperBench. The maximum for a long document is still AI Settings → *Max segments*, and applies to both. Before v18/19.20.208 this was one tick box for everything: AI Settings → *Include full document content*. See [AI Settings](/trados/settings/ai-settings/#include-full-document-content).
+**Toggle** *(from v18/19.20.208)*: two tick boxes, both labelled **Include full document content in AI context**. The one on the **Chat** tab, just above the box you type in, is followed by Chat and QuickLauncher. The one on the **Batch** tab, under **Send TM matches to the AI**, is followed by Batch Translate, Batch Proofread, Translate active segment (Alt+T), Clipboard Mode, Preview prompt and SuperBench. The maximum for a long document is still AI Settings → *Max segments*, and applies to both. Before v18/19.20.208 this was one tick box for everything: AI Settings → *Include full document content*. See [AI Settings](/trados/settings/ai-settings/#include-full-document-content).
 
 ### 5. A translation memory match
 
@@ -58,7 +58,7 @@ Three things worth knowing, because they are easy to assume away:
 
 Chat, QuickLauncher and AutoPrompt get their TM context separately; see [Include TM matches](/trados/settings/ai-settings/#include-tm-matches).
 
-**Toggles:** **Send TM matches to the AI** on the Batch Operations tab, for a job whose memory you do not trust; AI Settings → *Lowest TM match to send*; AI Settings → *Include TM matches* for Chat, QuickLauncher and AutoPrompt.
+**Toggles:** **Send TM matches to the AI** on the Batch tab, for a job whose memory you do not trust; AI Settings → *Lowest TM match to send*; AI Settings → *Include TM matches* for Chat, QuickLauncher and AutoPrompt.
 
 ### 6. Termbase terms
 
@@ -130,9 +130,9 @@ We have not published composition presets (e.g. "Mature client – memory bank o
 
 ## Seeing and controlling the layers
 
-To see exactly what is being sent, click **👁 Preview prompt** next to the Translate button on the Batch Operations tab. It opens a read-only dialog with the assembled prompt – every layer, in the order the model receives it – and makes no AI call. Project instructions show there under their own heading, **Project instructions**, inside the memory bank part, or as **PROJECT INSTRUCTIONS** on their own when no bank is sent. The preview reads the file afresh each time, so an edit shows the next time you click.
+To see exactly what is being sent, click **👁 Preview prompt** next to the Translate button on the Batch tab. It opens a read-only dialog with the assembled prompt – every layer, in the order the model receives it – and makes no AI call. Project instructions show there under their own heading, **Project instructions**, inside the memory bank part, or as **PROJECT INSTRUCTIONS** on their own when no bank is sent. The preview reads the file afresh each time, so an edit shows the next time you click.
 
-To change what is sent, open the settings dialog's **AI Settings** tab, where you can toggle TM matches, term metadata and memory bank context, and choose which termbases contribute. Document content has a tick box of its own on the Chat tab and one on the Batch Operations tab *(from v18/19.20.208; before, it was one tick box in AI Settings)*.
+To change what is sent, open the settings dialog's **AI Settings** tab, where you can toggle TM matches, term metadata and memory bank context, and choose which termbases contribute. Document content has a tick box of its own on the Chat tab and one on the Batch tab *(from v18/19.20.208; before, it was one tick box in AI Settings)*.
 
 ## See Also
 

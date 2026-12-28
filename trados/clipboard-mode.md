@@ -12,11 +12,11 @@ Clipboard Mode is also ideal if you want to use a model that is not available vi
 
 ## How It Works
 
-Clipboard Mode is available in all three modes on the Batch Operations tab: **Translate**, **Proofread** and **Revise** (Revise from v18/19.20.213). For Revise, the proposed changes appear on the Reports tab, as after a normal run; in a document merged from several files each segment names its file, see [Revise](/trados/revise/#clipboard-mode) *(from v18/19.20.214; before, it was refused there)*.
+Clipboard Mode is available in all three modes on the Batch tab: **Translate**, **Proofread** and **Revise** (Revise from v18/19.20.213). For Revise, the proposed changes appear on the Reports tab, as after a normal run; in a document merged from several files each segment names its file, see [Revise](/trados/revise/#clipboard-mode) *(from v18/19.20.214; before, it was refused there)*.
 
 ### Translating with Clipboard Mode
 
-1. Open the **Supervertaler Assistant** panel and switch to the **Batch Operations** tab
+1. Open the **Supervertaler Assistant** panel and switch to the **Batch** tab
 2. Set the mode to **Translate**
 3. Tick the **Clipboard Mode** checkbox
 4. Choose a **scope** (Empty Segments Only, All Segments, etc.)
@@ -42,7 +42,7 @@ When you click **Copy to Clipboard**, Supervertaler builds a comprehensive promp
 * **System instructions** – the same translation or proofreading instructions used by the API-based batch modes
 * **Custom prompt** – your selected prompt from the Prompt Manager, if any
 * **Terminology** – terms from your enabled termbases, including definitions and domains (when term metadata is enabled in AI Settings)
-* **Document context** – source segments from the document, when **Include full document content in AI context** is ticked on the [Batch Operations tab](/trados/batch-operations/#include-full-document-content-in-ai-context-from-v181920208) *(from v18/19.20.208; before, this was a tick box in AI Settings)*, so the AI understands the document type and domain. For Proofread and Revise the document is left out when the copied segments already are the whole document (for Revise, and Proofread with Translation only: all its translated segments); the request then says so in one line instead of sending every segment twice *(from v18/19.20.214)*
+* **Document context** – source segments from the document, when **Include full document content in AI context** is ticked on the [Batch tab](/trados/batch-operations/#include-full-document-content-in-ai-context-from-v181920208) *(from v18/19.20.208; before, this was a tick box in AI Settings)*, so the AI understands the document type and domain. For Proofread and Revise the document is left out when the copied segments already are the whole document (for Revise, and Proofread with Translation only: all its translated segments); the request then says so in one line instead of sending every segment twice *(from v18/19.20.214)*
 * **Translation memory matches** – the closest match from the project's TMs for each segment that has one, as a reference for the AI to check, with the source sentence it was made for *(from v18/19.20.198)*; see [Translation memory matches](#translation-memory-matches) below
 * **[Project instructions](/trados/project-instructions/)** – the project's `supervertaler-instructions.md`, when it has one, under its own heading *(from v18/19.20.214)*
 * **[SuperMemory](/trados/ai-assistant/super-memory/)** – the active memory bank and `_shared`, when **Include SuperMemory knowledge base in AI context** is on in [AI Settings](/trados/settings/ai-settings/#supermemory-context), in the same place and with the same rules as a run in API Mode *(from v18/19.20.214)*; see [The memory bank](#the-memory-bank) below
@@ -106,7 +106,7 @@ These annotations help the AI understand the state of each segment and respond a
 
 ### Translation memory matches
 
-*(From v18/19.20.198.)* When **Send TM matches to the AI** is ticked on the Batch Operations tab, **Copy to Clipboard** first searches the project's translation memories for every segment in scope – the same search **▶ Translate** runs – and lists the matches in a block ahead of the segments:
+*(From v18/19.20.198.)* When **Send TM matches to the AI** is ticked on the Batch tab, **Copy to Clipboard** first searches the project's translation memories for every segment in scope – the same search **▶ Translate** runs – and lists the matches in a block ahead of the segments:
 
 ```
 **TRANSLATION MEMORY MATCHES – REFERENCE ONLY**
@@ -199,7 +199,7 @@ Many users start with Clipboard Mode to explore AI translation with zero setup, 
 
 *(From v18/19.20.213.)* [AutoPrompt](/trados/generate-prompt/) follows the **Clipboard Mode** tick box too. With it ticked, AutoPrompt sends nothing to an API: it copies its request, and you pass it through a chat window yourself. No API key is needed.
 
-1. Tick **Clipboard Mode** on the Batch Operations tab, in **Translate** mode.
+1. Tick **Clipboard Mode** on the Batch tab, in **Translate** mode.
 2. Click **AutoPrompt…**. Check the domain in the dialogue (in Clipboard Mode it is guessed from the document's wording, not read by an AI), add a briefing if you like, and click **Copy request**.
 3. Paste the request into a new chat in claude.ai, Gemini, ChatGPT or another chat window, and send it.
 4. When the reply is complete, copy it with the chat's own **Copy** button.

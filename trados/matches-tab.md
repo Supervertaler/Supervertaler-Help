@@ -47,11 +47,11 @@ Ask the AI about your translation. It knows the segment you are in, your terms a
 
 <figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-Chat.png" alt="The Chat tab of the Supervertaler Assistant: the question Is the current segment well translated? and an answer that goes through terminology, phrasing and style"><figcaption>The Chat tab, answering a question about the current segment</figcaption></figure>
 
-### Batch Operations
+### Batch
 
 Translate, proofread or revise many segments in one go. See [Batch Operations](/trados/batch-operations/).
 
-<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-Batch-Operations.png" alt="The Batch Operations tab in Translate mode, with tick boxes for what the AI is sent, the scope, the prompt, the provider and the Translate button"><figcaption>The Batch Operations tab in Translate mode</figcaption></figure>
+<figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-Batch-Operations.png" alt="The Batch tab in Translate mode, with tick boxes for what the AI is sent, the scope, the prompt, the provider and the Translate button"><figcaption>The Batch tab in Translate mode</figcaption></figure>
 
 ### Import/Export
 

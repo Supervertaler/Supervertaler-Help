@@ -4,7 +4,7 @@ title: "Revise"
 
 *From v18/19.20.213.*
 
-**Revise** makes a change you describe to translations that already exist. It is the third mode on the **Batch Operations** tab, beside Translate and Proofread. Typical uses:
+**Revise** makes a change you describe to translations that already exist. It is the third mode on the **Batch** tab, beside Translate and Proofread. Typical uses:
 
 * a different form of address: *vous* to *tu*, *du* to *Sie*, *je* to *u*
 * a spelling convention: US to British English, or the other way round
@@ -17,7 +17,7 @@ Revise is not a proofread. It does not look for errors and does not improve anyt
 ## Starting a Revise run
 
 1. Open the **Supervertaler Assistant** panel (View > Supervertaler Assistant).
-2. Switch to the **Batch Operations** tab and select **Revise**.
+2. Switch to the **Batch** tab and select **Revise**.
 3. Choose a **prompt** that describes the change (see [Writing a Revise prompt](#writing-a-revise-prompt)).
 4. Choose a **scope**. Revise starts on **Translated + approved/signed-off**.
 5. Click **Revise**.
@@ -41,7 +41,7 @@ Your termbase terms are sent as usual and are kept, unless the change you descri
 * **Your prompt**, as the task.
 * **Each segment's source and translation.** Tick **Translation only (no source)** to send the translation alone, for a change such as spelling that does not need the source. No termbase entries are sent then either.
 * **Where each translation came from** *(from v18/19.20.214)*. Every segment carries its origin as Trados records it, on a line under the segment's number: *85% fuzzy match*, *100% match*, *100% context match (CM)*, *perfect match (PM)*, *machine translation*, *edited in Trados (was: 92% fuzzy match)* or *translated or edited in Trados*. A segment Trados records no origin for has no such line. So a prompt can name the segments it is about, for example "only the fuzzy matches" or "only the 100% and context matches". Supervertaler's own AI translations are recorded the way Trados records a translation typed in the editor, so they read *translated or edited in Trados*.
-* **Translation memory matches** *(from v18/19.20.214)*, when **Send TM matches to the AI** is ticked on the Batch Operations tab. See [Adapting fuzzy matches](#adapting-fuzzy-matches-from-v181920214).
+* **Translation memory matches** *(from v18/19.20.214)*, when **Send TM matches to the AI** is ticked on the Batch tab. See [Adapting fuzzy matches](#adapting-fuzzy-matches-from-v181920214).
 * **The termbase, your memory bank and the document**, as for a proofreading run (*Include full document content in AI context* decides about the document). In [Clipboard Mode](/trados/clipboard-mode/#the-memory-bank) the memory bank is copied too *(from v18/19.20.214; before, it was left out)*. When one request holds every translated segment of the document – in Clipboard Mode, or a short document through the API – the document is not sent a second time; the request says instead that its segments are all the translated segments of the document *(from v18/19.20.214)*.
 * **The reply format**, which Supervertaler adds at the end and your prompt cannot override. For every segment the AI answers either *UNCHANGED*, or *REVISED* with a short reason and the whole revised translation, with its tags.
 

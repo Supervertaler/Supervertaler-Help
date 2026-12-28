@@ -2,7 +2,7 @@
 title: "Organising Prompts"
 ---
 
-The Prompt Manager tree mirrors the folder structure inside your prompt library, `prompt_library_Trados` in your data folder. The main folders are listed in the same order as the modes on the Batch Operations tab – **Translate**, **Proofread**, **Revise** – then **QuickLauncher** and any folders of your own (from v18/19.20.213). You can:
+The Prompt Manager tree mirrors the folder structure inside your prompt library, `prompt_library_Trados` in your data folder. The main folders are listed in the same order as the modes on the Batch tab – **Translate**, **Proofread**, **Revise** – then **QuickLauncher** and any folders of your own (from v18/19.20.213). You can:
 
 - **Create folders** – click **New Folder** in the toolbar
 - **Move prompts** – drag and drop a prompt onto a folder to move it

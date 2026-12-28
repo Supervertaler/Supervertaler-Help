@@ -48,7 +48,7 @@ Every AI task that sends the memory bank also sends the project instructions:
 * [AutoPrompt](/trados/generate-prompt/)
 * [Clipboard Mode](/trados/clipboard-mode/), in all three modes, with the memory bank (from v18/19.20.214).
 
-They are sent even when the memory bank is switched off in [AI Settings](/trados/settings/ai-settings/), or when the project has no bank: they belong to the project, not to your bank. **👁 Preview prompt** on the Batch Operations tab shows them where the AI sees them, and the Batch log names the file each time a batch starts or a Clipboard Mode text is copied.
+They are sent even when the memory bank is switched off in [AI Settings](/trados/settings/ai-settings/), or when the project has no bank: they belong to the project, not to your bank. **👁 Preview prompt** on the Batch tab shows them where the AI sees them, and the Batch log names the file each time a batch starts or a Clipboard Mode text is copied.
 
 **☰ Report** on the SuperMemory toolbar ends with a paragraph on them: which file goes with this project's AI tasks, or why none does (no file yet, a project folder that has moved, a file that is not UTF-8), and which files are for other languages and left out. See [The Report button](/trados/ai-assistant/super-memory/#the-report-button).
 
