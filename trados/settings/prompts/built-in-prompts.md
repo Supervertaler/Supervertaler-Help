@@ -20,7 +20,7 @@ At the top of the list in **Settings → Library** is the **System Prompt**: Sup
 
 *(From v18/19.20.209)* Under the System Prompt, on a pale yellow background, the Library also shows the **output rules** Batch Translate adds at the very end of every request: return translations only, keep every tag, and put any remark in a `[[TC: ...]]` note. They come last so that no prompt, not even an edited System Prompt, can switch them off, and they cannot be edited.
 
-Choosing **(System Prompt only)** in the Batch Operations prompt list sends exactly these two, with no Library prompt between them, plus the context you have switched on (document, translation memory matches, termbase, memory bank). **Preview prompt** on the Batch tab shows the complete request.
+Choosing **(System Prompt only)** in the prompt list on the Batch tab sends exactly these two, with no Library prompt between them, plus the context you have switched on (document, translation memory matches, termbase, memory bank). **Preview prompt** on the Batch tab shows the complete request.
 
 ### About the Default Proofreading Prompt
 

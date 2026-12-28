@@ -12,6 +12,8 @@ The Supervertaler Assistant lives in its own dockable panel. To open it, go to *
 
 You can dock the panel on the right side, bottom, or as a floating window. Trados remembers the panel position between sessions.
 
+Besides **Chat**, the panel has tabs for [**Batch**](/trados/batch-operations/), [**Import/Export**](/trados/import-export/) and [**Reports**](/trados/reports/), and, if you have them switched on, [**Matches**](/trados/matches-tab/), [**SuperSearch**](/trados/supersearch/) and [**SuperVoice**](/trados/voice-commands/). See [the other tabs](/trados/matches-tab/#the-other-tabs) for a picture of most of them.
+
 ### Going there and back with Alt+A (from v18/19.20.218)
 
 Press **Alt+A** in the Editor to bring the panel to the front, also when it is behind another tab, such as Translation Results, or tucked away at the side. It opens on the tab you used last; on the **Chat** tab the cursor goes straight to the message box.

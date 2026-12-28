@@ -127,7 +127,7 @@ You can switch to another document while a run is going. From v18/19.20.201 the 
 While a run writes its translations, Trados Studio brings its own **Translation Results** pane to the front. Studio does this by design and has no setting to switch it off. If the Supervertaler Assistant pane shares a window group with Translation Results – the two are tabs in the same part of the screen – the Assistant pane therefore goes behind it during a run.
 
 * **Supervertaler leaves it alone during the run.** Before v18/19.20.208 it pulled its own pane back after every batch, so the two panes kept trading places for the whole run.
-* **The Supervertaler Assistant pane comes back once**, when the run has finished. The Batch Operations log keeps updating throughout.
+* **The Supervertaler Assistant pane comes back once**, when the run has finished. The log on the Batch tab keeps updating throughout.
 * **A run has a small progress window of its own**, titled **Supervertaler – Batch Translate**, at the bottom right of Studio's window. It shows the batch being translated and a progress bar, so you can follow the run while the pane is behind Translation Results.
 * **Its Stop button** does the same as **Stop** on the Batch tab: the run stops at once. The batch being translated at that moment is dropped, and the segments already written to the document are kept.
 * **The window closes by itself** when the run ends.
