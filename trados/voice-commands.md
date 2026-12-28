@@ -28,9 +28,16 @@ The two jobs need opposite things from a recogniser.
 
 So SuperVoice does not try to transcribe your translation. It stands on either side of the dictation: choosing what to replace before, cleaning up and confirming after.
 
-### The SuperVoice pane
+### The SuperVoice tab or pane
 
-**View > SuperVoice** opens SuperVoice's own dockable pane: the microphone button, its state, and a list of what has been heard – newest at the top, each utterance beside what happened to it.
+SuperVoice is either a tab of the [Supervertaler Assistant](/trados/ai-assistant/) pane or a pane of its own. *(The tab: from v18/19.20.218)*
+
+* **In a new installation** it is the last tab of the Supervertaler Assistant pane.
+* **If you had the plugin before version 218**, it stays in its own pane, **View > SuperVoice**. Trados Studio offers you the tab once, at start-up; click **Turn it on** (or **Turn on**, when more tabs are offered), then close and reopen Trados Studio.
+
+To change it later, tick or untick **SuperVoice, as a tab** under **Settings > General > Supervertaler Assistant pane** and restart Trados Studio. While it is a tab, **View > SuperVoice** shows a note saying where it went; you can close that pane. The tab needs a Supervertaler licence (or the trial); without one, SuperVoice stays in its own pane.
+
+Either way it shows the same: the microphone button, its state, and a list of what has been heard – newest at the top, each utterance beside what happened to it.
 
 <figure><img src="/.gitbook/assets/Supervertaler-for-Trados_SuperVoice-pane.jpg" alt="The SuperVoice pane: microphone, state, and a list of utterances with what happened to each – selections in green, refusals in amber, ordinary speech in grey"><figcaption>The SuperVoice pane: each row is one thing you said, and what happened to it.</figcaption></figure>
 
@@ -41,13 +48,13 @@ So SuperVoice does not try to transcribe your translation. It stands on either s
 | **Red** | A command that tried and failed |
 | **Grey** | Ordinary speech that matched no command – not an error |
 
-The pane opens on the right beside Translation Results, as a tab. The microphone's state is also always visible in the TermLens header; the pane holds the *history*, which you look at when something did not do what you expected. Drag it anywhere and Studio remembers. Sized to a few rows it always shows the last thing that happened; make it taller to see more.
+The microphone's state is also always visible in the TermLens header; SuperVoice itself holds the *history*, which you look at when something did not do what you expected. As a pane of its own, it opens on the right beside Translation Results; drag it anywhere and Studio remembers. Sized to a few rows it always shows the last thing that happened; make it taller to see more.
 
 ### Starting and stopping
 
 Three ways to toggle SuperVoice:
 
-* Click the **🎤 microphone button** in the SuperVoice pane
+* Click the **🎤 microphone button** in the SuperVoice tab or pane
 * Click the **🎤 microphone button** in the TermLens panel header (next to the ↻ refresh button)
 * Press **Ctrl+Alt+D** (also available in the editor right-click menu)
 
@@ -63,12 +70,12 @@ Three ways to toggle SuperVoice:
 **First activation** downloads the offline voice engine and a small English model (~50 MB, one-time) – progress is shown in the status label. Every later activation is instant.
 :::
 
-If neither the SuperVoice pane nor the TermLens panel is open, a small floating status strip appears instead (bottom-right). You can drag it anywhere – the position is remembered.
+If neither SuperVoice nor the TermLens panel is open, a small floating status strip appears instead (bottom-right). You can drag it anywhere – the position is remembered.
 
 ### Commands
 
 :::tip[What can I say? (from v18/19.20.218)]
-Say **"what can I say"** and one large window shows every command you have switched on, in two columns, in your own words where you renamed them. The cursor stays in the segment, so you can read a command and say it straight away: the window then closes by itself. "Escape", the Escape key or a click closes it too. The **?** button in the SuperVoice pane opens the same window, also when SuperVoice is off.
+Say **"what can I say"** and one large window shows every command you have switched on, in two columns, in your own words where you renamed them. The cursor stays in the segment, so you can read a command and say it straight away: the window then closes by itself. "Escape", the Escape key or a click closes it too. The **?** button in SuperVoice opens the same window, also when SuperVoice is off.
 :::
 
 <figure><img src="/.gitbook/assets/Supervertaler-for-Trados_SuperVoice-what-can-i-say.jpg" alt="The What can I say? window over the Trados Studio editor: voice commands in two columns, each phrase beside what it does"><figcaption>"What can I say?" – your voice commands at a glance</figcaption></figure>
@@ -198,7 +205,7 @@ If the text comes out wrong, **"undo that"** puts the old words back.
 #### Setting it up with Wispr Flow
 
 1. In Wispr Flow, check that the hands-free shortcut is **Ctrl+Win+Space**. That is one of its defaults, so there is usually nothing to change. A push-to-talk shortcut will not do, because it has to be held down.
-2. Click ⚙ in the SuperVoice pane, tick **dictate**, and click **Save**.
+2. Click ⚙ in the SuperVoice tab or pane, tick **dictate**, and click **Save**.
 
 If you use a different shortcut in Wispr Flow, change it in the **Keys or internal action** column too: the shortcut is the part after `dictate_on:`.
 
@@ -229,7 +236,7 @@ Your dictation tool is still listening when you say "stop now", so it would type
 
 ### Customising commands
 
-Click ⚙ in the SuperVoice pane, or right-click the 🎤 button in the TermLens header, to open the **SuperVoice settings** dialog (its own **?** in the title bar and **F1** open this help page):
+Click ⚙ in the SuperVoice tab or pane, or right-click the 🎤 button in the TermLens header, to open the **SuperVoice settings** dialog (its own **?** in the title bar and **F1** open this help page):
 
 <figure><img src="/.gitbook/assets/Supervertaler-for-Trados_Voice-command-settings.png" alt="The SuperVoice settings dialog with the full command grid"><figcaption>SuperVoice settings – every phrase, alias and action is editable</figcaption></figure>
 

@@ -8,7 +8,7 @@ The **Matches** tab puts [TermLens](/trados/termlens/), [EverTM Matches](/trados
 
 The pane's other tabs are [shown further down](#the-other-tabs).
 
-It is on in a new installation (from version 217). If you had Supervertaler for Trados before that, it stays off until you switch it on: Trados Studio offers it to you once, at start-up. The same notice offers [SuperSearch as a tab](/trados/supersearch/) if you do not have that yet, with a tick box for each, so you can take either without the other. Click **Turn on** (or **Turn it on**, when only one is offered), then close and reopen Trados Studio: nothing changes until the restart. With it off, TermLens and EverTM Matches are panes of their own, as before.
+It is on in a new installation (from version 217). If you had Supervertaler for Trados before that, it stays off until you switch it on: Trados Studio offers it to you once, at start-up. The same notice offers [SuperSearch](/trados/supersearch/) and, from version 218, [SuperVoice](/trados/voice-commands/) as tabs if you do not have those yet, with a tick box for each, so you can take any of them without the others. If you answered the notice in version 217, version 218 asks only about SuperVoice. Click **Turn on** (or **Turn it on**, when only one is offered), then close and reopen Trados Studio: nothing changes until the restart. With it off, TermLens and EverTM Matches are panes of their own, as before.
 
 ## Switching it on or off
 
@@ -70,6 +70,10 @@ See what each AI request sent, what came back, and what it cost. See [Reports](/
 Search your files, TMs, termbases and web resources at once. This tab is there in a new installation, or if you switch on **SuperSearch, as a tab** in the same setting. See [SuperSearch](/trados/supersearch/).
 
 <figure><img src="/.gitbook/assets/Supervertaler-for-Trados-Assistant-SuperSearch.png" alt="SuperSearch as a tab of the Supervertaler Assistant: a search for the Dutch word toestel, with results from the project file and the translation memory listed below, the word highlighted in yellow, and the full text of the selected result at the bottom"><figcaption>SuperSearch as a tab of the Supervertaler Assistant</figcaption></figure>
+
+### SuperVoice
+
+The microphone button, the voice settings and the list of what SuperVoice heard. This tab is there in a new installation (from version 218), or if you switch on **SuperVoice, as a tab** in the same setting. See [SuperVoice](/trados/voice-commands/).
 
 ## Which tab opens
 

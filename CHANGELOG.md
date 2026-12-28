@@ -11,6 +11,7 @@ guesswork.
 ## 2026-12-28
 
 - **Say "non-translatable" (Trados 218).** *SuperVoice* lists the new command, which adds the selected words to your termbases as a non-translatable term, and says that a command with a hyphen in its name can now be heard. *Adding Terms* mentions the command too.
+- **SuperVoice as a tab (Trados 218).** *SuperVoice* says where to find it now: a tab of the Supervertaler Assistant pane in a new installation, a pane of its own otherwise, and how to switch. *General settings*, *Matches tab* and *SuperSearch* cover the new tick box, and that the one-time notice at start-up can offer three tabs.
 - **What is sent to the AI, corrected.** *Privacy* (Trados) now says that the text of the open document goes to your AI provider by default, how to switch that off, and that chat history is saved on your computer. *Local models* and *Context layers* (memoQ) say that AutoPrompt, and the chat with **Whole document** ticked, send the document text to a local server too.
 - **Smaller corrections (Trados).** Nine AI providers, not seven, and which of them can use Studio Tools. The $0.50 warning is for Chat and QuickLauncher, not Batch Translate, and the cost guide explains batches of 20. Surrounding segments: five on each side, adjustable. Where chat history and logged prompts are kept. The statistics server's code is not public.
 
