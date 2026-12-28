@@ -102,6 +102,7 @@ Everything works out of the box – no configuration needed. Most commands also 
 | "term popup" | "show terms" | Open the [TermLens popup](/trados/termlens/termlens-popup/) |
 | "add term" | "new term" | Quick-add the selection to your write termbases (Ctrl+Shift+Down) |
 | "add project term" | "project term" | Quick-add the selection to the project termbase (Ctrl+Shift+Up) |
+| "non-translatable" | "untranslatable" | Quick-add the selection to your write termbases as a [non-translatable term](/trados/termlens/adding-terms/#quick-add-non-translatable-ctrlaltn) (Ctrl+Alt+N) *(from v18/19.20.218)* |
 | "translate" | "translate segment" | AI-translate the active segment |
 | "repair match" | "fix match" | [FuzzyFixer](/trados/fuzzyfixer/): repair the best fuzzy TM match for the active segment with AI (Ctrl+Alt+F) *(from v18/19.20.208)* |
 | "concordance" | "search memory" | Concordance search on the selection (F3) |
@@ -271,6 +272,7 @@ Default commands added in plugin updates are **merged into your saved set automa
 
 * **"Voice commands could not start"** – check that a microphone is available in Windows sound settings, and that the first-run download completed (an interrupted download can be retried by simply starting SuperVoice again).
 * **You forgot a command** – say **"what can I say"** *(from v18/19.20.218)*.
+* **A command with a hyphen in its name isn't recognised** – before v18/19.20.218, write it with a space: the voice model does not know hyphenated words. From that version on, both spellings work.
 * **A command isn't recognised** – speak the phrase on its own, at normal pace. If a phrase never triggers, give it a more distinctive alias in SuperVoice settings.
 * **A word won't select** – look at the pane: it says why. If it says the word cannot be heard, say **"numbers"** and its number.
 * **Corrupt model** – delete the `trados/voice/models` folder in your Supervertaler data folder; the next activation re-downloads it.

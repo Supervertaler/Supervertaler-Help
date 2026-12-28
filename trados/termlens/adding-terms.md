@@ -35,7 +35,7 @@ Until v18/19.20.217 these were **Alt+Down** and **Alt+Up**. Trados Studio holds 
 For terms that should remain identical in source and target (brand names, product codes, abbreviations):
 
 1. Select the text in the **source** field
-2. Press **Ctrl+Alt+N**
+2. Press **Ctrl+Alt+N**, or say **"non-translatable"** with [SuperVoice](/trados/voice-commands/) on *(from v18/19.20.218)*
 
 This creates a term entry where source and target are the same. Non-translatable terms appear as **yellow** chips in [TermLens](/trados/termlens/), the [TermLens popup](/trados/termlens/termlens-popup/) and [TermPicker](/trados/termlens/termpicker/).
 
