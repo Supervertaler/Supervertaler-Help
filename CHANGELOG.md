@@ -8,6 +8,11 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2026-12-28
+
+- **What is sent to the AI, corrected.** *Privacy* (Trados) now says that the text of the open document goes to your AI provider by default, how to switch that off, and that chat history is saved on your computer. *Local models* and *Context layers* (memoQ) say that AutoPrompt, and the chat with **Whole document** ticked, send the document text to a local server too.
+- **Smaller corrections (Trados).** Nine AI providers, not seven, and which of them can use Studio Tools. The $0.50 warning is for Chat and QuickLauncher, not Batch Translate, and the cost guide explains batches of 20. Surrounding segments: five on each side, adjustable. Where chat history and logged prompts are kept. The statistics server's code is not public.
+
 ## 2026-12-27
 
 - **Dictate, pause, done (Trados 218).** *SuperVoice* now opens its dictation part with the simplest way: say "dictate", say your text and pause. Setting that up with Wispr Flow takes one tick. Ending a dictation with "stop now" and the ZZEND marker moved to a section of its own, for other dictation tools. The page also covers "delete" on its own and choosing an internal action from the menu.

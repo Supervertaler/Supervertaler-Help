@@ -106,7 +106,7 @@ Two clicks per project, then it is automatic. One AI request per image; the pane
 - **Without it**, the model sees the document as far as memoQ has sent it so far – at least the first half of it.
 - **How much is sent.** Up to about 25,000 tokens, roughly 15,000 to 18,000 words. A longer document is shortened: the first 80% of that allowance comes from the start of the document and the last 20% from the end, so a patent's claims stay in. Tick *Send long documents whole* (off by default) to send up to about 200,000 tokens (about 130,000 words) instead; that costs noticeably more per request on a long job.
 - **Cost.** The text goes in the part of the request the provider caches, so after the first request it is read at a reduced rate.
-- **Local models are never sent it.** Ollama and OpenAI-compatible servers don't receive the document text.
+- **Not sent to local models when translating.** Translation requests to Ollama and OpenAI-compatible servers leave the document text out. AutoPrompt does read the document with whichever provider you use, and so does [Supervertaler Chat](/memoq/chat/) if you tick **Whole document** there.
 
 This matters for confidentiality: with a cloud provider, the whole source document (or as much of it as fits) reaches the provider, not just the segments being translated. To stop it, untick *Send the document, confirmed segments and project metadata to the model* in the translation settings; that also stops layers 1 and 3. See [What leaves your computer](/memoq/local-models/).
 

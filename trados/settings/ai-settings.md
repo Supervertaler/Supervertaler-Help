@@ -370,7 +370,7 @@ This is useful for:
 * **Comparing models** – run the same prompt with different models and compare token usage
 
 :::note
-Prompt logging is off by default to keep the Reports tab clean. Enable it when you want to inspect or audit your AI usage. Log entries are stored in memory only and cleared when Trados restarts.
+Prompt logging is off by default to keep the Reports tab clean. Enable it when you want to inspect or audit your AI usage. The entries in the Reports tab are cleared when Trados restarts. While the setting is on, each request and reply, with the text you sent, is also written to a daily file in `trados\logs\prompts` in your [Supervertaler data folder](/trados/data-folder/); files older than seven days are removed automatically.
 :::
 
 ## Batch settings

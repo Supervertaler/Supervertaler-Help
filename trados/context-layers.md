@@ -36,7 +36,7 @@ The source text you are translating and any target you have already entered. Alw
 
 ### 3. Surrounding segments
 
-Two segments before and two after, with their translations where available. This is what lets the AI resolve a pronoun the way the previous sentence resolved it, or continue a clause that began in the segment above. Always included; the window is fixed.
+The segments just before and after the current one, with their translations where available: five on each side unless you change it. This is what lets the AI resolve a pronoun the way the previous sentence resolved it, or continue a clause that began in the segment above. Chat and QuickLauncher only: Batch Translate and Batch Proofread already send neighbouring segments together. Always included; the number (1 to 20) is set in AI Settings → *Surrounding segments*.
 
 ### 4. Full document content
 

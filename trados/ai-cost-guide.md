@@ -46,7 +46,7 @@ AI providers charge per **token** – a unit of text roughly equal to ¾ of a wo
 * **Input tokens** – the text you send (source segment, system prompt, terminology context)
 * **Output tokens** – the text the model returns (translated segment, proofread text, generated prompt)
 
-Because Supervertaler translates **segment by segment**, the system prompt and terminology context are included with every segment. For a typical 5,000-word document (\~250 segments), the token usage works out roughly like this:
+**Batch Translate** sends the segments in batches, 20 at a time unless you change the batch size, and the instructions, terminology and document text go with every batch. For a typical 5,000-word document (\~250 segments), the token usage works out roughly like this:
 
 | Task                | Input tokens | Output tokens |
 | ------------------- | ------------ | ------------- |
@@ -146,7 +146,7 @@ From v18/19.20.208, Supervertaler's own notices in the chat – the memory bank 
 
 #### Cost warning
 
-If a request is estimated to cost more than $0.50 in input tokens, a confirmation dialogue appears showing the estimated token count and cost. You can cancel before the expensive request is sent.
+If a Chat or QuickLauncher request is estimated to cost more than $0.50 in input tokens, a confirmation dialogue appears showing the estimated token count and cost. Batch Translate does not show this warning; for that, set a [monthly budget](/trados/usage-costs/#monthly-budget). You can cancel before the expensive request is sent.
 
 <figure><img src="/.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
 

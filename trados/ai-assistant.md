@@ -51,7 +51,7 @@ To clear the history, click the **Clear** button in the chat toolbar.
 Before v18/19.20.208 the saved conversation could be lost when Trados Studio started with a document already open whose project uses a different memory bank: it was replaced by the one notice about the switch. That is fixed. From the same version, notices that Supervertaler itself writes in the chat, such as "Switched to memory bank …", are no longer sent to the AI: see [Chat](/trados/ai-assistant/chat/#supervertalers-own-notices-are-not-sent-to-the-ai-from-v181920208).
 
 :::note
-Chat history is stored in `~/Supervertaler/trados/chat_history.json`. It is a single global history – not per project or per file.
+Chat history is stored on your computer, in `trados\settings\chat_history.json` in your [Supervertaler data folder](/trados/data-folder/). It is a single global history – not per project or per file. When you clear the chat, a copy is kept in the `chat_archive` folder beside it; delete that copy too if you do not want to keep it.
 :::
 
 ### Right-Click Menu
@@ -75,7 +75,7 @@ If you select text within a bubble before right-clicking, **Copy** and **Apply t
 | [**File Attachments**](/trados/ai-assistant/file-attachments/)   | Attach images and documents (PDF, DOCX, XLSX, TMX, etc.) for additional context                       |
 | [**Studio Tools**](/trados/ai-assistant/studio-tools/)           | Query your Trados Studio projects, TMs, termbases, and statistics using natural language              |
 | [**Incognito Mode**](/trados/ai-assistant/incognito-mode/)       | Anonymise project names, file paths, and personal data in AI responses for safe sharing               |
-| [**Providers and Models**](/trados/ai-assistant/providers/)      | Supports 7 AI providers including OpenAI, Claude, Gemini, Grok, Mistral, Ollama, and custom endpoints |
+| [**Providers and Models**](/trados/ai-assistant/providers/)      | Supports nine AI providers: OpenAI, Anthropic (Claude), Google (Gemini), Grok, Mistral, DeepSeek, OpenRouter, Ollama and custom OpenAI-compatible endpoints |
 | [**Supervertaler Bridge**](/trados/ai-assistant/supervertaler-bridge/)     | Localhost-only HTTP service behind the [MCP Server](/trados/mcp-server/): how Claude Desktop and other AI apps read and write your live Trados project |
 
 ## See Also

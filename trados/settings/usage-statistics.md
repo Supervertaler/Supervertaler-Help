@@ -60,9 +60,6 @@ This information directly informs development priorities and compatibility testi
 
 #### Transparency
 
-The full source code for both the plugin-side statistics and the server-side endpoint is publicly available:
+The plugin code that collects and sends the statistics is publicly available: [`Core/UsageStatistics.cs`](https://github.com/Supervertaler/Supervertaler-for-Trados/blob/main/src/Supervertaler.Trados/Core/UsageStatistics.cs) on GitHub.
 
-* **Plugin code**: [`Core/UsageStatistics.cs`](https://github.com/Supervertaler/Supervertaler-for-Trados/blob/main/src/Supervertaler.Trados/Core/UsageStatistics.cs) on GitHub
-* **Server code**: The Cloudflare Worker that receives the pings is also open source
-
-You can verify exactly what data is sent by inspecting the code yourself.
+You can check there exactly what is sent. The code of the server that receives it is not public.
