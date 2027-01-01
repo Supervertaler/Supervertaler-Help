@@ -11,6 +11,10 @@ const sidebar = [
     "link": "/names/"
   },
   {
+    "label": "Your API keys",
+    "link": "/api-keys/"
+  },
+  {
     "label": "🧩 Supervertaler for Trados",
     "collapsed": false,
     "items": [

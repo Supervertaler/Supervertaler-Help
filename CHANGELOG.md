@@ -8,6 +8,10 @@ This file starts on 2026-09-16. Anything before the entries below is in the git
 history rather than here, because reconstructing it after the fact would be
 guesswork.
 
+## 2027-01-01
+
+- **Your API keys: a page for all four products.** A new page, *Your API keys*, at `/api-keys`, is where the products' one-time notice "New: your API keys are now stored more safely." will link to. A note at the top says that it describes the coming versions. The older pages that describe where keys are kept stay as they are until those versions are released.
+
 ## 2026-12-28
 
 - **Say "non-translatable" (Trados 218).** *SuperVoice* lists the new command, which adds the selected words to your termbases as a non-translatable term, and says that a command with a hyphen in its name can now be heard. *Adding Terms* mentions the command too.

@@ -2,6 +2,7 @@
 
 * [Welcome to Supervertaler Docs!](README.md)
 * [Supervertaler names at a glance](names.md)
+* [Your API keys](api-keys.md)
 
 ## 🧩 Get Started
 
